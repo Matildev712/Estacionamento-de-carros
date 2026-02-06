@@ -1,0 +1,3004 @@
+ZZ-99-ZZ, ligeiro, Seat, Ibiza, Zé Carlos, 2020
+VV-13-VV, pesado, Scania, Super, Maria Silva, 2018
+1, ligeiro, Red Bull Racing, RB20, Max Verstappen, 2024
+01-01-AA, motociclo, Casal, Boss, Ti Manel, 1975
+DY-97-WQ,ligeiro,Toyota,Corolla,João Pereira,2008
+OV-38-NJ,ligeiro,Hyundai,i20,Ana Costa,2008
+FD-07-WQ,motociclo,Harley-Davidson,Sportster,Miguel Rocha,2012
+QH-45-RP,ligeiro,Seat,Ibiza,José Ribeiro,2021
+RN-10-JU,pesado,MAN,TGX,João Pereira,2003
+VJ-19-JX,motociclo,Ducati,Panigale,Ana Costa,2013
+WU-83-WZ,ligeiro,Tesla,Model 3,Hugo Fernandes,2013
+NR-94-WG,motociclo,Yamaha,YZF,Carla Nunes,2007
+QH-08-HX,pesado,MAN,TGX,Maria Oliveira,2018
+NT-37-XE,pesado,Kenworth,T680,Maria Silva,2009
+OK-03-FN,pesado,Scania,Super,Ana Nascimento,2022
+SJ-53-TU,motociclo,Ducati,Panigale,Sofia Almeida,2018
+LY-46-ZY,pesado,Mack,Anthem,Rui Gonçalves,2017
+TV-08-PM,motociclo,Ducati,Panigale,Helena Lopes,2017
+WG-26-EU,ligeiro,Renault,Clio,Pedro Santos,2009
+SK-62-OC,pesado,Mack,Anthem,Marta Ferreira,2002
+KN-29-QT,motociclo,Ducati,Panigale,Carla Nunes,2002
+KE-20-CU,motociclo,Kawasaki,Ninja,Max Verstappen,2012
+MV-45-FE,motociclo,Yamaha,YZF,Zé Carlos,2015
+QQ-06-UM,pesado,Iveco,Stralis,Ti Manel,2002
+WD-22-SP,motociclo,Honda,CBR,Ti Manel,2024
+US-60-FG,motociclo,Harley-Davidson,Sportster,Pedro Santos,2003
+SA-44-XL,ligeiro,Ford,Fiesta,António Costa,2001
+VY-60-LX,motociclo,BMW,R1250GS,Maria Silva,2022
+KE-08-WQ,pesado,Peterbilt,579,Carla Nunes,2017
+HJ-28-ES,motociclo,Ducati,Panigale,Miguel Rocha,2018
+IT-17-LA,ligeiro,Renault,Clio,José Ribeiro,2024
+YN-79-XF,pesado,DAF,XF,Carla Nunes,2020
+OX-35-AX,motociclo,Triumph,Tiger,Sofia Almeida,2009
+WQ-73-ZN,motociclo,Vespa,Primavera,Sara Rodrigues,2020
+OM-86-CE,pesado,Mack,Anthem,Max Verstappen,2005
+MS-83-GU,pesado,Volvo,FH,João Gomes,2021
+SN-68-XI,ligeiro,Hyundai,i20,António Costa,2017
+WN-50-WC,ligeiro,BMW,Série 1,Ana Nascimento,2018
+KS-55-WB,pesado,Peterbilt,579,António Costa,2017
+HT-89-LD,pesado,Freightliner,Cascadia,Zé Carlos,2001
+VN-92-PJ,ligeiro,Renault,Clio,João Gomes,2002
+RJ-61-PI,pesado,Freightliner,Cascadia,João Pereira,2021
+ZS-80-FC,pesado,Peterbilt,579,Luís Martins,2007
+SL-02-TZ,ligeiro,Peugeot,208,Ana Costa,2007
+ZH-16-CB,motociclo,Aprilia,RSV4,Sara Rodrigues,2004
+ND-91-VB,ligeiro,BMW,Série 1,Sara Rodrigues,2024
+EM-91-HG,pesado,MAN,TGX,Maria Oliveira,2023
+AK-40-IY,pesado,Peterbilt,579,Sara Rodrigues,2000
+NW-02-WT,ligeiro,Seat,Ibiza,Ti Manel,2007
+RY-65-ZA,ligeiro,Hyundai,i20,Paula Lima,2017
+LH-14-CY,motociclo,Suzuki,GSX-R,Rita Alves,2013
+QE-67-NZ,pesado,MAN,TGX,Marta Ferreira,2014
+VM-73-FW,ligeiro,Toyota,Corolla,João Pereira,2008
+AL-91-QV,pesado,Kenworth,T680,Paulo Mendes,2017
+NJ-37-GD,pesado,Volvo,FH,Sara Rodrigues,2017
+GU-42-FE,pesado,Scania,Super,Helena Lopes,2011
+IF-23-IJ,pesado,Scania,Super,André Figueira,2006
+PS-35-YX,ligeiro,Tesla,Model 3,Paula Lima,2013
+UQ-74-XW,ligeiro,Ford,Fiesta,Sara Rodrigues,2012
+WI-24-RE,ligeiro,Volkswagen,Golf,Paula Lima,2017
+RL-83-FC,motociclo,Vespa,Primavera,Sofia Almeida,2021
+QF-54-HB,ligeiro,Tesla,Model 3,José Ribeiro,2015
+YU-20-AV,pesado,Mack,Anthem,Max Verstappen,2001
+HY-92-EI,ligeiro,Audi,A3,João Gomes,2007
+HQ-34-MN,ligeiro,Ford,Fiesta,João Pereira,2012
+OZ-73-BY,motociclo,BMW,R1250GS,Hugo Fernandes,2024
+DN-08-RF,ligeiro,Peugeot,208,António Costa,2017
+AS-14-FU,pesado,Volvo,FH,João Pereira,2010
+FO-88-VN,motociclo,Suzuki,GSX-R,Ana Nascimento,2006
+PK-56-FG,pesado,Kenworth,T680,Zé Carlos,2012
+CM-14-MC,pesado,Freightliner,Cascadia,Zé Carlos,2007
+QD-02-SP,pesado,Mercedes-Benz,Actros,Max Verstappen,2003
+LR-80-YD,pesado,Volvo,FH,Luís Martins,2012
+BJ-93-CL,motociclo,Triumph,Tiger,Miguel Rocha,2003
+RS-47-DO,motociclo,Aprilia,RSV4,Miguel Rocha,2018
+MF-75-HV,ligeiro,Volkswagen,Golf,João Pereira,2015
+UU-11-HW,ligeiro,Audi,A3,Luís Martins,2021
+EW-36-CV,ligeiro,Toyota,Corolla,Zé Carlos,2010
+FF-95-PQ,pesado,MAN,TGX,Zé Carlos,2022
+LV-43-TT,pesado,Freightliner,Cascadia,Ana Costa,2013
+MY-54-YD,pesado,Freightliner,Cascadia,Miguel Rocha,2000
+QA-76-WK,pesado,Scania,Super,Sara Rodrigues,2007
+QE-96-GJ,pesado,Kenworth,T680,António Costa,2019
+ON-34-HG,pesado,MAN,TGX,João Pereira,2009
+CR-63-VK,pesado,DAF,XF,Paula Lima,2009
+YN-47-HS,pesado,Volvo,FH,Maria Oliveira,2013
+QP-33-IU,ligeiro,Ford,Fiesta,Carla Nunes,2004
+QD-65-BK,ligeiro,Renault,Clio,Ana Costa,2002
+DB-10-FL,ligeiro,Peugeot,208,Ana Costa,2001
+ES-14-QA,pesado,Freightliner,Cascadia,João Gomes,2021
+BO-47-UZ,motociclo,Harley-Davidson,Sportster,Paula Lima,2010
+GK-69-WR,ligeiro,Volkswagen,Golf,Max Verstappen,2019
+JZ-09-HM,ligeiro,Audi,A3,Carla Nunes,2013
+DE-11-QG,motociclo,Ducati,Panigale,Max Verstappen,2013
+WM-00-UH,pesado,Mercedes-Benz,Actros,Rita Alves,2017
+CT-51-AB,motociclo,Harley-Davidson,Sportster,Marta Ferreira,2007
+IV-39-YP,ligeiro,Renault,Clio,Sara Rodrigues,2007
+SF-29-VW,ligeiro,Audi,A3,Rita Alves,2024
+YK-05-FI,pesado,Mercedes-Benz,Actros,José Ribeiro,2000
+QG-89-HT,motociclo,Yamaha,YZF,André Figueira,2020
+CR-75-TH,pesado,Iveco,Stralis,Max Verstappen,2009
+IO-81-NW,ligeiro,Toyota,Corolla,Sara Rodrigues,2004
+UL-49-LA,motociclo,Aprilia,RSV4,Maria Silva,2003
+VP-49-CU,motociclo,Yamaha,YZF,José Ribeiro,2021
+NF-86-AN,pesado,Freightliner,Cascadia,Ti Manel,2001
+NH-18-VV,ligeiro,Renault,Clio,Miguel Rocha,2022
+ZD-65-CW,motociclo,Vespa,Primavera,Paulo Mendes,2016
+NB-62-JJ,motociclo,Aprilia,RSV4,Helena Lopes,2001
+IO-49-ZY,ligeiro,Peugeot,208,Miguel Rocha,2000
+OO-65-SN,motociclo,Triumph,Tiger,Hugo Fernandes,2020
+JI-60-AR,ligeiro,Tesla,Model 3,Ana Costa,2000
+OM-73-WW,pesado,Freightliner,Cascadia,Zé Carlos,2007
+YD-31-TS,pesado,DAF,XF,Luís Martins,2010
+XH-70-RY,ligeiro,Toyota,Corolla,Rita Alves,2022
+OJ-17-AW,pesado,Scania,Super,Rui Gonçalves,2000
+BP-44-WN,motociclo,Vespa,Primavera,Maria Oliveira,2021
+XJ-06-MY,motociclo,Triumph,Tiger,João Gomes,2011
+SU-78-HS,motociclo,Kawasaki,Ninja,José Ribeiro,2021
+FB-38-NR,motociclo,Suzuki,GSX-R,Pedro Santos,2000
+DH-46-LL,pesado,Kenworth,T680,André Figueira,2008
+TH-76-FQ,ligeiro,Toyota,Corolla,Ana Costa,2004
+BG-89-FR,motociclo,Yamaha,YZF,João Gomes,2016
+YM-30-MO,pesado,Peterbilt,579,Max Verstappen,2015
+XD-15-SP,motociclo,BMW,R1250GS,António Costa,2024
+WW-37-US,motociclo,Suzuki,GSX-R,Carla Nunes,2009
+ML-63-YE,pesado,Kenworth,T680,Helena Lopes,2004
+PT-94-BU,motociclo,Harley-Davidson,Sportster,Helena Lopes,2018
+YM-23-QP,pesado,Scania,Super,Carla Nunes,2002
+DP-87-GE,pesado,Peterbilt,579,Hugo Fernandes,2011
+KG-17-SW,pesado,Kenworth,T680,Helena Lopes,2012
+KL-45-FZ,pesado,Iveco,Stralis,João Gomes,2001
+FL-12-ZF,motociclo,BMW,R1250GS,Marta Ferreira,2003
+WA-52-FC,ligeiro,Volkswagen,Golf,João Pereira,2022
+II-28-RT,ligeiro,Toyota,Corolla,Hugo Fernandes,2019
+PD-32-PB,motociclo,Kawasaki,Ninja,José Ribeiro,2024
+NO-29-SI,ligeiro,Peugeot,208,Luís Martins,2018
+UL-16-GY,ligeiro,Hyundai,i20,Ana Costa,2003
+BZ-52-XE,motociclo,Harley-Davidson,Sportster,Pedro Santos,2022
+CL-87-TU,motociclo,Triumph,Tiger,António Costa,2015
+XU-68-OF,pesado,Volvo,FH,Zé Carlos,2021
+DR-33-BP,motociclo,Yamaha,YZF,António Costa,2008
+YB-23-ZZ,motociclo,Ducati,Panigale,Max Verstappen,2023
+NY-23-SG,ligeiro,Seat,Ibiza,Max Verstappen,2006
+ZC-00-XJ,ligeiro,Hyundai,i20,António Costa,2014
+SU-90-CV,ligeiro,BMW,Série 1,Rui Gonçalves,2018
+GX-10-IB,pesado,Iveco,Stralis,Paulo Mendes,2008
+PE-41-ZZ,ligeiro,Ford,Fiesta,Sofia Almeida,2015
+RA-49-UF,pesado,MAN,TGX,Miguel Rocha,2018
+YZ-70-BM,motociclo,Honda,CBR,João Gomes,2017
+WK-43-FR,pesado,Volvo,FH,Maria Oliveira,2015
+NT-65-AH,motociclo,Kawasaki,Ninja,Sofia Almeida,2001
+TI-45-KX,pesado,DAF,XF,Hugo Fernandes,2006
+NJ-80-ZE,ligeiro,BMW,Série 1,Maria Oliveira,2011
+IR-31-WJ,ligeiro,Seat,Ibiza,Rui Gonçalves,2001
+ZE-30-RY,pesado,Kenworth,T680,Pedro Santos,2015
+UU-44-BS,pesado,Peterbilt,579,André Figueira,2017
+VA-19-MV,motociclo,Suzuki,GSX-R,Paulo Mendes,2006
+BC-19-EE,ligeiro,Seat,Ibiza,Ana Costa,2008
+FA-89-ZZ,pesado,Kenworth,T680,Zé Carlos,2013
+PQ-08-NA,ligeiro,BMW,Série 1,João Gomes,2015
+DB-99-YQ,pesado,Peterbilt,579,Paula Lima,2022
+HF-63-IQ,motociclo,Suzuki,GSX-R,Pedro Santos,2018
+HR-53-BJ,ligeiro,BMW,Série 1,António Costa,2000
+RF-51-GP,motociclo,Kawasaki,Ninja,Rita Alves,2018
+RT-43-EL,motociclo,Kawasaki,Ninja,Paula Lima,2000
+PV-36-SN,pesado,Iveco,Stralis,Sara Rodrigues,2006
+CZ-00-EU,pesado,Iveco,Stralis,Sara Rodrigues,2024
+DZ-93-PT,ligeiro,Renault,Clio,Rita Alves,2001
+YB-22-PP,pesado,Kenworth,T680,Helena Lopes,2019
+ZF-28-YV,ligeiro,Hyundai,i20,Helena Lopes,2014
+PC-30-LH,pesado,Iveco,Stralis,João Gomes,2021
+LM-70-SM,motociclo,Kawasaki,Ninja,Maria Silva,2016
+OK-36-KO,motociclo,Yamaha,YZF,João Gomes,2002
+NB-80-GA,motociclo,Suzuki,GSX-R,Miguel Rocha,2012
+LP-09-WT,motociclo,Yamaha,YZF,Paula Lima,2023
+JZ-74-BW,ligeiro,BMW,Série 1,Ana Costa,2011
+YS-83-EL,motociclo,Ducati,Panigale,António Costa,2021
+VK-29-VC,ligeiro,Audi,A3,Carla Nunes,2003
+OX-21-UL,ligeiro,Toyota,Corolla,Sara Rodrigues,2014
+MS-91-QR,pesado,Iveco,Stralis,Luís Martins,2007
+ZN-53-DK,motociclo,Triumph,Tiger,Rui Gonçalves,2009
+FU-50-RO,pesado,Kenworth,T680,Paulo Mendes,2013
+RS-21-VV,motociclo,Suzuki,GSX-R,André Figueira,2009
+KU-62-WA,pesado,Mercedes-Benz,Actros,João Pereira,2010
+VM-19-FA,motociclo,Yamaha,YZF,António Costa,2006
+SA-60-IB,motociclo,Harley-Davidson,Sportster,Paulo Mendes,2001
+TT-25-NQ,motociclo,Ducati,Panigale,António Costa,2004
+DG-31-BM,motociclo,Harley-Davidson,Sportster,Rita Alves,2022
+ZW-89-AW,pesado,DAF,XF,João Gomes,2004
+OX-46-GI,motociclo,BMW,R1250GS,Hugo Fernandes,2008
+MB-95-VR,pesado,MAN,TGX,Rita Alves,2003
+ZS-86-CC,motociclo,Kawasaki,Ninja,Miguel Rocha,2008
+FH-43-KG,ligeiro,Renault,Clio,Sara Rodrigues,2008
+XT-85-OB,motociclo,Aprilia,RSV4,Rui Gonçalves,2022
+VT-12-UL,motociclo,Yamaha,YZF,João Pereira,2018
+WE-12-WU,pesado,Mack,Anthem,Zé Carlos,2023
+BD-12-YS,motociclo,Honda,CBR,Paulo Mendes,2002
+IU-28-CG,ligeiro,Renault,Clio,Hugo Fernandes,2015
+OX-31-RS,motociclo,Ducati,Panigale,Miguel Rocha,2013
+VZ-09-SU,ligeiro,Volkswagen,Golf,André Figueira,2005
+JA-78-MO,motociclo,Harley-Davidson,Sportster,Marta Ferreira,2013
+VL-54-NE,pesado,DAF,XF,João Gomes,2020
+BG-29-ZA,motociclo,Harley-Davidson,Sportster,Paula Lima,2008
+CN-17-GW,ligeiro,Tesla,Model 3,Maria Silva,2003
+AF-93-WD,motociclo,Ducati,Panigale,Luís Martins,2004
+HA-55-GL,ligeiro,BMW,Série 1,Pedro Santos,2016
+GK-81-HI,motociclo,BMW,R1250GS,Rita Alves,2024
+QI-14-LV,pesado,Scania,Super,José Ribeiro,2015
+NK-43-EJ,motociclo,Suzuki,GSX-R,Max Verstappen,2017
+CO-43-IO,motociclo,Kawasaki,Ninja,Maria Silva,2019
+NB-86-XW,motociclo,Harley-Davidson,Sportster,João Gomes,2007
+XH-72-JF,pesado,Scania,Super,Sara Rodrigues,2005
+TK-37-ZO,motociclo,Ducati,Panigale,Marta Ferreira,2009
+YT-94-NT,motociclo,BMW,R1250GS,Luís Martins,2020
+NR-36-AE,ligeiro,BMW,Série 1,Zé Carlos,2008
+AP-59-CW,pesado,Freightliner,Cascadia,Zé Carlos,2020
+YH-20-SN,pesado,Iveco,Stralis,Max Verstappen,2019
+YD-91-YO,pesado,Kenworth,T680,Maria Silva,2004
+ME-12-HM,motociclo,Harley-Davidson,Sportster,José Ribeiro,2002
+LF-14-NE,motociclo,Harley-Davidson,Sportster,Carla Nunes,2000
+OI-08-CN,pesado,DAF,XF,André Figueira,2020
+BT-48-XH,pesado,Kenworth,T680,Rita Alves,2014
+AH-73-NZ,pesado,Peterbilt,579,José Ribeiro,2014
+NF-59-UV,motociclo,Honda,CBR,João Gomes,2001
+QZ-28-TA,ligeiro,Volkswagen,Golf,Maria Silva,2024
+TL-99-PT,pesado,MAN,TGX,Pedro Santos,2021
+NS-62-PP,motociclo,Aprilia,RSV4,Luís Martins,2017
+AP-10-JP,ligeiro,Audi,A3,Pedro Santos,2015
+SO-39-KV,pesado,Scania,Super,Sofia Almeida,2013
+HD-87-GN,ligeiro,Toyota,Corolla,Paula Lima,2017
+BV-57-BD,ligeiro,BMW,Série 1,Pedro Santos,2009
+HY-40-FA,motociclo,Aprilia,RSV4,Pedro Santos,2002
+UE-43-SA,pesado,MAN,TGX,Pedro Santos,2017
+LE-74-HJ,pesado,Scania,Super,João Pereira,2017
+XK-29-WL,motociclo,Ducati,Panigale,Luís Martins,2017
+KN-96-EM,pesado,Peterbilt,579,Sara Rodrigues,2013
+WT-03-BT,pesado,Peterbilt,579,José Ribeiro,2013
+EL-81-AJ,motociclo,Triumph,Tiger,João Gomes,2011
+UN-09-VN,motociclo,Honda,CBR,Rita Alves,2014
+ZQ-78-SP,ligeiro,BMW,Série 1,João Gomes,2009
+QG-94-GO,pesado,Volvo,FH,Rui Gonçalves,2002
+WZ-44-IZ,motociclo,Kawasaki,Ninja,Paula Lima,2022
+IX-23-BS,pesado,Freightliner,Cascadia,Hugo Fernandes,2012
+AE-57-AX,ligeiro,Toyota,Corolla,Hugo Fernandes,2003
+ZZ-69-UC,pesado,Volvo,FH,Marta Ferreira,2023
+LY-95-UT,motociclo,Honda,CBR,Max Verstappen,2018
+QU-31-OI,motociclo,Aprilia,RSV4,Maria Silva,2002
+TE-79-HY,pesado,Kenworth,T680,André Figueira,2008
+PR-00-JC,pesado,DAF,XF,Maria Silva,2007
+IZ-27-NJ,motociclo,BMW,R1250GS,Ana Costa,2010
+VD-87-XX,ligeiro,Audi,A3,Miguel Rocha,2000
+UO-61-BE,motociclo,Suzuki,GSX-R,Maria Oliveira,2020
+DD-25-LS,pesado,MAN,TGX,Carla Nunes,2010
+QM-16-DK,pesado,Mack,Anthem,Ti Manel,2001
+CZ-93-ZB,pesado,Kenworth,T680,Ti Manel,2017
+DQ-74-UH,pesado,Volvo,FH,Hugo Fernandes,2014
+UD-98-TE,pesado,Iveco,Stralis,José Ribeiro,2010
+PK-73-TY,motociclo,Kawasaki,Ninja,Maria Oliveira,2012
+EB-53-GC,motociclo,Ducati,Panigale,André Figueira,2019
+KP-55-LH,motociclo,Honda,CBR,Pedro Santos,2016
+IK-00-FD,pesado,Freightliner,Cascadia,Ana Nascimento,2024
+UZ-52-PJ,pesado,Mack,Anthem,Maria Silva,2002
+DH-71-ZK,ligeiro,Peugeot,208,Rita Alves,2003
+NV-35-YX,pesado,Kenworth,T680,António Costa,2021
+JP-90-UG,pesado,Peterbilt,579,Hugo Fernandes,2022
+RL-63-WV,pesado,Mack,Anthem,Luís Martins,2017
+KB-30-UH,pesado,Mack,Anthem,Zé Carlos,2014
+FX-11-JO,pesado,Peterbilt,579,Rita Alves,2002
+CZ-53-SY,ligeiro,Ford,Fiesta,Luís Martins,2023
+EK-56-GZ,motociclo,Honda,CBR,André Figueira,2010
+TH-95-YN,motociclo,Ducati,Panigale,Ti Manel,2003
+IP-01-GE,ligeiro,BMW,Série 1,João Gomes,2010
+CP-64-EP,pesado,Mercedes-Benz,Actros,Rita Alves,2019
+SY-63-PF,motociclo,Harley-Davidson,Sportster,Zé Carlos,2015
+TX-06-IG,pesado,Freightliner,Cascadia,Luís Martins,2013
+JA-51-OR,pesado,Scania,Super,Ti Manel,2012
+SJ-92-LV,ligeiro,Volkswagen,Golf,André Figueira,2024
+BJ-87-VT,ligeiro,BMW,Série 1,Rui Gonçalves,2001
+BA-00-FS,pesado,DAF,XF,Helena Lopes,2014
+XV-01-AY,pesado,Volvo,FH,António Costa,2021
+QD-24-QD,motociclo,Yamaha,YZF,Maria Silva,2017
+IW-32-TA,pesado,Volvo,FH,André Figueira,2024
+IQ-78-MG,motociclo,Kawasaki,Ninja,Pedro Santos,2007
+AL-39-EU,motociclo,Honda,CBR,André Figueira,2021
+BO-37-BC,pesado,Scania,Super,Zé Carlos,2007
+SQ-80-FN,motociclo,Suzuki,GSX-R,Maria Oliveira,2003
+IZ-03-DY,motociclo,Suzuki,GSX-R,Hugo Fernandes,2009
+YX-02-ZO,motociclo,Yamaha,YZF,Max Verstappen,2009
+NR-91-ZI,pesado,MAN,TGX,Ti Manel,2004
+ZZ-58-LP,ligeiro,Toyota,Corolla,Ti Manel,2016
+MQ-57-BQ,ligeiro,Audi,A3,Paula Lima,2024
+NP-82-SG,motociclo,Vespa,Primavera,André Figueira,2002
+IL-40-AL,pesado,Mack,Anthem,Hugo Fernandes,2007
+MD-54-KV,motociclo,Ducati,Panigale,Maria Oliveira,2022
+UA-05-HZ,ligeiro,Peugeot,208,Paula Lima,2008
+UL-41-OP,pesado,Freightliner,Cascadia,André Figueira,2007
+PG-84-AV,pesado,Freightliner,Cascadia,Miguel Rocha,2000
+VV-22-WB,motociclo,BMW,R1250GS,Hugo Fernandes,2009
+VE-15-ZI,motociclo,Suzuki,GSX-R,José Ribeiro,2009
+SA-90-BP,ligeiro,Toyota,Corolla,António Costa,2010
+SF-10-AO,pesado,Iveco,Stralis,Zé Carlos,2020
+TC-53-MY,pesado,Volvo,FH,António Costa,2002
+KB-08-IR,pesado,Volvo,FH,Carla Nunes,2005
+OX-11-CY,motociclo,Suzuki,GSX-R,André Figueira,2020
+PF-17-OP,motociclo,Harley-Davidson,Sportster,Rita Alves,2013
+YV-66-SB,pesado,Kenworth,T680,Zé Carlos,2011
+VV-81-PK,ligeiro,Toyota,Corolla,Miguel Rocha,2000
+XN-50-SW,motociclo,Kawasaki,Ninja,Miguel Rocha,2001
+KA-53-FX,pesado,Scania,Super,Ti Manel,2007
+FW-50-WG,motociclo,Vespa,Primavera,Rui Gonçalves,2013
+RU-92-LU,motociclo,Aprilia,RSV4,João Pereira,2021
+LD-60-TF,pesado,Freightliner,Cascadia,José Ribeiro,2017
+BO-56-LW,pesado,Scania,Super,Marta Ferreira,2010
+LZ-61-HR,ligeiro,Ford,Fiesta,João Pereira,2005
+WU-82-CB,pesado,Scania,Super,Carla Nunes,2016
+DN-41-TC,motociclo,BMW,R1250GS,Luís Martins,2012
+EZ-18-OV,pesado,Kenworth,T680,André Figueira,2024
+CY-88-JW,pesado,DAF,XF,Ana Nascimento,2024
+SR-67-PL,pesado,DAF,XF,Hugo Fernandes,2010
+GM-53-WN,pesado,Scania,Super,Paula Lima,2023
+OQ-51-FZ,ligeiro,BMW,Série 1,Sofia Almeida,2011
+AV-28-IO,ligeiro,Volkswagen,Golf,Luís Martins,2000
+TI-86-GM,ligeiro,Ford,Fiesta,António Costa,2000
+ZP-51-WP,pesado,Mack,Anthem,João Pereira,2017
+NY-11-MB,pesado,Freightliner,Cascadia,Maria Silva,2024
+KF-56-KQ,ligeiro,Audi,A3,Maria Silva,2002
+BK-68-XI,ligeiro,Tesla,Model 3,Zé Carlos,2002
+UR-11-YK,ligeiro,Renault,Clio,João Pereira,2010
+IT-29-EK,pesado,MAN,TGX,Carla Nunes,2024
+IF-63-SC,pesado,Volvo,FH,Zé Carlos,2003
+CX-95-QL,ligeiro,Renault,Clio,Sara Rodrigues,2000
+TP-69-SS,ligeiro,BMW,Série 1,José Ribeiro,2020
+IG-25-XJ,pesado,MAN,TGX,Luís Martins,2013
+BR-94-SD,ligeiro,Audi,A3,Helena Lopes,2001
+FL-38-ET,ligeiro,Hyundai,i20,Ana Costa,2006
+PX-14-SI,pesado,Freightliner,Cascadia,Ana Costa,2002
+XW-52-GV,ligeiro,BMW,Série 1,Max Verstappen,2017
+CE-74-YU,motociclo,Honda,CBR,Sara Rodrigues,2019
+LC-68-SY,pesado,MAN,TGX,Marta Ferreira,2008
+JY-23-JA,ligeiro,Renault,Clio,Ti Manel,2014
+EX-01-EF,pesado,Scania,Super,João Gomes,2010
+DM-46-TX,ligeiro,Peugeot,208,Marta Ferreira,2020
+LH-10-HF,motociclo,BMW,R1250GS,Sofia Almeida,2011
+VL-42-EB,motociclo,BMW,R1250GS,Marta Ferreira,2013
+PL-78-IY,motociclo,Kawasaki,Ninja,António Costa,2017
+GI-02-TM,pesado,DAF,XF,Ti Manel,2003
+VL-70-WY,ligeiro,Ford,Fiesta,Marta Ferreira,2015
+ZS-17-YI,pesado,DAF,XF,Zé Carlos,2019
+HM-60-KV,motociclo,Harley-Davidson,Sportster,Miguel Rocha,2013
+BA-11-QI,ligeiro,Audi,A3,João Pereira,2018
+JF-87-GA,pesado,Mercedes-Benz,Actros,Ana Costa,2000
+TO-83-QE,pesado,Mack,Anthem,André Figueira,2018
+VQ-91-GJ,motociclo,Harley-Davidson,Sportster,Max Verstappen,2019
+ZD-41-MZ,pesado,Mercedes-Benz,Actros,Rita Alves,2024
+RQ-41-FR,ligeiro,Seat,Ibiza,João Pereira,2021
+RM-11-II,ligeiro,Volkswagen,Golf,Marta Ferreira,2020
+PT-10-OQ,ligeiro,Hyundai,i20,Pedro Santos,2011
+FX-74-HJ,motociclo,Suzuki,GSX-R,Paulo Mendes,2018
+QT-68-JX,motociclo,Aprilia,RSV4,Paula Lima,2014
+GP-19-EW,pesado,Mercedes-Benz,Actros,Sofia Almeida,2018
+QT-92-LJ,pesado,MAN,TGX,António Costa,2009
+FK-20-CK,motociclo,Honda,CBR,Sara Rodrigues,2005
+OR-91-ZX,motociclo,Ducati,Panigale,Ti Manel,2019
+XA-19-LH,pesado,Scania,Super,Paula Lima,2006
+JA-18-WZ,ligeiro,Seat,Ibiza,Luís Martins,2021
+UW-01-CA,ligeiro,Volkswagen,Golf,José Ribeiro,2005
+NO-60-VW,motociclo,Triumph,Tiger,Luís Martins,2022
+YF-80-LG,ligeiro,Hyundai,i20,Sara Rodrigues,2017
+TS-99-TJ,ligeiro,Volkswagen,Golf,André Figueira,2022
+OA-43-SZ,ligeiro,Seat,Ibiza,João Pereira,2024
+ZY-82-SA,motociclo,Triumph,Tiger,Hugo Fernandes,2002
+GW-65-JO,pesado,Kenworth,T680,Miguel Rocha,2001
+UX-78-AJ,motociclo,BMW,R1250GS,Marta Ferreira,2015
+AD-55-EV,pesado,Mack,Anthem,José Ribeiro,2000
+FD-04-CE,ligeiro,Tesla,Model 3,Paula Lima,2004
+FN-00-DB,motociclo,BMW,R1250GS,Paulo Mendes,2004
+BR-47-CR,motociclo,Suzuki,GSX-R,André Figueira,2009
+EW-43-LR,ligeiro,Peugeot,208,Max Verstappen,2005
+CD-16-YM,ligeiro,BMW,Série 1,Carla Nunes,2001
+FR-04-WY,pesado,Kenworth,T680,José Ribeiro,2011
+CM-66-PR,ligeiro,Volkswagen,Golf,Ti Manel,2002
+VG-24-QC,motociclo,Ducati,Panigale,Maria Silva,2010
+CJ-65-ON,pesado,Kenworth,T680,Zé Carlos,2000
+IG-24-WW,ligeiro,Audi,A3,Pedro Santos,2019
+CJ-24-NO,ligeiro,Hyundai,i20,Paulo Mendes,2002
+BA-83-JQ,motociclo,Ducati,Panigale,André Figueira,2014
+GA-44-RV,motociclo,Yamaha,YZF,Maria Silva,2006
+ST-35-UA,motociclo,Triumph,Tiger,Rui Gonçalves,2013
+LM-49-RM,motociclo,Aprilia,RSV4,Carla Nunes,2020
+WA-87-CG,ligeiro,Hyundai,i20,Rui Gonçalves,2005
+VE-71-BH,ligeiro,Seat,Ibiza,Ana Costa,2003
+LE-07-SM,motociclo,Suzuki,GSX-R,Sofia Almeida,2023
+MY-12-HG,motociclo,BMW,R1250GS,Marta Ferreira,2023
+NW-04-KT,pesado,Freightliner,Cascadia,Carla Nunes,2008
+OP-06-ZM,ligeiro,Ford,Fiesta,Ana Costa,2002
+SC-11-XE,pesado,Scania,Super,Helena Lopes,2012
+RC-34-ED,motociclo,Suzuki,GSX-R,André Figueira,2012
+PP-47-BC,motociclo,BMW,R1250GS,Rita Alves,2003
+EB-81-JJ,ligeiro,Ford,Fiesta,Ana Nascimento,2018
+DR-04-BP,ligeiro,Toyota,Corolla,Sofia Almeida,2018
+CX-28-VW,motociclo,Yamaha,YZF,André Figueira,2012
+OT-48-NK,motociclo,Ducati,Panigale,Max Verstappen,2003
+VP-32-DY,pesado,MAN,TGX,Sofia Almeida,2023
+WN-62-IS,ligeiro,Audi,A3,João Gomes,2010
+GW-05-NH,ligeiro,Peugeot,208,Max Verstappen,2024
+OY-85-CZ,motociclo,Harley-Davidson,Sportster,Hugo Fernandes,2020
+PA-44-HY,pesado,Mack,Anthem,Miguel Rocha,2002
+WM-39-FI,pesado,Mercedes-Benz,Actros,Hugo Fernandes,2014
+CL-70-OK,pesado,Mercedes-Benz,Actros,Helena Lopes,2011
+BU-62-LQ,motociclo,Vespa,Primavera,Marta Ferreira,2023
+VB-78-YB,motociclo,Vespa,Primavera,António Costa,2013
+ZO-45-HP,motociclo,Vespa,Primavera,Helena Lopes,2013
+WQ-99-QF,motociclo,Suzuki,GSX-R,Rita Alves,2015
+EO-15-XB,motociclo,Vespa,Primavera,Rita Alves,2023
+PU-95-QF,ligeiro,Renault,Clio,Miguel Rocha,2013
+RH-17-HO,motociclo,Suzuki,GSX-R,Sofia Almeida,2023
+MF-87-WQ,ligeiro,Seat,Ibiza,Hugo Fernandes,2018
+UV-14-CG,motociclo,Aprilia,RSV4,Ana Costa,2021
+CB-25-KN,ligeiro,Audi,A3,Maria Silva,2015
+KS-71-ET,ligeiro,Peugeot,208,Maria Silva,2009
+JE-15-UX,motociclo,Yamaha,YZF,Rui Gonçalves,2016
+LO-50-XO,pesado,MAN,TGX,Rui Gonçalves,2014
+SN-39-WA,ligeiro,Tesla,Model 3,Maria Oliveira,2012
+PJ-65-ZD,ligeiro,Seat,Ibiza,Ana Nascimento,2023
+QP-53-CP,ligeiro,Tesla,Model 3,André Figueira,2004
+KY-73-DX,motociclo,Yamaha,YZF,Hugo Fernandes,2012
+RS-95-QY,motociclo,Yamaha,YZF,Maria Oliveira,2005
+NL-16-LB,ligeiro,Volkswagen,Golf,Zé Carlos,2002
+TY-93-IB,ligeiro,Volkswagen,Golf,Maria Silva,2006
+DH-80-CG,pesado,Mercedes-Benz,Actros,Zé Carlos,2002
+AF-72-JI,ligeiro,BMW,Série 1,Max Verstappen,2021
+RK-78-WX,ligeiro,Toyota,Corolla,José Ribeiro,2004
+FZ-02-GW,pesado,Peterbilt,579,Luís Martins,2004
+RY-20-PT,ligeiro,Renault,Clio,Marta Ferreira,2024
+VX-97-JC,motociclo,Ducati,Panigale,Sara Rodrigues,2013
+VO-72-BP,ligeiro,Seat,Ibiza,Marta Ferreira,2007
+AF-26-BW,pesado,DAF,XF,Sofia Almeida,2008
+IP-83-TH,motociclo,Kawasaki,Ninja,Paulo Mendes,2011
+ZI-27-CY,motociclo,Ducati,Panigale,Ana Costa,2020
+AV-97-GF,pesado,Peterbilt,579,Sofia Almeida,2007
+JL-65-PM,ligeiro,Volkswagen,Golf,Helena Lopes,2001
+JE-82-TI,pesado,Mack,Anthem,Paula Lima,2016
+GM-91-RJ,ligeiro,Toyota,Corolla,José Ribeiro,2008
+BD-51-WR,ligeiro,Ford,Fiesta,André Figueira,2011
+ER-71-DZ,motociclo,Ducati,Panigale,Rui Gonçalves,2004
+MT-56-OK,ligeiro,BMW,Série 1,João Pereira,2004
+AZ-20-CT,motociclo,Vespa,Primavera,Ana Nascimento,2002
+NM-84-MX,ligeiro,Tesla,Model 3,Ana Nascimento,2018
+MA-46-AE,pesado,Freightliner,Cascadia,Max Verstappen,2000
+UK-94-UP,ligeiro,Audi,A3,Maria Silva,2000
+WL-28-LH,pesado,Mack,Anthem,Paulo Mendes,2005
+ZI-27-XI,motociclo,Triumph,Tiger,João Pereira,2000
+CU-37-ST,motociclo,Suzuki,GSX-R,António Costa,2006
+FV-16-XU,pesado,DAF,XF,Ana Costa,2001
+PO-54-II,pesado,Mercedes-Benz,Actros,Ana Nascimento,2016
+SR-80-RD,pesado,Peterbilt,579,Ana Costa,2015
+TO-94-YZ,ligeiro,Peugeot,208,Ana Costa,2004
+FZ-39-CX,ligeiro,Toyota,Corolla,Paulo Mendes,2021
+UV-90-UT,ligeiro,BMW,Série 1,Luís Martins,2018
+EZ-82-RN,motociclo,Harley-Davidson,Sportster,Maria Silva,2009
+KI-80-HC,motociclo,BMW,R1250GS,Miguel Rocha,2000
+OA-99-XW,pesado,Iveco,Stralis,André Figueira,2009
+SQ-63-SS,motociclo,Vespa,Primavera,António Costa,2005
+BW-73-CX,motociclo,Triumph,Tiger,Paulo Mendes,2002
+TS-50-RR,pesado,Volvo,FH,Marta Ferreira,2010
+SL-34-JK,motociclo,Harley-Davidson,Sportster,Marta Ferreira,2004
+VQ-99-WC,motociclo,Yamaha,YZF,António Costa,2008
+QJ-68-KL,motociclo,Yamaha,YZF,Paulo Mendes,2021
+SY-44-OR,ligeiro,Ford,Fiesta,Paula Lima,2021
+OX-00-DO,pesado,MAN,TGX,João Pereira,2019
+ZN-30-JV,ligeiro,Hyundai,i20,Marta Ferreira,2020
+OO-15-HZ,motociclo,Honda,CBR,Helena Lopes,2023
+KK-00-RI,pesado,MAN,TGX,José Ribeiro,2021
+SW-41-FB,ligeiro,Hyundai,i20,Luís Martins,2011
+JC-08-JW,motociclo,BMW,R1250GS,Luís Martins,2017
+WG-56-GD,pesado,Kenworth,T680,André Figueira,2004
+YJ-16-AL,motociclo,Honda,CBR,José Ribeiro,2012
+UP-09-LG,ligeiro,Tesla,Model 3,Sara Rodrigues,2018
+VS-96-DE,ligeiro,Audi,A3,Carla Nunes,2024
+FO-57-GV,motociclo,Suzuki,GSX-R,Helena Lopes,2000
+HD-48-JS,motociclo,Aprilia,RSV4,Max Verstappen,2017
+HW-18-UL,motociclo,Kawasaki,Ninja,Paula Lima,2014
+OS-19-AM,ligeiro,Volkswagen,Golf,Max Verstappen,2000
+LF-68-VH,pesado,Freightliner,Cascadia,Marta Ferreira,2018
+LI-11-NG,pesado,Mercedes-Benz,Actros,Sara Rodrigues,2024
+HX-79-UM,motociclo,Honda,CBR,Paula Lima,2023
+XN-85-FU,motociclo,Honda,CBR,Max Verstappen,2021
+AV-06-UM,motociclo,Suzuki,GSX-R,Luís Martins,2008
+MS-63-NE,pesado,Freightliner,Cascadia,João Pereira,2020
+PC-83-BG,pesado,DAF,XF,António Costa,2001
+EF-40-CO,pesado,MAN,TGX,Maria Oliveira,2022
+LE-77-ZQ,pesado,DAF,XF,Sofia Almeida,2006
+FR-11-EQ,pesado,Volvo,FH,Ana Nascimento,2014
+DP-26-YD,motociclo,Yamaha,YZF,António Costa,2019
+AK-77-VR,motociclo,Ducati,Panigale,Ti Manel,2007
+SU-07-HS,pesado,Kenworth,T680,João Gomes,2018
+ZT-48-WI,motociclo,BMW,R1250GS,Sofia Almeida,2002
+MO-76-LI,motociclo,Honda,CBR,Miguel Rocha,2012
+SS-79-BA,ligeiro,Audi,A3,Miguel Rocha,2016
+CN-94-GT,ligeiro,Volkswagen,Golf,José Ribeiro,2020
+RO-84-TM,ligeiro,Renault,Clio,Ana Nascimento,2020
+IZ-96-ON,pesado,Freightliner,Cascadia,Rui Gonçalves,2015
+VL-35-DZ,motociclo,Aprilia,RSV4,Maria Silva,2012
+YB-94-XW,ligeiro,Ford,Fiesta,Ti Manel,2011
+KF-20-LN,motociclo,Ducati,Panigale,Helena Lopes,2009
+CI-92-VA,pesado,DAF,XF,Luís Martins,2008
+WL-90-OV,ligeiro,Hyundai,i20,Ana Costa,2018
+KH-56-TF,pesado,Kenworth,T680,Sofia Almeida,2011
+MN-68-RI,ligeiro,Hyundai,i20,Ana Nascimento,2013
+GY-73-HO,ligeiro,Peugeot,208,Sofia Almeida,2002
+VU-14-TJ,ligeiro,Hyundai,i20,Carla Nunes,2024
+QG-69-PH,motociclo,Honda,CBR,Sofia Almeida,2004
+JG-39-GR,motociclo,Honda,CBR,Maria Silva,2011
+AS-12-GR,motociclo,BMW,R1250GS,Luís Martins,2007
+UC-94-BZ,motociclo,Vespa,Primavera,Sara Rodrigues,2016
+EZ-35-UW,pesado,Mack,Anthem,José Ribeiro,2014
+EC-11-RL,pesado,Mack,Anthem,Maria Oliveira,2013
+TY-34-QO,motociclo,Ducati,Panigale,Ti Manel,2015
+AU-41-JI,motociclo,Triumph,Tiger,Max Verstappen,2010
+WY-22-WE,ligeiro,Hyundai,i20,Marta Ferreira,2005
+TP-35-DM,motociclo,Aprilia,RSV4,Miguel Rocha,2020
+ZA-98-AH,ligeiro,Audi,A3,Hugo Fernandes,2012
+WK-44-WO,ligeiro,BMW,Série 1,Rui Gonçalves,2019
+TT-58-UX,ligeiro,Renault,Clio,Max Verstappen,2018
+MD-93-VD,motociclo,Honda,CBR,Pedro Santos,2002
+KM-48-DE,ligeiro,Volkswagen,Golf,Ana Costa,2018
+UB-31-KJ,motociclo,Honda,CBR,Rita Alves,2006
+WL-12-VK,pesado,Scania,Super,Maria Silva,2002
+MO-99-FR,pesado,MAN,TGX,Miguel Rocha,2017
+PM-02-SD,pesado,DAF,XF,Paula Lima,2021
+HZ-05-UO,ligeiro,Seat,Ibiza,Paulo Mendes,2020
+NU-64-PM,pesado,Mack,Anthem,Max Verstappen,2012
+ZO-82-JH,pesado,Volvo,FH,Rui Gonçalves,2024
+PF-50-MQ,pesado,DAF,XF,André Figueira,2008
+QQ-38-HC,pesado,Mack,Anthem,Miguel Rocha,2015
+RD-82-YX,motociclo,BMW,R1250GS,Hugo Fernandes,2011
+YB-94-FJ,pesado,MAN,TGX,Max Verstappen,2006
+QL-55-EB,motociclo,Ducati,Panigale,Zé Carlos,2014
+YQ-16-ED,motociclo,Yamaha,YZF,Paula Lima,2003
+FD-49-ZQ,pesado,Kenworth,T680,André Figueira,2003
+TC-06-KI,ligeiro,Toyota,Corolla,Helena Lopes,2001
+IQ-36-QB,ligeiro,Tesla,Model 3,Pedro Santos,2010
+FE-86-ZA,motociclo,BMW,R1250GS,Rita Alves,2021
+HZ-95-ZW,ligeiro,BMW,Série 1,Helena Lopes,2023
+FP-44-EL,ligeiro,Peugeot,208,Paulo Mendes,2005
+BN-21-OI,pesado,MAN,TGX,Paula Lima,2010
+IF-18-LL,ligeiro,Hyundai,i20,João Pereira,2021
+XB-03-FN,motociclo,Vespa,Primavera,Luís Martins,2020
+IA-12-PI,motociclo,Honda,CBR,Ti Manel,2023
+GW-41-BO,ligeiro,Hyundai,i20,Sara Rodrigues,2009
+VJ-70-NR,pesado,Kenworth,T680,Rita Alves,2020
+JB-50-BL,pesado,Mack,Anthem,Miguel Rocha,2005
+IM-95-NR,pesado,Scania,Super,João Pereira,2023
+JZ-30-PU,motociclo,BMW,R1250GS,Hugo Fernandes,2020
+HH-01-NH,pesado,Scania,Super,João Gomes,2010
+PB-84-CI,pesado,DAF,XF,Paulo Mendes,2000
+NC-69-FR,ligeiro,Tesla,Model 3,Carla Nunes,2014
+FU-19-OT,pesado,Iveco,Stralis,José Ribeiro,2000
+PR-06-UJ,motociclo,Kawasaki,Ninja,Helena Lopes,2011
+LB-94-EX,ligeiro,Tesla,Model 3,Helena Lopes,2018
+PM-60-CH,pesado,Mercedes-Benz,Actros,Max Verstappen,2007
+MP-91-AQ,pesado,DAF,XF,André Figueira,2003
+QJ-34-XV,ligeiro,Seat,Ibiza,Hugo Fernandes,2003
+QW-50-UV,pesado,DAF,XF,António Costa,2011
+CA-72-RV,ligeiro,Ford,Fiesta,Zé Carlos,2014
+JV-20-FN,pesado,Mack,Anthem,Sara Rodrigues,2009
+TO-89-OJ,pesado,Volvo,FH,Luís Martins,2010
+QG-61-AU,motociclo,Triumph,Tiger,João Gomes,2019
+AH-92-HK,ligeiro,Ford,Fiesta,Maria Silva,2013
+RL-59-YL,motociclo,Ducati,Panigale,Sara Rodrigues,2005
+UG-38-BH,pesado,Mack,Anthem,Paulo Mendes,2001
+QN-65-XE,ligeiro,Renault,Clio,Maria Silva,2013
+TT-96-IR,pesado,DAF,XF,Zé Carlos,2015
+JF-81-HW,pesado,Volvo,FH,Ana Costa,2008
+LB-90-VP,ligeiro,Volkswagen,Golf,Sofia Almeida,2020
+WY-11-YY,ligeiro,Peugeot,208,João Gomes,2011
+WX-19-EX,pesado,Mercedes-Benz,Actros,Max Verstappen,2006
+IS-15-UV,motociclo,Triumph,Tiger,Maria Silva,2017
+YP-27-YO,motociclo,Yamaha,YZF,Helena Lopes,2024
+SY-83-SD,pesado,Kenworth,T680,José Ribeiro,2016
+UF-38-ZM,pesado,Freightliner,Cascadia,Ana Nascimento,2003
+DE-82-ML,pesado,Kenworth,T680,Carla Nunes,2000
+TW-06-NW,pesado,Kenworth,T680,Rita Alves,2024
+ZS-13-TB,motociclo,Vespa,Primavera,Rita Alves,2007
+YV-47-PE,pesado,Kenworth,T680,António Costa,2000
+FQ-20-HF,pesado,MAN,TGX,Rita Alves,2016
+CG-75-KU,motociclo,Honda,CBR,Marta Ferreira,2009
+HZ-58-PP,ligeiro,Hyundai,i20,Paula Lima,2007
+HO-63-AN,pesado,Scania,Super,Paulo Mendes,2008
+WA-94-DV,pesado,MAN,TGX,Pedro Santos,2009
+XE-98-DU,motociclo,Ducati,Panigale,Miguel Rocha,2001
+WF-89-IS,pesado,Mercedes-Benz,Actros,Luís Martins,2023
+KB-29-FK,pesado,Mack,Anthem,Ana Nascimento,2013
+NK-80-RG,pesado,Mercedes-Benz,Actros,Pedro Santos,2022
+NR-58-JP,pesado,Mercedes-Benz,Actros,André Figueira,2015
+DQ-91-UR,motociclo,Yamaha,YZF,Maria Silva,2012
+OO-68-QG,ligeiro,Volkswagen,Golf,Ti Manel,2009
+NA-72-PI,motociclo,Aprilia,RSV4,Miguel Rocha,2018
+XT-55-TF,motociclo,Aprilia,RSV4,José Ribeiro,2022
+QH-72-DC,pesado,Iveco,Stralis,Miguel Rocha,2002
+UV-35-DZ,ligeiro,Hyundai,i20,Carla Nunes,2021
+PX-06-XP,pesado,Iveco,Stralis,José Ribeiro,2017
+LB-88-DJ,ligeiro,Audi,A3,Luís Martins,2016
+CT-65-ZW,pesado,Scania,Super,Sofia Almeida,2021
+WD-10-ZQ,pesado,Scania,Super,Sara Rodrigues,2024
+ZF-07-HS,pesado,DAF,XF,João Gomes,2016
+UL-25-RX,pesado,Volvo,FH,Marta Ferreira,2008
+CA-62-IK,motociclo,BMW,R1250GS,Hugo Fernandes,2012
+DU-24-EJ,ligeiro,Renault,Clio,Paulo Mendes,2005
+IJ-15-AL,motociclo,Suzuki,GSX-R,Marta Ferreira,2006
+IC-93-OF,pesado,Kenworth,T680,Zé Carlos,2023
+PP-91-QL,pesado,Kenworth,T680,João Pereira,2010
+RI-14-OH,pesado,Scania,Super,João Pereira,2007
+BC-94-EC,motociclo,Harley-Davidson,Sportster,Zé Carlos,2006
+CN-64-BM,motociclo,BMW,R1250GS,Sara Rodrigues,2021
+VL-75-YI,ligeiro,Peugeot,208,Pedro Santos,2006
+RJ-63-HQ,pesado,Scania,Super,Marta Ferreira,2022
+FG-64-GK,ligeiro,Seat,Ibiza,Carla Nunes,2013
+ZI-07-XW,pesado,Iveco,Stralis,Carla Nunes,2003
+YO-75-OT,ligeiro,Seat,Ibiza,Ti Manel,2014
+FT-08-QJ,pesado,Kenworth,T680,Ti Manel,2022
+YC-55-UL,motociclo,Aprilia,RSV4,Max Verstappen,2012
+UU-49-KG,ligeiro,Renault,Clio,Max Verstappen,2019
+QS-46-GN,ligeiro,Toyota,Corolla,João Pereira,2005
+KA-41-JK,pesado,Volvo,FH,Ana Costa,2021
+FJ-44-LT,pesado,Volvo,FH,Maria Oliveira,2021
+CW-95-RJ,pesado,Peterbilt,579,Miguel Rocha,2005
+RX-59-OF,motociclo,Harley-Davidson,Sportster,André Figueira,2010
+GY-31-FW,ligeiro,BMW,Série 1,Marta Ferreira,2015
+LB-08-NM,pesado,Freightliner,Cascadia,Carla Nunes,2008
+XI-45-ZQ,motociclo,BMW,R1250GS,Maria Silva,2001
+PX-16-FT,pesado,Volvo,FH,Zé Carlos,2016
+JQ-14-BB,pesado,DAF,XF,Ana Costa,2014
+GE-04-AC,motociclo,Kawasaki,Ninja,Miguel Rocha,2007
+JC-56-QM,motociclo,Ducati,Panigale,Paula Lima,2023
+XB-69-OU,ligeiro,Tesla,Model 3,João Gomes,2020
+MV-56-LC,ligeiro,Hyundai,i20,Ana Nascimento,2007
+XD-85-CK,pesado,Mercedes-Benz,Actros,Ana Costa,2019
+DD-34-CF,pesado,Iveco,Stralis,Sara Rodrigues,2010
+WK-30-SF,ligeiro,Peugeot,208,João Pereira,2004
+VJ-64-YT,pesado,Kenworth,T680,Paula Lima,2000
+XL-56-KE,motociclo,Yamaha,YZF,António Costa,2023
+KL-16-JV,pesado,Iveco,Stralis,Hugo Fernandes,2009
+IR-24-OR,ligeiro,Tesla,Model 3,José Ribeiro,2012
+ES-99-UY,motociclo,Harley-Davidson,Sportster,Ana Nascimento,2012
+SC-95-TK,motociclo,BMW,R1250GS,Marta Ferreira,2010
+EI-35-PM,pesado,Iveco,Stralis,Pedro Santos,2000
+AW-73-HN,motociclo,Harley-Davidson,Sportster,Helena Lopes,2013
+SF-86-WQ,ligeiro,Volkswagen,Golf,Zé Carlos,2009
+LT-38-BG,pesado,Scania,Super,Helena Lopes,2018
+ES-98-EG,ligeiro,Tesla,Model 3,Sara Rodrigues,2005
+KO-17-ON,pesado,Volvo,FH,André Figueira,2002
+RG-64-FN,ligeiro,Tesla,Model 3,Ana Costa,2005
+LN-27-VP,motociclo,Vespa,Primavera,André Figueira,2010
+ZL-66-TR,pesado,Mercedes-Benz,Actros,Ana Costa,2020
+AP-98-XS,pesado,Mercedes-Benz,Actros,Hugo Fernandes,2010
+HD-62-IN,motociclo,Harley-Davidson,Sportster,João Pereira,2013
+VR-15-JE,ligeiro,Audi,A3,André Figueira,2016
+IB-38-LX,pesado,DAF,XF,João Pereira,2007
+WF-59-VZ,ligeiro,Volkswagen,Golf,Marta Ferreira,2015
+KS-00-NP,pesado,Peterbilt,579,Max Verstappen,2010
+OX-29-RE,motociclo,Kawasaki,Ninja,João Pereira,2000
+IK-88-KB,ligeiro,Toyota,Corolla,Zé Carlos,2005
+YW-72-HJ,ligeiro,Volkswagen,Golf,Rui Gonçalves,2012
+WG-27-EN,pesado,DAF,XF,António Costa,2017
+ZE-65-WA,ligeiro,Toyota,Corolla,Helena Lopes,2023
+IN-16-JG,pesado,MAN,TGX,Miguel Rocha,2001
+MS-48-LT,motociclo,Aprilia,RSV4,João Gomes,2020
+TN-27-VO,ligeiro,BMW,Série 1,Maria Oliveira,2011
+ZG-12-WJ,motociclo,Suzuki,GSX-R,Rita Alves,2000
+XV-61-XV,ligeiro,Toyota,Corolla,Marta Ferreira,2010
+VL-55-YN,ligeiro,BMW,Série 1,Rita Alves,2008
+JH-93-GH,motociclo,BMW,R1250GS,José Ribeiro,2023
+ZG-74-VA,pesado,Mack,Anthem,Maria Silva,2021
+ZY-50-RL,pesado,Kenworth,T680,Helena Lopes,2018
+FM-53-LD,ligeiro,Ford,Fiesta,André Figueira,2019
+CZ-54-CH,motociclo,Harley-Davidson,Sportster,Paulo Mendes,2024
+BI-71-PF,ligeiro,Tesla,Model 3,Sofia Almeida,2009
+OT-01-VQ,ligeiro,Renault,Clio,António Costa,2017
+PZ-56-CX,ligeiro,BMW,Série 1,Ti Manel,2010
+JX-11-OE,motociclo,Yamaha,YZF,Sara Rodrigues,2010
+JN-98-UF,ligeiro,BMW,Série 1,Ana Costa,2005
+MU-62-VM,motociclo,Honda,CBR,Miguel Rocha,2023
+QQ-13-JR,ligeiro,Volkswagen,Golf,Ti Manel,2008
+NE-25-KF,pesado,Scania,Super,José Ribeiro,2021
+GK-18-BP,motociclo,Aprilia,RSV4,Helena Lopes,2019
+EK-30-GR,ligeiro,Renault,Clio,Paula Lima,2009
+DC-25-KT,ligeiro,Hyundai,i20,Rita Alves,2019
+QB-48-UX,pesado,Iveco,Stralis,Carla Nunes,2009
+ES-50-QC,pesado,Iveco,Stralis,André Figueira,2024
+OR-90-VK,ligeiro,Audi,A3,João Pereira,2002
+LH-97-WG,ligeiro,Toyota,Corolla,Marta Ferreira,2021
+PF-65-XW,pesado,MAN,TGX,João Gomes,2021
+EF-90-VS,motociclo,Honda,CBR,Rui Gonçalves,2000
+JH-36-DP,motociclo,Honda,CBR,Maria Oliveira,2013
+KJ-28-EH,pesado,Mack,Anthem,Ana Nascimento,2005
+JC-46-DJ,pesado,Volvo,FH,Rui Gonçalves,2016
+IK-05-RB,pesado,Freightliner,Cascadia,Pedro Santos,2004
+NG-96-RS,pesado,Kenworth,T680,José Ribeiro,2002
+LL-12-HH,motociclo,Suzuki,GSX-R,João Pereira,2016
+VF-12-OZ,pesado,Iveco,Stralis,Sara Rodrigues,2010
+JW-84-QH,pesado,Mercedes-Benz,Actros,Zé Carlos,2019
+OD-85-WS,ligeiro,Volkswagen,Golf,João Pereira,2012
+CP-18-RD,pesado,Kenworth,T680,Maria Silva,2022
+KZ-91-HX,motociclo,Suzuki,GSX-R,Ana Costa,2010
+IR-94-EH,motociclo,Vespa,Primavera,Paulo Mendes,2005
+GC-91-EL,ligeiro,Renault,Clio,Miguel Rocha,2005
+NP-06-CX,ligeiro,Seat,Ibiza,Sara Rodrigues,2010
+CA-83-MI,motociclo,Honda,CBR,Marta Ferreira,2023
+CV-69-TA,motociclo,Kawasaki,Ninja,Marta Ferreira,2013
+TG-25-QY,pesado,DAF,XF,João Gomes,2001
+WF-00-TG,pesado,Freightliner,Cascadia,Sofia Almeida,2016
+AV-50-RG,motociclo,Honda,CBR,João Gomes,2003
+GE-78-YM,pesado,Peterbilt,579,Paulo Mendes,2012
+SO-11-OH,pesado,Scania,Super,Paula Lima,2000
+YF-85-WY,ligeiro,BMW,Série 1,Pedro Santos,2009
+IF-67-AU,pesado,Mack,Anthem,Marta Ferreira,2008
+QM-96-ZZ,ligeiro,Audi,A3,Miguel Rocha,2002
+DN-30-ER,pesado,Peterbilt,579,João Gomes,2021
+US-58-LW,pesado,Volvo,FH,Marta Ferreira,2004
+QW-46-QO,motociclo,Aprilia,RSV4,Rita Alves,2000
+MF-34-RW,ligeiro,Audi,A3,Hugo Fernandes,2010
+PX-68-KD,pesado,MAN,TGX,Max Verstappen,2001
+OC-64-TS,motociclo,Triumph,Tiger,Paulo Mendes,2000
+SO-06-IF,motociclo,Aprilia,RSV4,Sara Rodrigues,2021
+VD-04-XP,pesado,DAF,XF,Miguel Rocha,2018
+OO-06-ZZ,ligeiro,Toyota,Corolla,Miguel Rocha,2006
+XX-02-TV,ligeiro,Ford,Fiesta,José Ribeiro,2018
+KK-00-TC,motociclo,Ducati,Panigale,Ana Costa,2021
+NA-60-ZD,ligeiro,Seat,Ibiza,António Costa,2016
+IB-47-AV,motociclo,Honda,CBR,João Gomes,2009
+IC-63-UQ,ligeiro,Hyundai,i20,Rita Alves,2015
+HD-03-PW,ligeiro,Peugeot,208,João Gomes,2013
+CP-88-PJ,ligeiro,Audi,A3,Ana Costa,2015
+NV-95-FO,motociclo,Harley-Davidson,Sportster,Marta Ferreira,2006
+RW-12-RP,ligeiro,Ford,Fiesta,Maria Oliveira,2014
+BN-13-KM,pesado,Volvo,FH,Carla Nunes,2000
+CF-44-YE,ligeiro,Audi,A3,Maria Oliveira,2004
+QQ-86-AX,ligeiro,BMW,Série 1,João Gomes,2001
+NV-47-JD,pesado,MAN,TGX,Sara Rodrigues,2021
+YO-01-ZE,motociclo,Kawasaki,Ninja,Marta Ferreira,2019
+ZD-70-DP,pesado,Freightliner,Cascadia,António Costa,2016
+SH-81-PX,pesado,Volvo,FH,Ana Nascimento,2008
+EF-84-KU,pesado,Volvo,FH,João Gomes,2009
+QZ-18-IF,motociclo,Honda,CBR,João Pereira,2017
+FC-02-HC,motociclo,Vespa,Primavera,Carla Nunes,2008
+RU-25-WS,motociclo,Yamaha,YZF,Max Verstappen,2010
+BS-45-BZ,pesado,Freightliner,Cascadia,Pedro Santos,2001
+KC-35-JO,ligeiro,Tesla,Model 3,Ana Costa,2002
+SZ-02-FZ,motociclo,Suzuki,GSX-R,Maria Silva,2015
+UH-45-DE,motociclo,Suzuki,GSX-R,Max Verstappen,2010
+DS-09-OK,motociclo,Yamaha,YZF,Max Verstappen,2023
+KO-40-PM,motociclo,BMW,R1250GS,João Pereira,2006
+GY-11-FA,pesado,MAN,TGX,Luís Martins,2001
+DW-96-NE,ligeiro,Renault,Clio,Carla Nunes,2013
+OZ-07-BK,pesado,Volvo,FH,André Figueira,2013
+IC-70-KS,ligeiro,Volkswagen,Golf,João Pereira,2014
+OZ-36-CR,pesado,Volvo,FH,Sara Rodrigues,2002
+HC-63-QE,motociclo,BMW,R1250GS,Sofia Almeida,2007
+JB-98-AS,pesado,Freightliner,Cascadia,André Figueira,2019
+JY-21-UY,pesado,Mack,Anthem,Pedro Santos,2000
+WK-51-YA,motociclo,Honda,CBR,João Gomes,2006
+KH-24-KD,motociclo,Ducati,Panigale,João Pereira,2011
+NZ-66-WV,pesado,Scania,Super,Sara Rodrigues,2004
+SL-19-WG,pesado,Mack,Anthem,Ti Manel,2001
+FE-43-GQ,pesado,Scania,Super,Luís Martins,2003
+IO-35-HF,ligeiro,Volkswagen,Golf,Max Verstappen,2017
+PK-88-JP,pesado,Mack,Anthem,Max Verstappen,2024
+GM-79-QG,ligeiro,Tesla,Model 3,Marta Ferreira,2007
+RP-82-CA,ligeiro,Ford,Fiesta,João Gomes,2003
+NE-99-RH,motociclo,Triumph,Tiger,Paulo Mendes,2005
+SV-28-TY,pesado,MAN,TGX,José Ribeiro,2024
+DH-42-KO,pesado,DAF,XF,André Figueira,2002
+UE-22-EX,ligeiro,Seat,Ibiza,Sara Rodrigues,2001
+JU-65-CO,ligeiro,BMW,Série 1,João Gomes,2004
+PK-22-YC,pesado,Mack,Anthem,João Pereira,2002
+KK-28-JX,motociclo,Triumph,Tiger,Marta Ferreira,2010
+SC-07-SD,pesado,Mack,Anthem,Sara Rodrigues,2024
+GV-73-OL,motociclo,Vespa,Primavera,Ti Manel,2019
+WM-94-XU,ligeiro,Toyota,Corolla,Luís Martins,2015
+HD-76-UQ,motociclo,Aprilia,RSV4,Helena Lopes,2019
+GR-36-YP,ligeiro,Peugeot,208,João Pereira,2017
+VW-54-ZC,ligeiro,Renault,Clio,Ana Nascimento,2009
+LQ-75-CX,pesado,Mack,Anthem,Ana Costa,2022
+XV-82-PX,motociclo,Vespa,Primavera,João Pereira,2011
+ME-13-EZ,motociclo,Yamaha,YZF,Sara Rodrigues,2002
+VH-11-GE,pesado,Kenworth,T680,Max Verstappen,2003
+RS-87-AA,motociclo,Harley-Davidson,Sportster,José Ribeiro,2017
+NX-76-CV,motociclo,Honda,CBR,Paulo Mendes,2011
+VD-79-MF,ligeiro,BMW,Série 1,Hugo Fernandes,2000
+WQ-73-WV,motociclo,BMW,R1250GS,Rui Gonçalves,2003
+OJ-30-JE,motociclo,Vespa,Primavera,Maria Silva,2007
+CP-55-IY,motociclo,Vespa,Primavera,Rita Alves,2022
+YV-89-WH,pesado,Mack,Anthem,Max Verstappen,2012
+NL-60-TW,motociclo,Yamaha,YZF,Marta Ferreira,2003
+ZI-30-XH,ligeiro,Ford,Fiesta,Miguel Rocha,2008
+US-71-FC,pesado,Peterbilt,579,Ana Costa,2012
+LJ-66-MZ,pesado,DAF,XF,Luís Martins,2019
+YT-62-DQ,pesado,Kenworth,T680,Paulo Mendes,2016
+SN-99-LZ,pesado,DAF,XF,Sofia Almeida,2009
+KA-97-BT,ligeiro,Peugeot,208,Rita Alves,2000
+HJ-98-HI,motociclo,Vespa,Primavera,António Costa,2023
+TW-23-YL,ligeiro,Toyota,Corolla,Max Verstappen,2007
+QS-15-YR,pesado,Scania,Super,João Pereira,2024
+SE-58-YZ,motociclo,Harley-Davidson,Sportster,Ana Costa,2023
+OB-75-MM,ligeiro,Renault,Clio,Rui Gonçalves,2004
+BB-38-KF,pesado,MAN,TGX,Max Verstappen,2024
+RM-75-XQ,pesado,Scania,Super,André Figueira,2006
+EN-87-ZI,motociclo,Aprilia,RSV4,António Costa,2007
+SL-40-XK,ligeiro,Renault,Clio,Paulo Mendes,2020
+PA-42-XP,motociclo,Suzuki,GSX-R,Rui Gonçalves,2005
+QR-88-ZI,ligeiro,Volkswagen,Golf,Max Verstappen,2021
+UK-20-ZY,motociclo,Vespa,Primavera,Maria Silva,2010
+GX-13-DH,ligeiro,Toyota,Corolla,Hugo Fernandes,2011
+JC-24-YE,motociclo,Triumph,Tiger,Sofia Almeida,2001
+PE-66-RN,pesado,Mercedes-Benz,Actros,Ti Manel,2017
+JZ-17-PV,ligeiro,Hyundai,i20,Hugo Fernandes,2000
+ZX-10-AV,pesado,Scania,Super,Ana Costa,2006
+GM-91-ZS,motociclo,Suzuki,GSX-R,Miguel Rocha,2018
+WI-69-NC,motociclo,Harley-Davidson,Sportster,Sara Rodrigues,2015
+LV-24-GY,motociclo,Aprilia,RSV4,Ana Nascimento,2000
+VW-77-QY,pesado,Mack,Anthem,Carla Nunes,2014
+AZ-99-NE,pesado,Freightliner,Cascadia,Maria Silva,2008
+VH-68-FK,pesado,Scania,Super,Sofia Almeida,2008
+VP-20-RN,pesado,DAF,XF,Luís Martins,2016
+RY-01-KK,motociclo,BMW,R1250GS,Paula Lima,2002
+CY-94-BH,motociclo,Ducati,Panigale,Luís Martins,2022
+SE-37-DP,motociclo,Yamaha,YZF,Zé Carlos,2011
+DP-08-LP,pesado,Iveco,Stralis,José Ribeiro,2000
+QH-84-HK,motociclo,Ducati,Panigale,José Ribeiro,2021
+ZA-50-TQ,motociclo,Vespa,Primavera,Maria Silva,2007
+NI-10-BG,pesado,Volvo,FH,Maria Silva,2001
+QK-37-IU,motociclo,Aprilia,RSV4,Ti Manel,2006
+SZ-78-GX,pesado,MAN,TGX,João Pereira,2007
+GW-81-YN,motociclo,Aprilia,RSV4,André Figueira,2000
+IN-42-GV,pesado,DAF,XF,João Gomes,2004
+OW-94-LQ,motociclo,Yamaha,YZF,José Ribeiro,2010
+GH-80-AV,pesado,Mercedes-Benz,Actros,Miguel Rocha,2019
+GT-09-LE,motociclo,Harley-Davidson,Sportster,Ana Nascimento,2003
+VA-41-KQ,ligeiro,Ford,Fiesta,Marta Ferreira,2012
+XY-32-KN,motociclo,Aprilia,RSV4,Maria Silva,2017
+DZ-87-ZS,pesado,Kenworth,T680,Rui Gonçalves,2008
+TC-46-EQ,motociclo,Suzuki,GSX-R,Ti Manel,2021
+BR-90-SS,ligeiro,Tesla,Model 3,Carla Nunes,2019
+SH-18-JR,motociclo,Suzuki,GSX-R,João Gomes,2004
+TU-21-KU,ligeiro,Renault,Clio,Zé Carlos,2022
+TB-52-IQ,ligeiro,Ford,Fiesta,Helena Lopes,2004
+TN-66-MG,motociclo,Aprilia,RSV4,Miguel Rocha,2012
+XO-94-VF,pesado,Volvo,FH,António Costa,2000
+KA-55-LS,motociclo,Ducati,Panigale,Hugo Fernandes,2009
+UU-28-BU,pesado,Mack,Anthem,Sofia Almeida,2021
+EL-18-GK,pesado,Scania,Super,Sofia Almeida,2007
+FN-57-PA,ligeiro,Audi,A3,Sofia Almeida,2010
+BR-45-ME,motociclo,Kawasaki,Ninja,Maria Oliveira,2001
+GW-65-GU,ligeiro,Toyota,Corolla,Zé Carlos,2023
+TU-13-AB,ligeiro,BMW,Série 1,Sara Rodrigues,2019
+AD-85-YA,pesado,Peterbilt,579,André Figueira,2012
+RM-75-XU,ligeiro,Ford,Fiesta,José Ribeiro,2004
+BC-54-ZZ,ligeiro,Audi,A3,Hugo Fernandes,2018
+QX-41-BA,motociclo,Kawasaki,Ninja,Zé Carlos,2009
+IL-75-CF,pesado,Mack,Anthem,Maria Silva,2019
+DL-57-MQ,ligeiro,Seat,Ibiza,Ana Nascimento,2013
+IC-88-SC,ligeiro,Hyundai,i20,Carla Nunes,2016
+TT-82-IT,motociclo,Ducati,Panigale,Miguel Rocha,2019
+KQ-01-QC,motociclo,Vespa,Primavera,António Costa,2009
+YE-93-HT,motociclo,Triumph,Tiger,João Gomes,2002
+OD-17-LY,pesado,MAN,TGX,João Pereira,2007
+DB-08-XN,pesado,Mack,Anthem,Hugo Fernandes,2012
+QN-62-ZG,pesado,Kenworth,T680,Luís Martins,2014
+JH-71-DN,motociclo,Kawasaki,Ninja,Maria Silva,2004
+TV-61-AI,pesado,Iveco,Stralis,Maria Oliveira,2010
+HV-29-NR,pesado,Volvo,FH,Maria Silva,2017
+FC-46-YH,motociclo,Harley-Davidson,Sportster,Maria Silva,2014
+FW-21-UL,pesado,Peterbilt,579,Zé Carlos,2006
+EN-59-XE,pesado,Scania,Super,Luís Martins,2015
+DV-98-RW,motociclo,Vespa,Primavera,Carla Nunes,2005
+TQ-85-MM,motociclo,Vespa,Primavera,Hugo Fernandes,2010
+RI-42-TG,pesado,Mercedes-Benz,Actros,Helena Lopes,2023
+EJ-44-WD,ligeiro,Toyota,Corolla,Paula Lima,2001
+RD-16-WJ,ligeiro,BMW,Série 1,Ana Nascimento,2001
+NV-60-BY,motociclo,Kawasaki,Ninja,Max Verstappen,2016
+IV-40-UT,pesado,Freightliner,Cascadia,Sofia Almeida,2023
+GH-64-ZK,ligeiro,Tesla,Model 3,Marta Ferreira,2004
+YF-02-CF,motociclo,Triumph,Tiger,Sofia Almeida,2011
+AJ-65-NT,ligeiro,Volkswagen,Golf,Rita Alves,2021
+GE-93-GJ,ligeiro,Tesla,Model 3,Sofia Almeida,2019
+CM-41-PT,motociclo,BMW,R1250GS,Zé Carlos,2007
+DX-52-DO,pesado,Peterbilt,579,Pedro Santos,2002
+EX-53-OQ,motociclo,Kawasaki,Ninja,Carla Nunes,2023
+MB-15-GH,ligeiro,Peugeot,208,Ana Nascimento,2010
+DA-33-MA,ligeiro,Toyota,Corolla,Zé Carlos,2024
+DV-99-PG,motociclo,Honda,CBR,André Figueira,2020
+OR-87-GB,pesado,Iveco,Stralis,Marta Ferreira,2016
+UH-08-KX,ligeiro,Tesla,Model 3,Maria Silva,2007
+QE-51-UQ,motociclo,Yamaha,YZF,Paulo Mendes,2014
+TM-19-DI,motociclo,Honda,CBR,Zé Carlos,2004
+MX-63-JV,pesado,Kenworth,T680,Carla Nunes,2010
+PB-61-OS,pesado,Freightliner,Cascadia,Ana Costa,2006
+SW-36-RP,pesado,Peterbilt,579,Max Verstappen,2003
+KS-50-NI,ligeiro,BMW,Série 1,Marta Ferreira,2007
+MF-34-IR,ligeiro,Toyota,Corolla,Pedro Santos,2010
+JC-15-IW,motociclo,Harley-Davidson,Sportster,Marta Ferreira,2005
+LM-26-OL,pesado,Peterbilt,579,João Gomes,2001
+GY-64-DL,ligeiro,Volkswagen,Golf,André Figueira,2009
+XW-58-BW,pesado,Peterbilt,579,Max Verstappen,2010
+QY-86-QA,motociclo,Suzuki,GSX-R,Maria Oliveira,2002
+NC-60-JD,pesado,Mercedes-Benz,Actros,Sara Rodrigues,2023
+TM-40-OR,pesado,Kenworth,T680,Marta Ferreira,2011
+DO-46-JH,pesado,MAN,TGX,Carla Nunes,2006
+MZ-15-XH,motociclo,Aprilia,RSV4,Sofia Almeida,2019
+DY-75-IF,motociclo,Aprilia,RSV4,Helena Lopes,2007
+MB-81-TW,pesado,Volvo,FH,Luís Martins,2005
+HY-23-NA,ligeiro,Volkswagen,Golf,Pedro Santos,2000
+VX-48-TW,pesado,Freightliner,Cascadia,Luís Martins,2011
+NK-93-YY,ligeiro,Seat,Ibiza,Ana Nascimento,2024
+TL-50-EQ,motociclo,Triumph,Tiger,Max Verstappen,2008
+PJ-87-VD,ligeiro,Hyundai,i20,Paula Lima,2000
+UD-71-XW,motociclo,Ducati,Panigale,Ana Costa,2010
+XP-24-SW,motociclo,Aprilia,RSV4,Helena Lopes,2002
+MM-18-JP,motociclo,Vespa,Primavera,João Gomes,2001
+CT-95-VJ,ligeiro,Peugeot,208,José Ribeiro,2014
+GO-99-CP,motociclo,Aprilia,RSV4,João Gomes,2023
+LI-58-DE,ligeiro,Tesla,Model 3,Paulo Mendes,2003
+WJ-61-ES,ligeiro,Toyota,Corolla,Carla Nunes,2007
+HM-69-AC,ligeiro,Volkswagen,Golf,Rita Alves,2010
+WX-61-KD,motociclo,BMW,R1250GS,Paulo Mendes,2013
+RV-18-QZ,pesado,Volvo,FH,André Figueira,2013
+HR-58-XJ,ligeiro,Hyundai,i20,Sara Rodrigues,2019
+OS-88-VC,motociclo,Ducati,Panigale,Paulo Mendes,2010
+SM-76-AD,ligeiro,Tesla,Model 3,Sofia Almeida,2011
+DY-77-VB,pesado,DAF,XF,Helena Lopes,2012
+ZS-32-HU,ligeiro,Volkswagen,Golf,Ana Costa,2000
+GQ-19-ZE,ligeiro,BMW,Série 1,Rui Gonçalves,2010
+MM-11-JP,pesado,Iveco,Stralis,João Gomes,2003
+JV-67-PV,motociclo,Honda,CBR,Luís Martins,2006
+GR-82-ZR,pesado,Freightliner,Cascadia,Sara Rodrigues,2010
+IK-64-VY,motociclo,Honda,CBR,Pedro Santos,2012
+AU-60-OB,ligeiro,Tesla,Model 3,André Figueira,2002
+UO-01-XC,motociclo,Yamaha,YZF,Helena Lopes,2010
+ZC-03-SO,ligeiro,Toyota,Corolla,Luís Martins,2023
+ZY-65-SI,pesado,Mack,Anthem,Pedro Santos,2019
+CL-14-RJ,ligeiro,Renault,Clio,João Gomes,2010
+LA-88-UK,ligeiro,Peugeot,208,André Figueira,2018
+RM-01-YG,pesado,Mack,Anthem,Luís Martins,2001
+PZ-44-AC,pesado,MAN,TGX,Paulo Mendes,2015
+PS-60-UM,ligeiro,Ford,Fiesta,Carla Nunes,2013
+TF-40-YK,pesado,Iveco,Stralis,Hugo Fernandes,2020
+LC-67-IY,motociclo,Triumph,Tiger,Hugo Fernandes,2000
+IR-57-YS,ligeiro,Tesla,Model 3,Maria Silva,2019
+JI-69-OV,motociclo,Ducati,Panigale,Helena Lopes,2017
+WP-69-WA,ligeiro,BMW,Série 1,Maria Silva,2020
+UQ-19-VA,pesado,Kenworth,T680,Helena Lopes,2024
+NI-98-GP,ligeiro,BMW,Série 1,Helena Lopes,2002
+IM-05-QF,pesado,Peterbilt,579,Sofia Almeida,2005
+DL-59-RJ,ligeiro,Peugeot,208,Pedro Santos,2017
+WR-74-VR,ligeiro,Hyundai,i20,João Gomes,2008
+DN-90-TZ,motociclo,Triumph,Tiger,João Gomes,2021
+PJ-87-WC,motociclo,Triumph,Tiger,Max Verstappen,2013
+II-34-GR,ligeiro,Toyota,Corolla,José Ribeiro,2020
+JR-40-WW,pesado,Iveco,Stralis,Sara Rodrigues,2000
+NK-03-SR,motociclo,Yamaha,YZF,Pedro Santos,2010
+GR-55-IA,pesado,Iveco,Stralis,Paula Lima,2007
+IJ-90-ZW,ligeiro,BMW,Série 1,Ana Nascimento,2011
+EI-29-TC,pesado,Iveco,Stralis,Paulo Mendes,2008
+DQ-84-SR,ligeiro,Peugeot,208,Hugo Fernandes,2021
+MK-40-ZD,ligeiro,BMW,Série 1,Paulo Mendes,2021
+DB-43-QI,pesado,Mercedes-Benz,Actros,Rita Alves,2012
+SH-37-XX,motociclo,Honda,CBR,João Pereira,2012
+NQ-16-IM,ligeiro,BMW,Série 1,Rita Alves,2016
+QH-94-YD,ligeiro,Audi,A3,Paulo Mendes,2017
+EZ-41-EE,pesado,Mack,Anthem,José Ribeiro,2019
+SH-85-EY,pesado,MAN,TGX,Paulo Mendes,2012
+NV-44-PG,pesado,Scania,Super,Carla Nunes,2010
+LW-93-QT,motociclo,Ducati,Panigale,António Costa,2016
+BP-86-BM,motociclo,Triumph,Tiger,Marta Ferreira,2018
+TL-22-OJ,ligeiro,BMW,Série 1,Rui Gonçalves,2001
+GE-96-EA,motociclo,Aprilia,RSV4,Luís Martins,2023
+ED-98-AD,ligeiro,Seat,Ibiza,Maria Oliveira,2015
+HK-98-TF,ligeiro,Tesla,Model 3,Hugo Fernandes,2015
+LC-17-JI,ligeiro,Seat,Ibiza,Hugo Fernandes,2023
+FG-89-JF,pesado,MAN,TGX,Sara Rodrigues,2002
+XD-62-TX,ligeiro,BMW,Série 1,Max Verstappen,2017
+WE-11-LY,motociclo,Kawasaki,Ninja,Maria Oliveira,2014
+SG-57-QJ,ligeiro,Tesla,Model 3,Paula Lima,2006
+GY-23-FF,ligeiro,Audi,A3,Zé Carlos,2024
+FM-07-YH,ligeiro,BMW,Série 1,Max Verstappen,2011
+CO-24-YX,pesado,Kenworth,T680,Miguel Rocha,2011
+XV-30-BS,ligeiro,Ford,Fiesta,Sofia Almeida,2009
+FS-48-BJ,pesado,Volvo,FH,Hugo Fernandes,2010
+ZR-98-BC,motociclo,Harley-Davidson,Sportster,Pedro Santos,2003
+IY-38-KE,ligeiro,Toyota,Corolla,Sara Rodrigues,2019
+XK-59-RN,motociclo,Triumph,Tiger,Max Verstappen,2015
+RM-89-UU,pesado,Mack,Anthem,Max Verstappen,2001
+NK-72-YC,pesado,Volvo,FH,Marta Ferreira,2008
+VW-19-RP,pesado,DAF,XF,Rui Gonçalves,2002
+IG-07-WO,motociclo,Kawasaki,Ninja,João Pereira,2012
+UA-74-KO,ligeiro,BMW,Série 1,Helena Lopes,2013
+RP-66-DB,pesado,Peterbilt,579,Ti Manel,2001
+BD-40-HM,pesado,Freightliner,Cascadia,Zé Carlos,2011
+LJ-02-NU,motociclo,Harley-Davidson,Sportster,Rui Gonçalves,2020
+QN-32-AN,pesado,Peterbilt,579,Ana Nascimento,2022
+KF-93-RP,pesado,DAF,XF,Carla Nunes,2000
+GR-48-QV,motociclo,Vespa,Primavera,João Gomes,2004
+EA-82-FJ,pesado,Iveco,Stralis,Rita Alves,2016
+BP-67-BP, ligeiro, Tesla, Corolla, João Pereira, 2020
+KA-59-KA, ligeiro, Ducati, Panigale, Sofia Almeida, 1984
+FR-94-FR, pesado, Ducati, YZF, Hugo Fernandes, 2015
+VG-92-VG, pesado, Scania, T680, José Ribeiro, 1981
+XV-69-XV, pesado, Yamaha, Boss, Hugo Fernandes, 2024
+JW-18-JW, motociclo, Scania, TGX, José Ribeiro, 1983
+OW-30-OW, pesado, Kenworth, Model 3, José Ribeiro, 1972
+UK-78-UK, pesado, MAN, Model 3, José Ribeiro, 2021
+XB-55-XB, ligeiro, Toyota, Ibiza, Carla Nunes, 1984
+NN-90-NN, ligeiro, Tesla, Ibiza, Carla Nunes, 1979
+JQ-13-JQ, ligeiro, Seat, Panigale, Maria Silva, 2017
+XE-01-XE, pesado, Seat, T680, Sofia Almeida, 1993
+KP-73-KP, pesado, Ducati, YZF, Ana Costa, 2007
+LZ-34-LZ, pesado, Harley-Davidson, Model 3, José Ribeiro, 2017
+WH-78-WH, ligeiro, Tesla, YZF, Carla Nunes, 2011
+FW-36-FW, motociclo, Kenworth, Model 3, José Ribeiro, 1983
+NA-53-NA, ligeiro, Tesla, T680, Sofia Almeida, 1972
+KE-18-KE, pesado, Toyota, T680, Ana Costa, 1993
+AG-00-AG, pesado, Yamaha, i20, Ana Costa, 2006
+KK-21-KK, motociclo, Toyota, Model 3, Carla Nunes, 1982
+OC-53-OC, pesado, MAN, Boss, João Pereira, 2015
+QD-51-QD, ligeiro, Seat, Corolla, Sofia Almeida, 2005
+EE-75-EE, motociclo, Toyota, YZF, Carla Nunes, 1985
+WA-88-WA, motociclo, MAN, Model 3, Carla Nunes, 2004
+AW-23-AW, ligeiro, Tesla, Panigale, Hugo Fernandes, 1995
+TH-48-TH, motociclo, MAN, TGX, Sofia Almeida, 1973
+AC-11-AC, ligeiro, Kenworth, T680, Hugo Fernandes, 1995
+PG-84-PG, ligeiro, Seat, Corolla, Hugo Fernandes, 1994
+KO-59-KO, motociclo, Tesla, Panigale, Ana Costa, 1987
+GY-55-GY, ligeiro, MAN, Panigale, Ana Costa, 1994
+BM-07-BM, ligeiro, Tesla, i20, Ana Costa, 1982
+MT-65-MT, ligeiro, Kenworth, YZF, Carla Nunes, 1970
+RV-39-RV, motociclo, MAN, Boss, José Ribeiro, 1995
+LR-16-LR, ligeiro, Scania, T680, Sofia Almeida, 2023
+RS-19-RS, pesado, Toyota, Super, José Ribeiro, 1981
+EF-77-EF, motociclo, MAN, Ibiza, Carla Nunes, 2000
+WS-02-WS, motociclo, Toyota, Super, Carla Nunes, 1970
+RY-55-RY, ligeiro, Kenworth, TGX, Hugo Fernandes, 1993
+IT-38-IT, motociclo, Kenworth, Ibiza, Sofia Almeida, 2018
+HV-78-HV, ligeiro, Ducati, TGX, Carla Nunes, 2020
+PA-45-PA, pesado, Ducati, Super, João Pereira, 2004
+UR-13-UR, ligeiro, Tesla, Model 3, José Ribeiro, 2010
+JW-05-JW, pesado, Harley-Davidson, Corolla, Sofia Almeida, 1972
+RY-17-RY, ligeiro, Toyota, Boss, João Pereira, 2010
+VS-69-VS, motociclo, Seat, Model 3, João Pereira, 1994
+KH-77-KH, pesado, Scania, Panigale, Hugo Fernandes, 1994
+QL-95-QL, motociclo, Toyota, T680, Carla Nunes, 1973
+SU-84-SU, motociclo, Seat, Ibiza, Carla Nunes, 1974
+QD-26-QD, ligeiro, Kenworth, Super, Maria Silva, 2001
+RA-62-RA, pesado, Harley-Davidson, TGX, José Ribeiro, 2016
+XP-97-XP, ligeiro, Tesla, T680, Maria Silva, 1972
+DJ-12-DJ, ligeiro, MAN, YZF, José Ribeiro, 1983
+KB-27-KB, ligeiro, Yamaha, YZF, Hugo Fernandes, 1993
+JP-12-JP, pesado, Kenworth, Corolla, Carla Nunes, 2012
+XV-23-XV, pesado, Yamaha, Super, Maria Silva, 1991
+IS-90-IS, ligeiro, Scania, YZF, José Ribeiro, 1977
+XU-89-XU, ligeiro, Ducati, Boss, Sofia Almeida, 2015
+IE-92-IE, ligeiro, Harley-Davidson, Ibiza, Carla Nunes, 1981
+GS-36-GS, motociclo, Kenworth, Model 3, Hugo Fernandes, 2018
+IQ-29-IQ, ligeiro, Kenworth, Model 3, Hugo Fernandes, 2017
+LS-95-LS, pesado, Ducati, Boss, Ana Costa, 1972
+NH-68-NH, pesado, MAN, Model 3, José Ribeiro, 1981
+MK-10-MK, pesado, Tesla, Super, Sofia Almeida, 2011
+NK-98-NK, ligeiro, Kenworth, Model 3, Ana Costa, 1986
+GP-61-GP, motociclo, Kenworth, Ibiza, João Pereira, 2004
+SI-76-SI, pesado, Kenworth, T680, Maria Silva, 1992
+FV-88-FV, ligeiro, Scania, T680, João Pereira, 2019
+CZ-42-CZ, motociclo, Kenworth, Boss, João Pereira, 1988
+IF-18-IF, pesado, Harley-Davidson, YZF, Maria Silva, 2008
+GV-93-GV, motociclo, Ducati, Model 3, José Ribeiro, 2001
+OV-44-OV, pesado, Toyota, Panigale, Sofia Almeida, 1971
+DP-45-DP, pesado, Scania, Panigale, José Ribeiro, 2002
+YG-40-YG, ligeiro, Tesla, Ibiza, Ana Costa, 2009
+YU-77-YU, ligeiro, Yamaha, Super, Ana Costa, 2020
+GB-28-GB, motociclo, Kenworth, Super, José Ribeiro, 2004
+NB-20-NB, pesado, Honda, Model 3, João Pereira, 1994
+AK-09-AK, pesado, Seat, i20, Hugo Fernandes, 2022
+WU-43-WU, ligeiro, Ducati, T680, Ana Costa, 1994
+YG-48-YG, ligeiro, Seat, Ibiza, Carla Nunes, 1971
+NV-48-NV, pesado, MAN, T680, Carla Nunes, 2000
+MD-48-MD, motociclo, Tesla, TGX, João Pereira, 1981
+KE-76-KE, motociclo, Yamaha, TGX, João Pereira, 1989
+EB-19-EB, motociclo, Harley-Davidson, Panigale, Carla Nunes, 2005
+BF-22-BF, ligeiro, Toyota, TGX, Carla Nunes, 1992
+AU-73-AU, pesado, MAN, Super, Maria Silva, 2005
+OZ-64-OZ, motociclo, Toyota, Panigale, Hugo Fernandes, 1975
+MN-54-MN, ligeiro, Honda, YZF, Ana Costa, 2012
+ZD-26-ZD, ligeiro, Honda, TGX, João Pereira, 2000
+WH-12-WH, ligeiro, Tesla, YZF, Sofia Almeida, 2018
+OP-47-OP, pesado, Toyota, i20, João Pereira, 1986
+VV-90-VV, pesado, Kenworth, YZF, Ana Costa, 2002
+VB-42-VB, ligeiro, Kenworth, YZF, João Pereira, 2019
+EP-76-EP, ligeiro, Scania, Super, José Ribeiro, 1972
+CS-21-CS, motociclo, MAN, T680, Sofia Almeida, 2011
+PV-62-PV, motociclo, Seat, Model 3, Sofia Almeida, 1986
+CS-77-CS, motociclo, Yamaha, T680, Sofia Almeida, 1987
+DQ-55-DQ, ligeiro, Harley-Davidson, Panigale, João Pereira, 1993
+DZ-73-DZ, motociclo, Toyota, Super, Sofia Almeida, 1987
+CY-01-CY, pesado, Toyota, Model 3, Ana Costa, 1986
+CU-28-CU, motociclo, Tesla, YZF, Maria Silva, 1974
+TN-73-TN, pesado, Kenworth, Panigale, Ana Costa, 1999
+IA-66-IA, ligeiro, MAN, Panigale, Hugo Fernandes, 2023
+DC-19-DC, ligeiro, Honda, TGX, Maria Silva, 2016
+ZL-28-ZL, motociclo, Scania, i20, Carla Nunes, 1990
+MA-03-MA, motociclo, Yamaha, T680, Hugo Fernandes, 2009
+SF-87-SF, ligeiro, Ducati, Boss, Hugo Fernandes, 2020
+WE-29-WE, pesado, Harley-Davidson, TGX, Hugo Fernandes, 2018
+JA-97-JA, pesado, MAN, Corolla, Sofia Almeida, 1987
+UP-72-UP, pesado, Tesla, Boss, José Ribeiro, 2011
+DU-29-DU, pesado, Tesla, Panigale, José Ribeiro, 2003
+MJ-41-MJ, ligeiro, Yamaha, Corolla, Hugo Fernandes, 1976
+XZ-87-XZ, motociclo, Honda, Boss, Sofia Almeida, 2016
+UP-22-UP, motociclo, Ducati, Corolla, Hugo Fernandes, 1981
+RH-24-RH, motociclo, Kenworth, T680, José Ribeiro, 2007
+CP-83-CP, ligeiro, MAN, YZF, Sofia Almeida, 1994
+FG-42-FG, pesado, Yamaha, Corolla, Ana Costa, 1975
+TQ-29-TQ, ligeiro, Ducati, YZF, Carla Nunes, 1988
+BO-73-BO, ligeiro, Tesla, Super, Maria Silva, 1996
+RB-98-RB, motociclo, Harley-Davidson, Ibiza, Sofia Almeida, 1984
+OO-25-OO, motociclo, Honda, Super, João Pereira, 1987
+ET-25-ET, pesado, Yamaha, Ibiza, João Pereira, 1974
+IJ-50-IJ, pesado, Seat, i20, Carla Nunes, 1985
+XD-33-XD, motociclo, Scania, Model 3, Sofia Almeida, 1996
+CO-09-CO, ligeiro, MAN, Corolla, Sofia Almeida, 1975
+VI-00-VI, motociclo, Ducati, Corolla, João Pereira, 2004
+YO-32-YO, motociclo, Ducati, YZF, Sofia Almeida, 2016
+AO-79-AO, pesado, Honda, Corolla, João Pereira, 2000
+GS-75-GS, pesado, Tesla, Panigale, Hugo Fernandes, 2021
+WM-24-WM, ligeiro, Yamaha, Panigale, Sofia Almeida, 2005
+IS-07-IS, ligeiro, Seat, Boss, Carla Nunes, 2016
+PY-57-PY, ligeiro, Toyota, i20, Carla Nunes, 1990
+VL-10-VL, motociclo, Kenworth, T680, Ana Costa, 2001
+NS-92-NS, motociclo, Seat, Corolla, João Pereira, 1979
+MS-48-MS, pesado, Harley-Davidson, TGX, João Pereira, 1979
+DY-51-DY, motociclo, Yamaha, Boss, Maria Silva, 1990
+VO-62-VO, ligeiro, Harley-Davidson, YZF, Ana Costa, 2018
+WU-15-WU, pesado, Scania, TGX, José Ribeiro, 2021
+XO-63-XO, pesado, Honda, Ibiza, João Pereira, 2002
+MP-08-MP, pesado, Tesla, Panigale, Hugo Fernandes, 2010
+JJ-33-JJ, motociclo, Honda, Boss, Sofia Almeida, 2005
+TL-58-TL, ligeiro, Harley-Davidson, Ibiza, João Pereira, 1988
+NJ-30-NJ, ligeiro, MAN, TGX, Ana Costa, 1977
+US-89-US, motociclo, Yamaha, Corolla, Maria Silva, 2017
+EX-54-EX, pesado, Tesla, T680, João Pereira, 1970
+ZY-28-ZY, motociclo, Honda, YZF, Maria Silva, 1983
+GN-79-GN, pesado, Tesla, Super, Ana Costa, 2002
+EC-11-EC, ligeiro, Yamaha, Model 3, João Pereira, 2012
+ON-38-ON, pesado, Harley-Davidson, Ibiza, Ana Costa, 1995
+NH-19-NH, pesado, Honda, Super, João Pereira, 1985
+VS-68-VS, motociclo, Ducati, Panigale, Hugo Fernandes, 1987
+PV-80-PV, motociclo, Toyota, Corolla, José Ribeiro, 1976
+KV-18-KV, pesado, Honda, i20, Maria Silva, 1993
+GA-40-GA, ligeiro, Harley-Davidson, Model 3, José Ribeiro, 2004
+DT-15-DT, pesado, Honda, Ibiza, Ana Costa, 2006
+PW-22-PW, ligeiro, Tesla, Corolla, Ana Costa, 1972
+FM-24-FM, ligeiro, Yamaha, Ibiza, Hugo Fernandes, 2021
+AT-76-AT, motociclo, MAN, Panigale, Carla Nunes, 2022
+RO-17-RO, motociclo, Yamaha, Ibiza, José Ribeiro, 2008
+JJ-26-JJ, motociclo, Ducati, YZF, Hugo Fernandes, 1985
+TT-96-TT, ligeiro, Toyota, Ibiza, Carla Nunes, 2012
+KI-07-KI, motociclo, Yamaha, Boss, José Ribeiro, 2004
+WW-81-WW, ligeiro, Ducati, Super, José Ribeiro, 2024
+VR-22-VR, pesado, Kenworth, YZF, Carla Nunes, 1985
+QR-42-QR, ligeiro, Harley-Davidson, Corolla, Sofia Almeida, 2012
+TE-74-TE, pesado, Ducati, T680, Maria Silva, 2012
+FN-75-FN, pesado, MAN, YZF, Hugo Fernandes, 1983
+EK-14-EK, ligeiro, Seat, Super, Sofia Almeida, 1992
+TS-91-TS, pesado, Kenworth, Model 3, Sofia Almeida, 1984
+JJ-95-JJ, pesado, Yamaha, Corolla, José Ribeiro, 1984
+JS-93-JS, pesado, Scania, T680, João Pereira, 2011
+CD-83-CD, motociclo, Tesla, Model 3, Maria Silva, 1976
+BA-91-BA, pesado, Toyota, Super, Hugo Fernandes, 1977
+UH-98-UH, pesado, Honda, YZF, Maria Silva, 1980
+LM-96-LM, ligeiro, Scania, Boss, José Ribeiro, 1978
+SM-87-SM, pesado, Harley-Davidson, TGX, João Pereira, 2000
+DG-70-DG, ligeiro, Harley-Davidson, Panigale, Ana Costa, 2002
+LD-73-LD, motociclo, Honda, Boss, Ana Costa, 2012
+OA-49-OA, pesado, Tesla, i20, Carla Nunes, 1987
+CE-49-CE, ligeiro, Honda, T680, Ana Costa, 1978
+TT-76-TT, pesado, Yamaha, Ibiza, Sofia Almeida, 1975
+TE-67-TE, motociclo, Toyota, TGX, Sofia Almeida, 1990
+UD-57-UD, ligeiro, Honda, YZF, José Ribeiro, 2016
+CK-52-CK, ligeiro, Ducati, Model 3, José Ribeiro, 2006
+LC-52-LC, ligeiro, Ducati, YZF, José Ribeiro, 2012
+AF-26-AF, ligeiro, Seat, YZF, Sofia Almeida, 2014
+XB-34-XB, pesado, Toyota, Model 3, João Pereira, 2016
+OO-45-OO, motociclo, Seat, YZF, João Pereira, 2004
+OB-19-OB, ligeiro, Harley-Davidson, Boss, João Pereira, 1987
+GX-00-GX, motociclo, Ducati, i20, Hugo Fernandes, 2018
+TA-01-TA, ligeiro, Scania, Ibiza, João Pereira, 2019
+OF-63-OF, pesado, Toyota, Model 3, Sofia Almeida, 2010
+FE-19-FE, motociclo, Honda, Ibiza, João Pereira, 2007
+JX-58-JX, ligeiro, Yamaha, Model 3, João Pereira, 2006
+AI-78-AI, motociclo, Toyota, T680, Maria Silva, 1993
+HC-69-HC, ligeiro, Kenworth, Super, João Pereira, 2016
+ZA-24-ZA, pesado, Yamaha, Super, Ana Costa, 2007
+LI-28-LI, ligeiro, Toyota, Boss, João Pereira, 1971
+JP-58-JP, motociclo, Ducati, Panigale, Maria Silva, 1998
+KX-60-KX, pesado, Toyota, Model 3, João Pereira, 2015
+DZ-40-DZ, pesado, Ducati, i20, Carla Nunes, 1974
+XA-07-XA, ligeiro, Honda, T680, Maria Silva, 2024
+CE-70-CE, ligeiro, Seat, TGX, João Pereira, 1991
+WL-20-WL, ligeiro, Seat, Corolla, Ana Costa, 1990
+YX-77-YX, pesado, Tesla, Super, Maria Silva, 2007
+OI-64-OI, motociclo, Toyota, i20, Carla Nunes, 2020
+TB-45-TB, motociclo, Toyota, Corolla, Carla Nunes, 2007
+HB-00-HB, motociclo, Honda, Corolla, Maria Silva, 2019
+KN-75-KN, ligeiro, Harley-Davidson, TGX, Maria Silva, 2018
+PC-79-PC, ligeiro, Honda, i20, Hugo Fernandes, 1984
+GB-72-GB, ligeiro, Seat, Super, Hugo Fernandes, 2017
+XS-87-XS, ligeiro, Ducati, Ibiza, Maria Silva, 1978
+YE-47-YE, pesado, MAN, Super, José Ribeiro, 2003
+TK-40-TK, pesado, Yamaha, Boss, Maria Silva, 1978
+CL-82-CL, ligeiro, MAN, Corolla, Ana Costa, 2003
+AX-68-AX, ligeiro, Toyota, Super, Ana Costa, 2009
+UW-53-UW, ligeiro, Kenworth, Model 3, José Ribeiro, 1985
+BO-09-BO, ligeiro, MAN, T680, João Pereira, 1986
+KK-23-KK, motociclo, Kenworth, Panigale, Maria Silva, 2010
+BU-65-BU, ligeiro, Toyota, T680, Ana Costa, 2003
+BS-53-BS, pesado, Yamaha, Model 3, João Pereira, 1988
+MK-06-MK, motociclo, Honda, Model 3, Maria Silva, 1992
+IA-58-IA, motociclo, Tesla, YZF, Hugo Fernandes, 2022
+QG-46-QG, motociclo, Tesla, TGX, José Ribeiro, 2012
+DO-76-DO, pesado, Scania, Ibiza, Ana Costa, 2018
+JV-41-JV, motociclo, Seat, Model 3, Sofia Almeida, 1987
+DP-37-DP, pesado, Seat, Corolla, Sofia Almeida, 1986
+VP-76-VP, ligeiro, Harley-Davidson, Boss, Maria Silva, 2019
+UZ-52-UZ, pesado, Scania, Panigale, João Pereira, 2022
+SP-73-SP, pesado, Toyota, TGX, Ana Costa, 2014
+ZD-02-ZD, ligeiro, Scania, Boss, Ana Costa, 2011
+SU-46-SU, motociclo, MAN, T680, José Ribeiro, 1980
+ZV-88-ZV, motociclo, Kenworth, Super, José Ribeiro, 1997
+EJ-67-EJ, motociclo, Scania, Model 3, Sofia Almeida, 2010
+GZ-44-GZ, motociclo, Harley-Davidson, TGX, João Pereira, 2013
+DE-55-DE, pesado, MAN, Super, José Ribeiro, 1996
+RQ-34-RQ, ligeiro, Honda, Super, José Ribeiro, 1993
+OV-87-OV, pesado, Scania, YZF, Carla Nunes, 2008
+LL-14-LL, pesado, Honda, Model 3, Hugo Fernandes, 1995
+RG-21-RG, pesado, Toyota, Boss, Carla Nunes, 2013
+UA-27-UA, motociclo, Ducati, Corolla, Maria Silva, 1975
+AX-97-AX, ligeiro, Honda, TGX, Ana Costa, 2002
+RO-42-RO, motociclo, MAN, i20, Maria Silva, 1983
+ZD-84-ZD, motociclo, Yamaha, YZF, Ana Costa, 2023
+CK-62-CK, pesado, Kenworth, YZF, Carla Nunes, 1995
+RA-51-RA, ligeiro, MAN, Super, Sofia Almeida, 2004
+AP-79-AP, motociclo, Ducati, Model 3, José Ribeiro, 1984
+QP-37-QP, pesado, Tesla, Corolla, Maria Silva, 1976
+EW-42-EW, ligeiro, Honda, Corolla, Hugo Fernandes, 2008
+TB-23-TB, pesado, MAN, i20, José Ribeiro, 2001
+SP-97-SP, ligeiro, MAN, TGX, José Ribeiro, 2015
+YB-55-YB, pesado, Ducati, Panigale, Hugo Fernandes, 1986
+HN-23-HN, pesado, Harley-Davidson, i20, Carla Nunes, 2023
+KJ-69-KJ, motociclo, Harley-Davidson, T680, João Pereira, 1974
+GK-59-GK, ligeiro, Yamaha, Corolla, Sofia Almeida, 1976
+ZA-56-ZA, motociclo, Yamaha, T680, Sofia Almeida, 1991
+XL-28-XL, ligeiro, Kenworth, Super, Sofia Almeida, 2022
+JU-79-JU, pesado, Tesla, Corolla, Ana Costa, 2018
+FV-09-FV, ligeiro, Honda, YZF, Ana Costa, 1989
+UI-79-UI, pesado, Ducati, T680, Ana Costa, 2003
+YV-68-YV, pesado, Honda, Super, José Ribeiro, 2020
+NL-64-NL, ligeiro, Honda, Model 3, Hugo Fernandes, 1997
+RH-84-RH, motociclo, Honda, Panigale, Hugo Fernandes, 2010
+CR-81-CR, pesado, Tesla, Ibiza, João Pereira, 1983
+LU-91-LU, pesado, Harley-Davidson, Model 3, Hugo Fernandes, 2002
+TT-85-TT, ligeiro, Honda, Model 3, João Pereira, 1998
+UK-27-UK, motociclo, Tesla, Model 3, Sofia Almeida, 2009
+JE-10-JE, ligeiro, Toyota, Corolla, Hugo Fernandes, 2004
+TT-67-TT, pesado, Honda, YZF, Ana Costa, 1982
+YP-98-YP, motociclo, Seat, YZF, José Ribeiro, 2002
+ES-97-ES, motociclo, Honda, i20, Maria Silva, 1970
+FS-64-FS, motociclo, Toyota, T680, Carla Nunes, 1983
+QQ-10-QQ, pesado, Seat, YZF, Carla Nunes, 1997
+VK-47-VK, pesado, Scania, Ibiza, Carla Nunes, 2016
+IO-14-IO, ligeiro, Seat, T680, Maria Silva, 2009
+PW-81-PW, motociclo, Scania, Boss, João Pereira, 2007
+RL-44-RL, motociclo, MAN, Boss, José Ribeiro, 2021
+NM-05-NM, motociclo, Kenworth, Boss, João Pereira, 2008
+KG-21-KG, pesado, Seat, i20, Hugo Fernandes, 2015
+PU-40-PU, ligeiro, Yamaha, Corolla, João Pereira, 2008
+PO-05-PO, motociclo, Honda, YZF, Maria Silva, 2024
+OP-77-OP, motociclo, Seat, T680, Carla Nunes, 1999
+EZ-76-EZ, ligeiro, Honda, T680, Maria Silva, 1975
+ON-50-ON, motociclo, Toyota, TGX, Carla Nunes, 1995
+HY-69-HY, ligeiro, Yamaha, T680, José Ribeiro, 1991
+GF-60-GF, motociclo, Ducati, T680, José Ribeiro, 1999
+HL-82-HL, ligeiro, Harley-Davidson, TGX, Hugo Fernandes, 1993
+RR-55-RR, motociclo, Scania, YZF, João Pereira, 1993
+EA-28-EA, pesado, Seat, Ibiza, Ana Costa, 2008
+OA-52-OA, pesado, Seat, Model 3, Sofia Almeida, 2020
+AI-10-AI, motociclo, Seat, Ibiza, Ana Costa, 1999
+NK-15-NK, motociclo, Honda, TGX, José Ribeiro, 2015
+NN-14-NN, motociclo, Toyota, i20, Ana Costa, 2019
+PF-75-PF, pesado, Kenworth, T680, Maria Silva, 1983
+FR-68-FR, motociclo, Harley-Davidson, TGX, Hugo Fernandes, 2019
+YI-30-YI, motociclo, Toyota, i20, Hugo Fernandes, 2000
+DQ-99-DQ, motociclo, Honda, Super, João Pereira, 2015
+LC-75-LC, motociclo, Toyota, Corolla, Ana Costa, 1971
+OU-46-OU, motociclo, Toyota, Corolla, Carla Nunes, 1976
+DN-38-DN, pesado, Seat, Model 3, Carla Nunes, 1976
+FE-06-FE, pesado, Ducati, Ibiza, João Pereira, 1978
+FD-48-FD, pesado, Yamaha, T680, Sofia Almeida, 1974
+SL-70-SL, motociclo, Scania, i20, Sofia Almeida, 2013
+BP-83-BP, pesado, MAN, Corolla, Sofia Almeida, 2018
+BW-61-BW, ligeiro, Seat, Corolla, João Pereira, 1976
+DY-35-DY, motociclo, Scania, Panigale, Hugo Fernandes, 2021
+WE-50-WE, motociclo, Ducati, Corolla, Carla Nunes, 2013
+WT-96-WT, motociclo, Toyota, Boss, Carla Nunes, 2018
+BT-82-BT, motociclo, Seat, i20, José Ribeiro, 1972
+CZ-33-CZ, ligeiro, Scania, Panigale, Hugo Fernandes, 2001
+NT-53-NT, ligeiro, MAN, YZF, Sofia Almeida, 2013
+YM-28-YM, ligeiro, Seat, Boss, Hugo Fernandes, 1980
+DR-75-DR, pesado, MAN, Boss, José Ribeiro, 2022
+LZ-67-LZ, ligeiro, Ducati, Panigale, Sofia Almeida, 1991
+ZB-04-ZB, pesado, Harley-Davidson, Corolla, João Pereira, 2002
+TT-73-TT, ligeiro, Toyota, Ibiza, Hugo Fernandes, 2000
+HQ-09-HQ, ligeiro, Honda, Model 3, João Pereira, 2023
+LU-27-LU, ligeiro, Scania, TGX, José Ribeiro, 1990
+WK-63-WK, pesado, Kenworth, Boss, Maria Silva, 2008
+AG-86-AG, pesado, Honda, i20, José Ribeiro, 2018
+JQ-77-JQ, motociclo, Tesla, Panigale, Ana Costa, 1991
+FN-90-FN, motociclo, Scania, Corolla, Carla Nunes, 1999
+RW-10-RW, ligeiro, Honda, Panigale, Maria Silva, 2012
+HI-44-HI, motociclo, Yamaha, Ibiza, Sofia Almeida, 2013
+OM-51-OM, pesado, Harley-Davidson, Ibiza, Carla Nunes, 1973
+WX-75-WX, pesado, Honda, Corolla, Sofia Almeida, 1996
+PL-03-PL, motociclo, Kenworth, Super, Sofia Almeida, 1986
+HS-53-HS, ligeiro, Harley-Davidson, TGX, Sofia Almeida, 1982
+MF-62-MF, motociclo, Tesla, YZF, Carla Nunes, 2021
+FH-99-FH, ligeiro, Honda, T680, Carla Nunes, 2008
+JE-54-JE, ligeiro, Kenworth, Corolla, Ana Costa, 1974
+MG-82-MG, motociclo, Seat, Boss, Ana Costa, 1999
+DA-58-DA, ligeiro, Scania, TGX, Sofia Almeida, 1984
+HH-83-HH, ligeiro, MAN, i20, Hugo Fernandes, 1970
+DK-58-DK, pesado, Kenworth, YZF, Maria Silva, 1979
+XV-63-XV, ligeiro, MAN, TGX, José Ribeiro, 2005
+JP-26-JP, ligeiro, Seat, Corolla, Ana Costa, 2023
+SH-03-SH, ligeiro, Tesla, i20, João Pereira, 2004
+HJ-87-HJ, ligeiro, Harley-Davidson, i20, Carla Nunes, 2006
+YD-01-YD, ligeiro, Ducati, Panigale, Maria Silva, 2009
+EM-11-EM, ligeiro, Harley-Davidson, Super, Ana Costa, 1979
+JE-70-JE, motociclo, Honda, Super, Maria Silva, 1985
+TZ-66-TZ, motociclo, MAN, T680, Ana Costa, 2000
+OM-11-OM, pesado, Honda, Model 3, Maria Silva, 1978
+RH-19-RH, motociclo, Tesla, Panigale, Ana Costa, 1980
+AA-85-AA, pesado, Tesla, Ibiza, Carla Nunes, 2018
+XX-72-XX, motociclo, Toyota, Super, José Ribeiro, 1990
+HL-08-HL, motociclo, MAN, TGX, Sofia Almeida, 1991
+UG-79-UG, pesado, Scania, T680, Hugo Fernandes, 2010
+XG-73-XG, ligeiro, Harley-Davidson, TGX, Maria Silva, 1984
+GL-06-GL, ligeiro, Toyota, T680, José Ribeiro, 1998
+KN-19-KN, ligeiro, Tesla, i20, Hugo Fernandes, 1988
+VU-36-VU, ligeiro, MAN, Boss, Ana Costa, 1982
+DR-64-DR, pesado, Kenworth, YZF, João Pereira, 2013
+UY-22-UY, motociclo, Kenworth, i20, Hugo Fernandes, 1992
+NP-47-NP, motociclo, Yamaha, Boss, Ana Costa, 2014
+RY-93-RY, ligeiro, Tesla, YZF, Maria Silva, 1982
+ZC-56-ZC, ligeiro, Seat, Ibiza, Maria Silva, 2001
+RG-88-RG, motociclo, MAN, Model 3, Maria Silva, 1999
+YT-36-YT, pesado, Ducati, Super, Maria Silva, 1980
+PQ-14-PQ, motociclo, Kenworth, i20, Hugo Fernandes, 1992
+YT-08-YT, ligeiro, Scania, Model 3, Maria Silva, 1988
+MG-52-MG, motociclo, Seat, T680, Maria Silva, 2001
+GQ-16-GQ, ligeiro, Seat, Super, Ana Costa, 1977
+WD-30-WD, ligeiro, Tesla, Ibiza, Hugo Fernandes, 2014
+JK-22-JK, motociclo, Scania, Boss, Sofia Almeida, 2023
+HX-24-HX, motociclo, Ducati, TGX, Maria Silva, 1971
+WM-24-WM, ligeiro, Seat, TGX, Carla Nunes, 1990
+LG-88-LG, ligeiro, Tesla, TGX, Hugo Fernandes, 1983
+NX-63-NX, pesado, MAN, Super, Maria Silva, 2013
+YT-63-YT, ligeiro, Seat, T680, Ana Costa, 2019
+AA-63-AA, ligeiro, Honda, Super, Ana Costa, 1995
+SO-77-SO, motociclo, Honda, Model 3, José Ribeiro, 1992
+MZ-09-MZ, pesado, Yamaha, Panigale, Ana Costa, 1994
+OP-89-OP, motociclo, Yamaha, Boss, Hugo Fernandes, 2022
+QM-43-QM, motociclo, Honda, Boss, João Pereira, 2013
+VP-48-VP, motociclo, Kenworth, TGX, Hugo Fernandes, 2024
+WW-06-WW, pesado, Tesla, Super, Hugo Fernandes, 1971
+AF-77-AF, motociclo, Scania, Panigale, Carla Nunes, 2012
+KB-12-KB, pesado, Seat, Model 3, Hugo Fernandes, 2003
+NR-18-NR, pesado, Seat, Model 3, Carla Nunes, 1995
+IO-21-IO, motociclo, Tesla, YZF, Sofia Almeida, 1971
+HA-56-HA, pesado, Yamaha, TGX, Maria Silva, 1992
+XH-09-XH, motociclo, Harley-Davidson, Boss, Sofia Almeida, 1972
+WC-92-WC, pesado, Tesla, Ibiza, João Pereira, 1999
+OE-25-OE, pesado, MAN, Model 3, Hugo Fernandes, 1970
+UB-95-UB, motociclo, Honda, T680, Hugo Fernandes, 1980
+BF-23-BF, motociclo, Honda, TGX, Hugo Fernandes, 2000
+BK-24-BK, pesado, Kenworth, i20, Maria Silva, 1979
+LT-90-LT, motociclo, Scania, Panigale, Ana Costa, 1997
+DJ-11-DJ, ligeiro, Toyota, Model 3, Carla Nunes, 2004
+RU-15-RU, motociclo, Honda, TGX, Hugo Fernandes, 1995
+ZG-15-ZG, ligeiro, Seat, YZF, José Ribeiro, 2019
+HU-64-HU, ligeiro, Harley-Davidson, Super, Maria Silva, 1975
+OF-97-OF, motociclo, Ducati, T680, José Ribeiro, 1983
+YA-74-YA, ligeiro, Scania, Model 3, Maria Silva, 1978
+EC-97-EC, pesado, Tesla, i20, Sofia Almeida, 1977
+KP-76-KP, motociclo, Toyota, Model 3, Hugo Fernandes, 2023
+KZ-36-KZ, ligeiro, Kenworth, TGX, Ana Costa, 1977
+LU-99-LU, motociclo, Tesla, TGX, Hugo Fernandes, 2004
+BV-61-BV, ligeiro, Honda, Model 3, Sofia Almeida, 1980
+HR-38-HR, pesado, Harley-Davidson, T680, João Pereira, 1971
+LN-61-LN, pesado, Kenworth, Corolla, João Pereira, 1980
+OW-76-OW, pesado, Harley-Davidson, TGX, Sofia Almeida, 1981
+IL-35-IL, ligeiro, Tesla, Panigale, João Pereira, 2016
+XO-43-XO, pesado, Yamaha, TGX, Maria Silva, 1972
+UO-33-UO, motociclo, MAN, T680, João Pereira, 1983
+PU-16-PU, motociclo, Honda, TGX, José Ribeiro, 1994
+MZ-64-MZ, ligeiro, MAN, Model 3, Hugo Fernandes, 1981
+DC-69-DC, motociclo, Honda, Boss, José Ribeiro, 1999
+VN-57-VN, motociclo, Yamaha, i20, Maria Silva, 1990
+KX-28-KX, ligeiro, Kenworth, Model 3, Sofia Almeida, 1972
+FZ-29-FZ, ligeiro, MAN, Super, João Pereira, 1995
+TE-36-TE, ligeiro, Scania, YZF, Ana Costa, 1999
+ZP-23-ZP, ligeiro, Honda, Model 3, Carla Nunes, 2013
+LQ-95-LQ, ligeiro, Yamaha, Ibiza, Carla Nunes, 1982
+EU-82-EU, motociclo, Scania, Corolla, Ana Costa, 1978
+VZ-40-VZ, pesado, Honda, TGX, Ana Costa, 1997
+TJ-55-TJ, pesado, Toyota, Super, Maria Silva, 2017
+PA-95-PA, pesado, Tesla, i20, Carla Nunes, 2015
+JN-44-JN, motociclo, Tesla, Ibiza, Carla Nunes, 2020
+LG-22-LG, motociclo, Harley-Davidson, Model 3, Carla Nunes, 2008
+OJ-59-OJ, motociclo, Ducati, i20, Hugo Fernandes, 2002
+MU-80-MU, motociclo, Harley-Davidson, Corolla, Hugo Fernandes, 1996
+FF-99-FF, pesado, Toyota, YZF, Hugo Fernandes, 2007
+DJ-55-DJ, motociclo, Seat, i20, Carla Nunes, 2008
+DU-60-DU, pesado, Tesla, i20, Carla Nunes, 1984
+TH-71-TH, motociclo, MAN, i20, José Ribeiro, 1980
+JK-56-JK, ligeiro, MAN, Panigale, João Pereira, 2002
+LP-79-LP, pesado, Seat, Model 3, Maria Silva, 1982
+AC-41-AC, ligeiro, Yamaha, i20, João Pereira, 2021
+HB-21-HB, motociclo, Yamaha, Ibiza, Maria Silva, 1972
+KZ-64-KZ, ligeiro, Ducati, T680, Carla Nunes, 2010
+FI-27-FI, ligeiro, Harley-Davidson, Ibiza, Hugo Fernandes, 2008
+PM-80-PM, motociclo, Harley-Davidson, T680, Ana Costa, 2013
+AO-84-AO, motociclo, Scania, Corolla, Ana Costa, 2019
+ZJ-67-ZJ, pesado, Toyota, Boss, Carla Nunes, 2002
+ND-01-ND, motociclo, Kenworth, T680, José Ribeiro, 1994
+FY-89-FY, motociclo, Kenworth, T680, Sofia Almeida, 1973
+AW-03-AW, motociclo, Scania, Boss, Sofia Almeida, 2022
+ZP-75-ZP, ligeiro, Ducati, Corolla, Carla Nunes, 1975
+IQ-67-IQ, motociclo, Scania, Super, Hugo Fernandes, 2019
+MN-09-MN, ligeiro, MAN, TGX, Maria Silva, 2018
+JX-82-JX, ligeiro, Honda, Super, Hugo Fernandes, 1973
+TI-57-TI, pesado, Harley-Davidson, i20, Maria Silva, 1971
+SD-55-SD, motociclo, Honda, Corolla, Carla Nunes, 2012
+KG-33-KG, motociclo, Seat, YZF, Ana Costa, 1998
+CD-29-CD, pesado, Ducati, Boss, João Pereira, 2008
+NQ-39-NQ, ligeiro, Seat, Super, Maria Silva, 2014
+GV-79-GV, pesado, Ducati, Super, Ana Costa, 2024
+TK-72-TK, motociclo, Kenworth, TGX, Hugo Fernandes, 1980
+NN-95-NN, ligeiro, Honda, Model 3, Ana Costa, 1978
+SJ-80-SJ, pesado, Yamaha, Super, Ana Costa, 2002
+QE-21-QE, motociclo, Harley-Davidson, TGX, Maria Silva, 2007
+JX-12-JX, pesado, Harley-Davidson, Model 3, Carla Nunes, 1980
+LT-84-LT, ligeiro, Kenworth, Super, Sofia Almeida, 1976
+GW-50-GW, motociclo, Ducati, YZF, João Pereira, 2014
+NM-97-NM, pesado, Honda, T680, Maria Silva, 2024
+FQ-17-FQ, ligeiro, Seat, Panigale, José Ribeiro, 1972
+ZR-43-ZR, ligeiro, Tesla, YZF, Carla Nunes, 2008
+NN-17-NN, ligeiro, Honda, Panigale, João Pereira, 2021
+KD-21-KD, motociclo, Yamaha, i20, Sofia Almeida, 1992
+LQ-71-LQ, ligeiro, Ducati, YZF, João Pereira, 1970
+PC-43-PC, pesado, Kenworth, Boss, Maria Silva, 2023
+FT-02-FT, pesado, Scania, YZF, Carla Nunes, 2006
+QX-45-QX, ligeiro, Toyota, Super, Ana Costa, 1976
+EP-25-EP, pesado, Yamaha, i20, Sofia Almeida, 1976
+ZH-46-ZH, motociclo, Scania, T680, Maria Silva, 2005
+QL-31-QL, ligeiro, Tesla, Panigale, Sofia Almeida, 1974
+RT-75-RT, pesado, Scania, YZF, Hugo Fernandes, 2012
+WC-22-WC, pesado, Kenworth, T680, João Pereira, 1993
+KI-78-KI, ligeiro, Scania, YZF, Hugo Fernandes, 1993
+JH-08-JH, pesado, Yamaha, T680, Ana Costa, 1974
+QM-78-QM, motociclo, Harley-Davidson, Model 3, José Ribeiro, 1974
+CC-20-CC, pesado, Honda, Super, Sofia Almeida, 1990
+BJ-15-BJ, pesado, Kenworth, Corolla, Maria Silva, 2017
+RK-97-RK, pesado, Tesla, Model 3, José Ribeiro, 1985
+WV-97-WV, pesado, Honda, TGX, José Ribeiro, 1994
+MO-43-MO, ligeiro, Tesla, i20, Sofia Almeida, 1976
+MF-75-MF, motociclo, Honda, Model 3, Sofia Almeida, 2024
+BB-01-BB, pesado, Yamaha, Model 3, Carla Nunes, 1993
+PX-39-PX, ligeiro, Honda, T680, Carla Nunes, 1981
+EF-08-EF, motociclo, Scania, T680, Hugo Fernandes, 1999
+IZ-90-IZ, pesado, Scania, Model 3, Carla Nunes, 1980
+KO-40-KO, pesado, MAN, TGX, José Ribeiro, 1993
+YA-27-YA, ligeiro, Honda, Corolla, Maria Silva, 1978
+AI-34-AI, motociclo, Toyota, TGX, Sofia Almeida, 2016
+IM-21-IM, ligeiro, Honda, Boss, Carla Nunes, 1990
+LQ-37-LQ, motociclo, Scania, Ibiza, Carla Nunes, 2008
+HJ-17-HJ, pesado, Yamaha, Super, Carla Nunes, 1971
+FS-66-FS, motociclo, Tesla, i20, Hugo Fernandes, 1970
+LZ-70-LZ, ligeiro, Yamaha, Corolla, Maria Silva, 1991
+NJ-65-NJ, motociclo, Ducati, Boss, Sofia Almeida, 1985
+HO-32-HO, pesado, Harley-Davidson, Boss, José Ribeiro, 1999
+AT-63-AT, motociclo, Scania, Boss, Ana Costa, 2002
+SC-02-SC, motociclo, Honda, T680, Hugo Fernandes, 2007
+DA-19-DA, ligeiro, Seat, Boss, Maria Silva, 2006
+OW-77-OW, pesado, Yamaha, Panigale, Ana Costa, 1985
+GJ-47-GJ, ligeiro, Yamaha, Model 3, José Ribeiro, 2009
+DV-39-DV, pesado, Scania, Model 3, Sofia Almeida, 2009
+OU-57-OU, ligeiro, Ducati, Panigale, Ana Costa, 2011
+PO-44-PO, pesado, Scania, T680, João Pereira, 2009
+XJ-89-XJ, pesado, Honda, TGX, Sofia Almeida, 1975
+DI-93-DI, pesado, Kenworth, Super, Ana Costa, 2011
+GH-14-GH, motociclo, Tesla, Ibiza, Hugo Fernandes, 2012
+RY-09-RY, motociclo, Honda, Panigale, João Pereira, 1992
+AC-60-AC, pesado, Seat, Panigale, Carla Nunes, 1983
+FZ-48-FZ, ligeiro, Kenworth, Model 3, João Pereira, 2023
+VW-39-VW, pesado, Honda, Super, Maria Silva, 1984
+UU-32-UU, pesado, Seat, YZF, Sofia Almeida, 1980
+FZ-67-FZ, motociclo, Tesla, TGX, Ana Costa, 1977
+XW-43-XW, ligeiro, Toyota, YZF, João Pereira, 1973
+LT-85-LT, motociclo, Kenworth, T680, Hugo Fernandes, 1978
+QK-88-QK, motociclo, Harley-Davidson, YZF, Carla Nunes, 1972
+WJ-93-WJ, motociclo, Ducati, Panigale, Ana Costa, 1979
+OV-57-OV, ligeiro, Toyota, YZF, Ana Costa, 1994
+UM-40-UM, ligeiro, Yamaha, Super, Ana Costa, 1983
+QB-25-QB, motociclo, Tesla, Panigale, Carla Nunes, 1970
+BC-52-BC, pesado, Toyota, YZF, Hugo Fernandes, 2003
+DY-71-DY, pesado, MAN, Panigale, José Ribeiro, 2002
+XV-01-XV, ligeiro, Tesla, i20, Ana Costa, 1979
+VB-02-VB, ligeiro, Tesla, Super, João Pereira, 1997
+OK-24-OK, motociclo, Kenworth, Ibiza, João Pereira, 1991
+NQ-73-NQ, ligeiro, Toyota, Ibiza, Sofia Almeida, 2004
+IZ-86-IZ, motociclo, Tesla, TGX, Sofia Almeida, 2007
+QV-68-QV, pesado, Ducati, Boss, Ana Costa, 1984
+QH-72-QH, ligeiro, Toyota, Panigale, Ana Costa, 2022
+XK-34-XK, motociclo, Ducati, Corolla, Maria Silva, 1997
+SL-96-SL, pesado, Ducati, Model 3, Maria Silva, 1998
+EL-56-EL, pesado, Toyota, Ibiza, João Pereira, 2012
+TC-97-TC, pesado, Harley-Davidson, i20, Carla Nunes, 1986
+MX-01-MX, pesado, MAN, T680, Ana Costa, 1989
+DT-09-DT, pesado, Yamaha, Model 3, João Pereira, 1971
+WJ-77-WJ, ligeiro, Tesla, Model 3, João Pereira, 1995
+PG-26-PG, ligeiro, Toyota, TGX, Carla Nunes, 2000
+PH-97-PH, ligeiro, Yamaha, TGX, Ana Costa, 1975
+FZ-91-FZ, motociclo, MAN, Ibiza, Hugo Fernandes, 1970
+PE-48-PE, ligeiro, Harley-Davidson, Model 3, Hugo Fernandes, 2011
+PW-60-PW, pesado, Honda, T680, Ana Costa, 2006
+KD-29-KD, pesado, Seat, Ibiza, José Ribeiro, 2020
+LF-51-LF, motociclo, Kenworth, Corolla, Carla Nunes, 1999
+SF-63-SF, pesado, Honda, Super, José Ribeiro, 1981
+YP-14-YP, motociclo, Seat, T680, Carla Nunes, 2007
+IY-22-IY, motociclo, Toyota, Super, Ana Costa, 2015
+VJ-92-VJ, ligeiro, Scania, T680, José Ribeiro, 1985
+KA-29-KA, pesado, Honda, YZF, Hugo Fernandes, 2010
+HJ-54-HJ, pesado, Ducati, Model 3, João Pereira, 1996
+GR-36-GR, pesado, Scania, TGX, Carla Nunes, 1988
+RN-61-RN, pesado, Scania, Model 3, Carla Nunes, 2014
+SM-05-SM, ligeiro, Ducati, TGX, João Pereira, 1990
+CW-79-CW, motociclo, Ducati, Super, Sofia Almeida, 1990
+EU-78-EU, motociclo, Seat, T680, Carla Nunes, 2011
+HL-92-HL, ligeiro, Tesla, YZF, Ana Costa, 1992
+IP-24-IP, ligeiro, Ducati, i20, Hugo Fernandes, 1978
+HN-10-HN, ligeiro, Seat, Panigale, Hugo Fernandes, 1991
+XE-36-XE, pesado, Harley-Davidson, Corolla, Carla Nunes, 1979
+JZ-38-JZ, ligeiro, Tesla, Boss, Ana Costa, 1991
+IH-07-IH, ligeiro, MAN, i20, Carla Nunes, 2023
+BT-40-BT, ligeiro, Ducati, Boss, Ana Costa, 2015
+SP-56-SP, pesado, Tesla, Super, Ana Costa, 1976
+QC-21-QC, ligeiro, Ducati, YZF, Sofia Almeida, 1991
+MA-07-MA, motociclo, Kenworth, Super, Sofia Almeida, 2022
+MO-53-MO, pesado, Harley-Davidson, Panigale, Ana Costa, 1997
+TU-13-TU, pesado, Tesla, Super, Hugo Fernandes, 2000
+DX-89-DX, pesado, Kenworth, YZF, Carla Nunes, 1975
+XB-31-XB, ligeiro, Ducati, i20, Carla Nunes, 1988
+KN-43-KN, ligeiro, Honda, TGX, Hugo Fernandes, 2016
+UJ-92-UJ, motociclo, Tesla, Model 3, Carla Nunes, 1994
+DW-91-DW, pesado, Ducati, Super, Sofia Almeida, 2002
+FJ-72-FJ, pesado, Toyota, T680, Carla Nunes, 2013
+AX-53-AX, pesado, Kenworth, Model 3, Ana Costa, 2017
+JX-29-JX, ligeiro, Toyota, T680, José Ribeiro, 2020
+HS-55-HS, ligeiro, Honda, Super, Carla Nunes, 2008
+UN-01-UN, pesado, Toyota, TGX, Hugo Fernandes, 2009
+QR-01-QR, pesado, Scania, Super, Carla Nunes, 1971
+QM-04-QM, pesado, Yamaha, Model 3, Carla Nunes, 1990
+CF-16-CF, ligeiro, Ducati, TGX, Ana Costa, 1989
+QM-92-QM, motociclo, Scania, YZF, Sofia Almeida, 1980
+NL-33-NL, ligeiro, Toyota, Super, João Pereira, 1972
+RH-24-RH, pesado, Harley-Davidson, Super, Ana Costa, 1985
+EW-03-EW, ligeiro, MAN, i20, Hugo Fernandes, 2012
+BU-28-BU, pesado, Toyota, i20, Carla Nunes, 1971
+IJ-66-IJ, ligeiro, Toyota, Super, Hugo Fernandes, 1975
+ZE-40-ZE, ligeiro, Tesla, TGX, Carla Nunes, 1992
+ZD-68-ZD, ligeiro, Harley-Davidson, Panigale, Ana Costa, 2003
+OW-42-OW, pesado, Tesla, Panigale, Sofia Almeida, 1986
+XW-86-XW, ligeiro, MAN, Super, Hugo Fernandes, 1992
+GP-78-GP, motociclo, Yamaha, Panigale, Hugo Fernandes, 1980
+JH-54-JH, motociclo, Honda, TGX, João Pereira, 2018
+YB-76-YB, ligeiro, Tesla, Boss, Carla Nunes, 1993
+OI-03-OI, ligeiro, Kenworth, Model 3, João Pereira, 1996
+YE-47-YE, pesado, Toyota, Corolla, Carla Nunes, 1976
+PK-49-PK, pesado, Harley-Davidson, Boss, Maria Silva, 2008
+YR-81-YR, ligeiro, Honda, T680, João Pereira, 1992
+DP-90-DP, pesado, Ducati, T680, Hugo Fernandes, 1990
+RK-72-RK, ligeiro, Tesla, Model 3, João Pereira, 1985
+QS-38-QS, ligeiro, Scania, Corolla, Maria Silva, 2010
+IJ-69-IJ, motociclo, Scania, i20, João Pereira, 1999
+NB-44-NB, pesado, Toyota, Super, Ana Costa, 2020
+OT-34-OT, ligeiro, Tesla, Corolla, Maria Silva, 2022
+WD-94-WD, pesado, Harley-Davidson, Ibiza, Maria Silva, 1988
+SZ-58-SZ, pesado, Honda, Super, Maria Silva, 2000
+DK-32-DK, motociclo, MAN, Corolla, Hugo Fernandes, 1981
+IK-64-IK, motociclo, Tesla, Panigale, João Pereira, 2002
+QE-89-QE, pesado, Honda, YZF, Hugo Fernandes, 2017
+PR-00-PR, pesado, Kenworth, Panigale, Ana Costa, 1987
+TF-54-TF, pesado, Tesla, Super, Maria Silva, 1984
+NN-20-NN, motociclo, Tesla, Model 3, José Ribeiro, 1977
+YP-35-YP, pesado, Tesla, YZF, João Pereira, 1972
+IC-35-IC, ligeiro, Seat, Corolla, Maria Silva, 1981
+RK-22-RK, pesado, Honda, i20, Maria Silva, 2006
+ZL-60-ZL, pesado, Scania, Super, Ana Costa, 1998
+OG-83-OG, motociclo, Scania, Boss, Sofia Almeida, 1998
+KV-84-KV, motociclo, Yamaha, Super, Ana Costa, 1975
+VP-00-VP, ligeiro, MAN, YZF, Ana Costa, 1970
+FT-26-FT, motociclo, Harley-Davidson, YZF, Carla Nunes, 2024
+UA-49-UA, motociclo, Tesla, Ibiza, José Ribeiro, 1982
+KP-77-KP, motociclo, Harley-Davidson, YZF, Hugo Fernandes, 2004
+EJ-52-EJ, motociclo, Kenworth, Ibiza, Ana Costa, 2008
+FL-14-FL, motociclo, Ducati, Ibiza, Carla Nunes, 1985
+ZM-08-ZM, motociclo, Yamaha, YZF, Carla Nunes, 1981
+SF-19-SF, pesado, Toyota, Corolla, José Ribeiro, 2012
+AY-75-AY, pesado, Honda, Super, João Pereira, 2000
+QH-73-QH, pesado, Harley-Davidson, TGX, José Ribeiro, 2015
+XX-06-XX, motociclo, Tesla, Model 3, José Ribeiro, 1978
+PW-01-PW, motociclo, Yamaha, Corolla, Sofia Almeida, 1983
+SN-31-SN, pesado, MAN, Super, Carla Nunes, 1983
+KH-43-KH, ligeiro, Harley-Davidson, Model 3, João Pereira, 1970
+YN-03-YN, ligeiro, Scania, T680, Maria Silva, 1970
+LQ-24-LQ, pesado, Kenworth, YZF, Ana Costa, 1982
+YS-63-YS, pesado, Harley-Davidson, i20, Ana Costa, 2014
+DC-37-DC, ligeiro, Tesla, YZF, José Ribeiro, 1975
+RX-78-RX, ligeiro, Yamaha, TGX, Ana Costa, 1984
+AP-72-AP, pesado, Tesla, Corolla, João Pereira, 1999
+KS-64-KS, pesado, Toyota, Model 3, Hugo Fernandes, 2012
+KT-17-KT, motociclo, Kenworth, i20, Hugo Fernandes, 1981
+DO-66-DO, ligeiro, MAN, T680, José Ribeiro, 2003
+LH-40-LH, pesado, Honda, Panigale, Hugo Fernandes, 2014
+PV-29-PV, motociclo, Scania, Super, Sofia Almeida, 2015
+NE-09-NE, motociclo, Kenworth, Model 3, Ana Costa, 1988
+KV-31-KV, pesado, Ducati, i20, Carla Nunes, 1983
+NC-45-NC, ligeiro, Harley-Davidson, Ibiza, José Ribeiro, 2010
+GR-32-GR, pesado, Toyota, Corolla, Sofia Almeida, 1974
+VZ-73-VZ, motociclo, Honda, Super, Carla Nunes, 1983
+NW-44-NW, motociclo, Harley-Davidson, YZF, Maria Silva, 1995
+EI-19-EI, ligeiro, Harley-Davidson, Corolla, João Pereira, 2008
+CL-05-CL, ligeiro, MAN, Super, Sofia Almeida, 2013
+KO-31-KO, motociclo, Kenworth, Panigale, Carla Nunes, 1978
+KP-90-KP, ligeiro, Ducati, Corolla, Carla Nunes, 1979
+MP-37-MP, motociclo, Yamaha, YZF, Sofia Almeida, 2024
+WP-25-WP, ligeiro, Honda, i20, Carla Nunes, 1986
+ZI-40-ZI, motociclo, Harley-Davidson, i20, José Ribeiro, 1971
+YS-50-YS, pesado, Yamaha, Corolla, José Ribeiro, 1984
+YJ-27-YJ, ligeiro, Ducati, i20, Sofia Almeida, 1988
+CV-90-CV, ligeiro, Honda, Model 3, Maria Silva, 1999
+OG-34-OG, ligeiro, Seat, TGX, Maria Silva, 2013
+UD-90-UD, motociclo, Tesla, TGX, Hugo Fernandes, 1984
+EP-02-EP, ligeiro, Yamaha, T680, José Ribeiro, 1990
+QU-58-QU, pesado, Toyota, Boss, Hugo Fernandes, 1975
+GO-65-GO, pesado, Harley-Davidson, i20, Maria Silva, 2002
+TO-46-TO, ligeiro, MAN, Panigale, Maria Silva, 1985
+TL-83-TL, ligeiro, MAN, Super, José Ribeiro, 1995
+EY-15-EY, motociclo, Seat, Panigale, Carla Nunes, 2009
+GZ-13-GZ, pesado, Ducati, Ibiza, Ana Costa, 1995
+FK-28-FK, pesado, Harley-Davidson, T680, Hugo Fernandes, 1982
+FG-58-FG, pesado, MAN, Corolla, José Ribeiro, 2010
+DZ-29-DZ, ligeiro, Tesla, YZF, Sofia Almeida, 1980
+TY-97-TY, motociclo, Yamaha, i20, Ana Costa, 1992
+YA-65-YA, ligeiro, MAN, Panigale, João Pereira, 2008
+QQ-28-QQ, ligeiro, Tesla, Model 3, Hugo Fernandes, 2022
+JM-21-JM, pesado, Ducati, TGX, Carla Nunes, 2008
+TB-77-TB, motociclo, Harley-Davidson, Boss, Sofia Almeida, 2014
+WC-79-WC, ligeiro, Kenworth, Boss, João Pereira, 2017
+SI-82-SI, motociclo, Seat, YZF, João Pereira, 1998
+PB-11-PB, pesado, Yamaha, Model 3, João Pereira, 2012
+BP-62-BP, pesado, Tesla, Model 3, Ana Costa, 2001
+ZI-09-ZI, motociclo, Seat, Boss, Hugo Fernandes, 1978
+UW-71-UW, motociclo, Ducati, Panigale, Carla Nunes, 1982
+WG-83-WG, pesado, Kenworth, Model 3, Sofia Almeida, 1979
+ZN-07-ZN, pesado, Scania, T680, João Pereira, 1985
+GU-12-GU, ligeiro, MAN, T680, Carla Nunes, 2002
+JN-83-JN, ligeiro, MAN, YZF, João Pereira, 2008
+IM-99-IM, motociclo, MAN, Model 3, Carla Nunes, 1973
+HM-01-HM, ligeiro, Honda, Boss, Ana Costa, 2014
+DT-68-DT, motociclo, Honda, T680, Sofia Almeida, 1990
+HU-53-HU, motociclo, Scania, YZF, Sofia Almeida, 2019
+GQ-58-GQ, ligeiro, Harley-Davidson, T680, Maria Silva, 1992
+CU-09-CU, ligeiro, Harley-Davidson, T680, José Ribeiro, 2020
+JY-07-JY, ligeiro, MAN, Corolla, Maria Silva, 2012
+SC-25-SC, pesado, Harley-Davidson, Super, João Pereira, 1998
+NZ-54-NZ, pesado, Honda, i20, João Pereira, 1972
+TR-51-TR, ligeiro, Ducati, Corolla, Ana Costa, 1993
+ZK-85-ZK, motociclo, Honda, Super, Sofia Almeida, 2015
+PY-00-PY, motociclo, Seat, i20, Hugo Fernandes, 1973
+WK-63-WK, ligeiro, MAN, T680, Maria Silva, 2013
+WZ-32-WZ, ligeiro, Toyota, Corolla, Maria Silva, 1985
+KY-00-KY, motociclo, MAN, Ibiza, Carla Nunes, 1987
+JG-42-JG, pesado, Kenworth, Corolla, Maria Silva, 1991
+YS-89-YS, motociclo, Tesla, Ibiza, João Pereira, 1995
+MC-53-MC, pesado, Ducati, Model 3, Hugo Fernandes, 2018
+XC-84-XC, motociclo, Seat, Boss, Sofia Almeida, 1989
+MB-30-MB, ligeiro, Toyota, Panigale, José Ribeiro, 2018
+JL-68-JL, pesado, Seat, Ibiza, José Ribeiro, 2013
+CR-68-CR, pesado, Harley-Davidson, Corolla, Ana Costa, 1972
+RF-81-RF, ligeiro, Tesla, YZF, Hugo Fernandes, 2021
+DW-00-DW, pesado, Tesla, Model 3, Maria Silva, 1970
+IY-41-IY, ligeiro, Toyota, Super, Hugo Fernandes, 1987
+RI-00-RI, motociclo, Scania, Corolla, Ana Costa, 1977
+PD-58-PD, motociclo, MAN, Ibiza, João Pereira, 2023
+WN-69-WN, ligeiro, Yamaha, Boss, José Ribeiro, 2001
+TE-59-TE, motociclo, Toyota, Panigale, Sofia Almeida, 2002
+FE-46-FE, motociclo, Honda, Model 3, Sofia Almeida, 2017
+KT-70-KT, ligeiro, Harley-Davidson, TGX, Hugo Fernandes, 2000
+IC-97-IC, ligeiro, Tesla, Model 3, José Ribeiro, 1994
+UV-75-UV, ligeiro, Yamaha, Corolla, Maria Silva, 2017
+CW-24-CW, ligeiro, Toyota, Panigale, Carla Nunes, 1979
+EO-72-EO, motociclo, Seat, YZF, João Pereira, 1993
+TD-48-TD, pesado, Tesla, Super, Ana Costa, 1995
+GI-27-GI, ligeiro, Ducati, YZF, Sofia Almeida, 2011
+MO-62-MO, motociclo, Scania, Corolla, José Ribeiro, 2014
+HO-18-HO, motociclo, Honda, Boss, Hugo Fernandes, 1980
+KV-90-KV, ligeiro, Yamaha, Corolla, José Ribeiro, 2020
+HO-04-HO, motociclo, Tesla, Corolla, João Pereira, 1976
+YS-28-YS, motociclo, Ducati, YZF, Hugo Fernandes, 1999
+IV-34-IV, ligeiro, Harley-Davidson, Model 3, Carla Nunes, 1979
+JA-05-JA, ligeiro, Ducati, T680, Sofia Almeida, 2002
+WE-53-WE, ligeiro, Harley-Davidson, Corolla, Hugo Fernandes, 2011
+PF-97-PF, ligeiro, Yamaha, YZF, Maria Silva, 2007
+DU-78-DU, motociclo, Ducati, YZF, Maria Silva, 1999
+YP-93-YP, ligeiro, Harley-Davidson, Model 3, Ana Costa, 2023
+CZ-88-CZ, pesado, Toyota, T680, João Pereira, 2003
+BJ-86-BJ, motociclo, Tesla, T680, Ana Costa, 1970
+UV-68-UV, motociclo, Seat, Corolla, Carla Nunes, 2024
+GK-06-GK, pesado, Scania, Corolla, Maria Silva, 1972
+CL-52-CL, ligeiro, MAN, Ibiza, João Pereira, 1973
+LY-09-LY, motociclo, Honda, Super, José Ribeiro, 2000
+WW-42-WW, ligeiro, Honda, T680, Maria Silva, 1991
+SC-22-SC, motociclo, Honda, T680, Ana Costa, 2022
+IF-94-IF, motociclo, MAN, Model 3, Ana Costa, 2005
+CP-11-CP, motociclo, Seat, Boss, Maria Silva, 1982
+WW-72-WW, pesado, Kenworth, Corolla, José Ribeiro, 1975
+MW-54-MW, motociclo, Seat, Boss, Hugo Fernandes, 1979
+TL-33-TL, motociclo, Yamaha, Panigale, Ana Costa, 1999
+OR-92-OR, motociclo, Toyota, TGX, Sofia Almeida, 2011
+FV-43-FV, motociclo, Toyota, i20, Maria Silva, 2018
+UD-07-UD, motociclo, Scania, Super, João Pereira, 2002
+JR-28-JR, pesado, Yamaha, Panigale, Ana Costa, 2000
+IH-91-IH, motociclo, Tesla, Model 3, José Ribeiro, 2008
+NM-71-NM, pesado, Tesla, Panigale, Carla Nunes, 2001
+ZX-61-ZX, pesado, Ducati, Boss, Ana Costa, 2024
+UV-27-UV, motociclo, Scania, Panigale, Maria Silva, 1994
+NJ-80-NJ, pesado, Honda, i20, Carla Nunes, 2001
+VV-14-VV, motociclo, Kenworth, Model 3, João Pereira, 2022
+FP-91-FP, motociclo, Yamaha, Model 3, João Pereira, 2024
+DC-07-DC, motociclo, Honda, TGX, Sofia Almeida, 2007
+TP-17-TP, motociclo, Seat, YZF, José Ribeiro, 1972
+VE-97-VE, pesado, MAN, Corolla, Sofia Almeida, 1987
+WK-76-WK, pesado, Seat, Panigale, Ana Costa, 2006
+LD-91-LD, ligeiro, Tesla, Super, Carla Nunes, 1974
+LL-90-LL, motociclo, Kenworth, TGX, José Ribeiro, 1996
+BG-56-BG, ligeiro, Honda, YZF, Sofia Almeida, 2024
+BG-50-BG, ligeiro, MAN, Model 3, Carla Nunes, 1981
+CV-14-CV, ligeiro, Yamaha, i20, Sofia Almeida, 1980
+OM-57-OM, pesado, Scania, Panigale, Carla Nunes, 1979
+WB-19-WB, ligeiro, Scania, i20, Ana Costa, 2021
+KU-98-KU, pesado, Yamaha, YZF, Maria Silva, 2017
+RB-99-RB, ligeiro, MAN, Ibiza, Hugo Fernandes, 2006
+EL-14-EL, motociclo, Honda, Super, João Pereira, 1999
+FO-72-FO, ligeiro, Honda, Model 3, João Pereira, 1977
+SN-31-SN, pesado, Harley-Davidson, Model 3, Hugo Fernandes, 1985
+VE-93-VE, pesado, Yamaha, Ibiza, Hugo Fernandes, 1989
+LI-39-LI, motociclo, Ducati, i20, Hugo Fernandes, 2013
+PQ-76-PQ, pesado, Scania, YZF, José Ribeiro, 1987
+QS-51-QS, motociclo, Harley-Davidson, YZF, Sofia Almeida, 2018
+NJ-67-NJ, pesado, Seat, Corolla, Carla Nunes, 1975
+ZU-08-ZU, pesado, Tesla, Boss, João Pereira, 2015
+BN-79-BN, motociclo, Honda, TGX, Sofia Almeida, 2016
+QT-24-QT, pesado, Scania, Panigale, Ana Costa, 1987
+GX-20-GX, pesado, MAN, TGX, Hugo Fernandes, 1987
+GN-22-GN, ligeiro, Yamaha, TGX, Sofia Almeida, 1980
+SX-93-SX, pesado, Kenworth, YZF, Hugo Fernandes, 2004
+HN-87-HN, ligeiro, Harley-Davidson, TGX, Hugo Fernandes, 2015
+UQ-58-UQ, ligeiro, Ducati, Ibiza, Ana Costa, 1986
+GM-62-GM, motociclo, Scania, TGX, Carla Nunes, 1979
+NP-17-NP, motociclo, Kenworth, Boss, Carla Nunes, 1971
+LW-25-LW, pesado, Seat, TGX, Sofia Almeida, 2010
+LA-02-LA, ligeiro, Kenworth, TGX, Carla Nunes, 2002
+IZ-48-IZ, pesado, Yamaha, Panigale, Maria Silva, 1985
+QL-98-QL, pesado, Harley-Davidson, i20, Carla Nunes, 2002
+RI-14-RI, pesado, Tesla, T680, Ana Costa, 2011
+VR-65-VR, ligeiro, Scania, i20, Maria Silva, 1995
+EJ-51-EJ, motociclo, Ducati, Corolla, Hugo Fernandes, 1972
+MF-13-MF, motociclo, Ducati, T680, Sofia Almeida, 1982
+ZP-14-ZP, ligeiro, Kenworth, i20, Carla Nunes, 1976
+QE-10-QE, ligeiro, Toyota, i20, João Pereira, 1971
+VQ-89-VQ, ligeiro, MAN, Panigale, Sofia Almeida, 1974
+XW-04-XW, ligeiro, Yamaha, YZF, José Ribeiro, 2024
+ES-84-ES, motociclo, Seat, Super, José Ribeiro, 2021
+GE-19-GE, motociclo, MAN, Panigale, Ana Costa, 1990
+CX-97-CX, ligeiro, Scania, Super, Carla Nunes, 2006
+ET-23-ET, ligeiro, Ducati, TGX, João Pereira, 1988
+QS-52-QS, pesado, Harley-Davidson, TGX, Maria Silva, 2005
+SS-71-SS, motociclo, Yamaha, YZF, José Ribeiro, 1984
+YK-15-YK, ligeiro, Scania, Ibiza, Ana Costa, 2020
+LM-50-LM, ligeiro, Ducati, Model 3, Maria Silva, 2010
+DC-41-DC, ligeiro, Seat, Corolla, Maria Silva, 1979
+UK-94-UK, pesado, Tesla, YZF, José Ribeiro, 2005
+WP-06-WP, motociclo, Toyota, Model 3, Maria Silva, 1997
+YE-32-YE, motociclo, Yamaha, Corolla, José Ribeiro, 2023
+JS-20-JS, pesado, Scania, TGX, Hugo Fernandes, 1985
+XR-55-XR, pesado, Harley-Davidson, Boss, Carla Nunes, 2024
+JL-57-JL, ligeiro, Honda, i20, Carla Nunes, 2020
+ZM-07-ZM, motociclo, Yamaha, i20, João Pereira, 1976
+NX-52-NX, ligeiro, Yamaha, Corolla, Hugo Fernandes, 2012
+BB-03-BB, pesado, Scania, Panigale, Sofia Almeida, 1985
+MY-36-MY, motociclo, Yamaha, Panigale, Maria Silva, 1996
+JO-18-JO, motociclo, Toyota, YZF, Carla Nunes, 2020
+BJ-58-BJ, ligeiro, Scania, Ibiza, Maria Silva, 2010
+DB-03-DB, ligeiro, Scania, TGX, João Pereira, 2022
+IS-51-IS, motociclo, Honda, Ibiza, Ana Costa, 1981
+NR-83-NR, motociclo, Yamaha, Super, José Ribeiro, 2022
+CL-05-CL, motociclo, Kenworth, T680, Hugo Fernandes, 2002
+EV-61-EV, ligeiro, Yamaha, i20, Carla Nunes, 1970
+CO-22-CO, pesado, Harley-Davidson, i20, José Ribeiro, 1999
+OS-62-OS, motociclo, Honda, Panigale, João Pereira, 1983
+RP-28-RP, motociclo, Scania, TGX, Sofia Almeida, 1989
+ZH-19-ZH, motociclo, Toyota, Boss, Maria Silva, 1986
+BX-78-BX, motociclo, Yamaha, TGX, José Ribeiro, 2019
+NB-96-NB, ligeiro, Harley-Davidson, Corolla, João Pereira, 2023
+MI-46-MI, pesado, Honda, T680, Hugo Fernandes, 1995
+GV-87-GV, ligeiro, Honda, Boss, José Ribeiro, 2022
+HZ-16-HZ, pesado, Harley-Davidson, Model 3, João Pereira, 1994
+UA-77-UA, pesado, Kenworth, Boss, Ana Costa, 2013
+NS-83-NS, motociclo, Toyota, Corolla, José Ribeiro, 2017
+IP-89-IP, ligeiro, Honda, Super, Carla Nunes, 2010
+SU-17-SU, motociclo, Seat, Model 3, Hugo Fernandes, 1981
+FM-19-FM, pesado, MAN, i20, Hugo Fernandes, 2005
+IO-09-IO, ligeiro, Honda, YZF, Carla Nunes, 2005
+OR-99-OR, pesado, Ducati, Ibiza, Ana Costa, 1993
+ZR-44-ZR, pesado, Honda, Corolla, Ana Costa, 2019
+AI-76-AI, pesado, Honda, TGX, Ana Costa, 2009
+HN-54-HN, motociclo, Yamaha, Boss, Carla Nunes, 1970
+HF-25-HF, motociclo, Seat, i20, Carla Nunes, 1984
+RT-37-RT, ligeiro, Toyota, T680, Carla Nunes, 1980
+KQ-96-KQ, ligeiro, Kenworth, Boss, João Pereira, 2005
+BN-31-BN, motociclo, Kenworth, Ibiza, Ana Costa, 2018
+AR-06-AR, ligeiro, Yamaha, Panigale, Maria Silva, 1975
+LR-02-LR, pesado, Toyota, Corolla, João Pereira, 1984
+QK-89-QK, ligeiro, Harley-Davidson, Model 3, Hugo Fernandes, 2017
+MU-16-MU, pesado, Kenworth, i20, Carla Nunes, 2009
+FB-56-FB, pesado, Scania, Boss, Carla Nunes, 2004
+BL-14-BL, motociclo, MAN, Super, Carla Nunes, 2013
+WA-06-WA, motociclo, Toyota, T680, Sofia Almeida, 2012
+AS-57-AS, pesado, Ducati, Super, Carla Nunes, 1971
+UI-20-UI, ligeiro, Seat, Model 3, Ana Costa, 1977
+BY-66-BY, motociclo, Ducati, YZF, José Ribeiro, 1987
+HD-56-HD, pesado, Tesla, T680, José Ribeiro, 1975
+TK-81-TK, pesado, Honda, Corolla, Ana Costa, 1989
+AK-86-AK, ligeiro, Kenworth, Corolla, Ana Costa, 2011
+KX-00-KX, motociclo, Seat, Boss, Ana Costa, 2010
+YX-19-YX, ligeiro, MAN, Corolla, João Pereira, 1994
+MZ-95-MZ, ligeiro, Ducati, Super, Ana Costa, 1973
+TE-09-TE, pesado, Tesla, T680, Maria Silva, 2018
+QB-52-QB, motociclo, Ducati, TGX, Carla Nunes, 1979
+AS-60-AS, motociclo, Toyota, Model 3, Ana Costa, 2008
+MA-26-MA, motociclo, Honda, YZF, Sofia Almeida, 1971
+QO-91-QO, motociclo, Harley-Davidson, Boss, Ana Costa, 1983
+TJ-08-TJ, ligeiro, Ducati, YZF, João Pereira, 2024
+YP-06-YP, motociclo, Yamaha, Panigale, Maria Silva, 1994
+SI-22-SI, pesado, Yamaha, Ibiza, Carla Nunes, 1977
+VZ-83-VZ, motociclo, Kenworth, Boss, José Ribeiro, 1970
+DW-15-DW, motociclo, Ducati, Super, Carla Nunes, 2005
+MP-03-MP, pesado, Scania, Ibiza, Ana Costa, 2016
+QB-28-QB, motociclo, Yamaha, Panigale, João Pereira, 2017
+BP-15-BP, ligeiro, Yamaha, Boss, João Pereira, 2020
+UR-82-UR, motociclo, Kenworth, Boss, Hugo Fernandes, 1973
+RV-96-RV, pesado, Kenworth, YZF, Maria Silva, 1972
+PG-66-PG, ligeiro, Honda, TGX, José Ribeiro, 1999
+LB-03-LB, motociclo, Scania, YZF, Maria Silva, 2012
+NV-62-NV, motociclo, Yamaha, Model 3, José Ribeiro, 1995
+HJ-55-HJ, motociclo, MAN, Boss, Maria Silva, 2004
+VK-14-VK, pesado, Scania, T680, Ana Costa, 1999
+VE-46-VE, motociclo, Toyota, Boss, Ana Costa, 2012
+WW-38-WW, pesado, Seat, Panigale, Carla Nunes, 1983
+SD-65-SD, pesado, Tesla, i20, Ana Costa, 1981
+AU-97-AU, pesado, Ducati, YZF, João Pereira, 1986
+WZ-01-WZ, pesado, MAN, Boss, José Ribeiro, 1996
+AO-46-AO, motociclo, Harley-Davidson, YZF, José Ribeiro, 1987
+TQ-28-TQ, motociclo, Yamaha, Ibiza, Carla Nunes, 1998
+GT-50-GT, pesado, Tesla, Model 3, Maria Silva, 1996
+DO-11-DO, ligeiro, Yamaha, Boss, João Pereira, 1976
+ZE-77-ZE, pesado, Honda, Corolla, Sofia Almeida, 1995
+GT-98-GT, pesado, Scania, i20, João Pereira, 1971
+VX-87-VX, pesado, Kenworth, TGX, Maria Silva, 2017
+JX-34-JX, ligeiro, Ducati, Ibiza, Sofia Almeida, 2005
+UF-85-UF, ligeiro, Scania, TGX, Maria Silva, 1989
+LI-54-LI, ligeiro, Ducati, YZF, Carla Nunes, 1974
+UW-28-UW, motociclo, MAN, TGX, Maria Silva, 1988
+CV-26-CV, ligeiro, Ducati, i20, Hugo Fernandes, 1995
+JM-67-JM, pesado, Tesla, Panigale, José Ribeiro, 1981
+XZ-14-XZ, pesado, Seat, TGX, Maria Silva, 2005
+UY-31-UY, ligeiro, Toyota, Corolla, Maria Silva, 2014
+TI-61-TI, pesado, Ducati, Ibiza, Hugo Fernandes, 2023
+ET-84-ET, motociclo, Ducati, Corolla, José Ribeiro, 1976
+EJ-56-EJ, pesado, Tesla, YZF, Hugo Fernandes, 1988
+AW-20-AW, ligeiro, Tesla, Super, Ana Costa, 1973
+GI-09-GI, ligeiro, Kenworth, YZF, Maria Silva, 1995
+QI-38-QI, ligeiro, Tesla, T680, Hugo Fernandes, 1978
+KY-92-KY, pesado, Yamaha, Boss, Hugo Fernandes, 1995
+TL-11-TL, motociclo, Scania, YZF, Hugo Fernandes, 1973
+XR-16-XR, pesado, Ducati, T680, Carla Nunes, 1987
+ZU-74-ZU, ligeiro, Harley-Davidson, Boss, João Pereira, 1976
+IZ-94-IZ, ligeiro, Yamaha, YZF, José Ribeiro, 1994
+LK-15-LK, motociclo, Kenworth, YZF, José Ribeiro, 1986
+WH-45-WH, ligeiro, Harley-Davidson, Ibiza, Ana Costa, 2015
+OE-31-OE, motociclo, Toyota, TGX, João Pereira, 2015
+AQ-88-AQ, ligeiro, Harley-Davidson, Corolla, Maria Silva, 2011
+OA-81-OA, motociclo, Seat, T680, Hugo Fernandes, 2014
+AN-79-AN, ligeiro, MAN, Model 3, Carla Nunes, 2010
+EN-12-EN, pesado, Honda, T680, Carla Nunes, 2004
+PI-93-PI, pesado, Yamaha, T680, João Pereira, 2003
+UI-67-UI, pesado, Tesla, Ibiza, Maria Silva, 1984
+LP-71-LP, pesado, Toyota, Corolla, Ana Costa, 1999
+UA-73-UA, motociclo, MAN, T680, Sofia Almeida, 1995
+ZB-60-ZB, motociclo, Seat, Corolla, Hugo Fernandes, 1976
+HP-25-HP, pesado, Kenworth, Ibiza, Ana Costa, 2003
+UC-92-UC, ligeiro, Scania, Corolla, Sofia Almeida, 2024
+TT-47-TT, pesado, MAN, Panigale, Sofia Almeida, 1987
+EX-42-EX, pesado, Yamaha, T680, Sofia Almeida, 1980
+NF-86-NF, ligeiro, Honda, i20, Maria Silva, 2008
+GY-63-GY, pesado, Ducati, Corolla, Sofia Almeida, 1991
+ZQ-35-ZQ, pesado, Ducati, Boss, Sofia Almeida, 1978
+AS-48-AS, ligeiro, Honda, Panigale, João Pereira, 1991
+QM-65-QM, ligeiro, Yamaha, T680, Ana Costa, 1991
+HQ-17-HQ, pesado, Ducati, Panigale, Carla Nunes, 2003
+SP-14-SP, ligeiro, Harley-Davidson, Panigale, Ana Costa, 1998
+QF-50-QF, motociclo, MAN, T680, Carla Nunes, 2000
+NM-70-NM, pesado, Kenworth, Corolla, João Pereira, 1975
+UT-83-UT, pesado, Ducati, T680, Ana Costa, 2001
+YD-83-YD, pesado, Seat, T680, Sofia Almeida, 2007
+LV-79-LV, ligeiro, Harley-Davidson, Panigale, Hugo Fernandes, 2008
+PE-81-PE, motociclo, Toyota, i20, Carla Nunes, 2018
+OT-39-OT, motociclo, Tesla, Ibiza, Carla Nunes, 1990
+ZH-71-ZH, pesado, Honda, Ibiza, Carla Nunes, 2003
+ZV-57-ZV, pesado, Scania, Boss, Ana Costa, 1981
+ZA-04-ZA, pesado, Tesla, i20, João Pereira, 1998
+UX-40-UX, ligeiro, Seat, Super, Sofia Almeida, 1970
+VE-75-VE, pesado, Seat, Super, José Ribeiro, 1975
+IN-30-IN, pesado, Scania, TGX, Carla Nunes, 1991
+AW-94-AW, pesado, MAN, T680, João Pereira, 1970
+KO-50-KO, pesado, Tesla, YZF, João Pereira, 2000
+OT-00-OT, pesado, Toyota, Model 3, Carla Nunes, 2001
+KQ-85-KQ, pesado, Harley-Davidson, Model 3, Hugo Fernandes, 1981
+XR-32-XR, motociclo, Yamaha, Corolla, João Pereira, 1980
+LX-93-LX, ligeiro, Tesla, Corolla, Maria Silva, 2000
+RS-92-RS, pesado, Ducati, Ibiza, João Pereira, 2014
+VP-63-VP, pesado, MAN, Corolla, João Pereira, 1982
+IQ-16-IQ, motociclo, Honda, Model 3, José Ribeiro, 2002
+IS-44-IS, ligeiro, Tesla, YZF, Ana Costa, 2021
+TO-45-TO, motociclo, Yamaha, TGX, Carla Nunes, 2021
+UU-86-UU, pesado, Kenworth, Corolla, Sofia Almeida, 1982
+XU-60-XU, ligeiro, Scania, YZF, Ana Costa, 1981
+XY-05-XY, motociclo, Ducati, TGX, Sofia Almeida, 2018
+UP-73-UP, pesado, Yamaha, Boss, Maria Silva, 1993
+FJ-37-FJ, pesado, Yamaha, Model 3, João Pereira, 1973
+HK-27-HK, motociclo, Toyota, Ibiza, Hugo Fernandes, 2006
+XQ-90-XQ, pesado, Harley-Davidson, Ibiza, Ana Costa, 1994
+EE-55-EE, motociclo, Harley-Davidson, Panigale, Maria Silva, 1987
+VC-77-VC, pesado, Toyota, Panigale, Hugo Fernandes, 2023
+MH-86-MH, ligeiro, Harley-Davidson, Boss, Maria Silva, 1984
+QL-22-QL, motociclo, Seat, Model 3, Ana Costa, 1997
+ZT-68-ZT, pesado, Scania, Super, José Ribeiro, 2016
+IB-97-IB, motociclo, Kenworth, T680, Maria Silva, 2009
+GG-39-GG, pesado, Yamaha, Corolla, Maria Silva, 2009
+AR-92-AR, motociclo, Toyota, Corolla, João Pereira, 2023
+BA-77-BA, motociclo, Ducati, Boss, Carla Nunes, 2022
+CS-80-CS, ligeiro, Honda, Model 3, Maria Silva, 2012
+KY-90-KY, pesado, Ducati, YZF, João Pereira, 2009
+FF-35-FF, pesado, Harley-Davidson, Ibiza, Maria Silva, 2020
+AK-49-AK, motociclo, Honda, Model 3, Maria Silva, 2001
+ST-56-ST, ligeiro, Tesla, Model 3, João Pereira, 1994
+CH-58-CH, pesado, Scania, Corolla, Hugo Fernandes, 2013
+KX-99-KX, motociclo, Ducati, Boss, Hugo Fernandes, 1979
+HQ-73-HQ, pesado, Harley-Davidson, Ibiza, Maria Silva, 2002
+XJ-31-XJ, pesado, Yamaha, Corolla, José Ribeiro, 1982
+TQ-51-TQ, ligeiro, Scania, Panigale, Maria Silva, 2023
+TR-94-TR, motociclo, MAN, YZF, José Ribeiro, 2016
+JQ-18-JQ, pesado, Ducati, Ibiza, Carla Nunes, 1981
+MI-68-MI, pesado, Scania, i20, Ana Costa, 1984
+GX-13-GX, ligeiro, Yamaha, Boss, Maria Silva, 1999
+PS-76-PS, pesado, Seat, TGX, Ana Costa, 1993
+KH-89-KH, ligeiro, Scania, YZF, João Pereira, 2003
+IO-32-IO, ligeiro, Ducati, Boss, José Ribeiro, 2000
+QP-14-QP, ligeiro, MAN, T680, Carla Nunes, 2019
+SI-23-SI, pesado, Seat, T680, João Pereira, 2016
+RW-07-RW, pesado, Harley-Davidson, Boss, José Ribeiro, 1988
+DN-87-DN, ligeiro, Seat, T680, Carla Nunes, 2021
+OX-76-OX, pesado, Tesla, i20, Carla Nunes, 1999
+NM-49-NM, motociclo, Scania, Super, Sofia Almeida, 2004
+WT-20-WT, ligeiro, Ducati, i20, Maria Silva, 1985
+IU-85-IU, ligeiro, Toyota, Boss, João Pereira, 2022
+AO-24-AO, pesado, Toyota, i20, Ana Costa, 2006
+KK-75-KK, pesado, Scania, Super, Carla Nunes, 1975
+IT-28-IT, motociclo, Toyota, Panigale, Ana Costa, 2011
+UC-05-UC, ligeiro, Harley-Davidson, Model 3, João Pereira, 1975
+ZN-83-ZN, ligeiro, Yamaha, Super, Maria Silva, 1994
+OO-26-OO, motociclo, Scania, Panigale, Carla Nunes, 1993
+OL-83-OL, pesado, Seat, YZF, Ana Costa, 1993
+LO-29-LO, pesado, Harley-Davidson, YZF, Carla Nunes, 1986
+OE-20-OE, ligeiro, Harley-Davidson, Model 3, João Pereira, 2021
+RM-52-RM, pesado, Harley-Davidson, TGX, João Pereira, 2017
+WK-53-WK, ligeiro, Honda, Panigale, Sofia Almeida, 1973
+XH-31-XH, pesado, Seat, Super, Hugo Fernandes, 1981
+PH-48-PH, ligeiro, MAN, i20, João Pereira, 1977
+GM-55-GM, pesado, MAN, YZF, Sofia Almeida, 1982
+ME-69-ME, motociclo, Yamaha, Super, Ana Costa, 1981
+WB-98-WB, motociclo, Kenworth, Model 3, Hugo Fernandes, 2002
+WB-89-WB, ligeiro, Scania, Model 3, Ana Costa, 1984
+WD-10-WD, pesado, Toyota, i20, Carla Nunes, 2016
+EA-46-EA, pesado, Kenworth, Panigale, José Ribeiro, 1981
+FE-98-FE, pesado, Seat, i20, Sofia Almeida, 1992
+SL-23-SL, ligeiro, Toyota, Super, Hugo Fernandes, 1974
+KG-41-KG, motociclo, Ducati, YZF, Ana Costa, 1985
+FQ-32-FQ, pesado, Honda, Panigale, Sofia Almeida, 1975
+JQ-78-JQ, ligeiro, Toyota, Boss, Maria Silva, 1977
+QQ-60-QQ, pesado, Honda, Boss, Maria Silva, 2008
+TO-37-TO, ligeiro, Ducati, T680, Carla Nunes, 2005
+AB-36-AB, pesado, Honda, Corolla, Hugo Fernandes, 2021
+MP-49-MP, ligeiro, Seat, Panigale, José Ribeiro, 1985
+IV-22-IV, ligeiro, MAN, YZF, Ana Costa, 1996
+TT-57-TT, ligeiro, Seat, Ibiza, João Pereira, 1988
+FF-52-FF, pesado, Scania, Ibiza, José Ribeiro, 2018
+BM-06-BM, pesado, Harley-Davidson, Corolla, Hugo Fernandes, 2011
+HC-22-HC, pesado, Harley-Davidson, i20, Sofia Almeida, 1980
+VI-68-VI, pesado, MAN, TGX, Ana Costa, 1975
+SQ-67-SQ, pesado, Seat, Model 3, Carla Nunes, 1989
+TM-91-TM, motociclo, Kenworth, Boss, Ana Costa, 1978
+BV-76-BV, ligeiro, Honda, i20, Maria Silva, 1990
+YL-83-YL, motociclo, Honda, TGX, Maria Silva, 1985
+BL-88-BL, pesado, Yamaha, Model 3, Hugo Fernandes, 1990
+KT-28-KT, motociclo, Ducati, T680, João Pereira, 2009
+SN-61-SN, pesado, Seat, TGX, João Pereira, 1974
+XU-91-XU, ligeiro, Honda, i20, José Ribeiro, 1977
+XA-19-XA, ligeiro, Ducati, Ibiza, Maria Silva, 2004
+AD-41-AD, motociclo, Kenworth, Model 3, José Ribeiro, 1997
+HU-86-HU, pesado, Ducati, YZF, Ana Costa, 2010
+LL-35-LL, pesado, Seat, Ibiza, Maria Silva, 1986
+VC-61-VC, motociclo, Harley-Davidson, Ibiza, Hugo Fernandes, 2004
+UY-97-UY, pesado, Honda, i20, Carla Nunes, 1989
+JG-06-JG, motociclo, Kenworth, Model 3, Sofia Almeida, 2004
+ZQ-82-ZQ, motociclo, Ducati, Ibiza, Sofia Almeida, 2003
+FL-61-FL, pesado, Honda, Boss, Carla Nunes, 1980
+RE-53-RE, pesado, Tesla, Panigale, José Ribeiro, 2003
+UC-17-UC, pesado, Scania, Panigale, Ana Costa, 2006
+ZK-54-ZK, pesado, Scania, Boss, João Pereira, 1982
+FS-29-FS, motociclo, Kenworth, Panigale, Carla Nunes, 2001
+AR-33-AR, pesado, Honda, Super, Ana Costa, 1996
+BE-38-BE, ligeiro, Yamaha, Ibiza, Ana Costa, 1993
+DD-00-DD, motociclo, Yamaha, Boss, João Pereira, 1997
+LB-84-LB, pesado, Tesla, i20, João Pereira, 1990
+JA-43-JA, pesado, Scania, i20, Maria Silva, 2003
+QG-13-QG, ligeiro, Kenworth, i20, João Pereira, 1989
+JI-16-JI, ligeiro, Ducati, i20, Hugo Fernandes, 1984
+FS-79-FS, ligeiro, Yamaha, Ibiza, Hugo Fernandes, 1985
+EA-31-EA, pesado, Tesla, T680, Sofia Almeida, 2024
+BK-34-BK, motociclo, Yamaha, Boss, Hugo Fernandes, 1974
+JJ-78-JJ, pesado, MAN, Super, Sofia Almeida, 1988
+DB-40-DB, pesado, Seat, i20, Carla Nunes, 1981
+GP-32-GP, ligeiro, Tesla, Model 3, Carla Nunes, 1986
+GX-70-GX, motociclo, Ducati, Model 3, Maria Silva, 1982
+IW-47-IW, pesado, Yamaha, Panigale, Carla Nunes, 2008
+WH-27-WH, pesado, Tesla, Boss, José Ribeiro, 1999
+NU-97-NU, ligeiro, Tesla, Boss, Maria Silva, 1984
+PG-60-PG, pesado, Tesla, Ibiza, Sofia Almeida, 2001
+YT-46-YT, pesado, Seat, T680, João Pereira, 2017
+RW-69-RW, ligeiro, Tesla, T680, José Ribeiro, 1997
+JN-46-JN, motociclo, Toyota, Corolla, Hugo Fernandes, 2023
+UO-10-UO, motociclo, Seat, Ibiza, Carla Nunes, 2009
+ID-92-ID, ligeiro, Honda, T680, João Pereira, 2014
+KN-74-KN, motociclo, Harley-Davidson, Boss, Maria Silva, 2001
+DR-55-DR, motociclo, Tesla, Super, Maria Silva, 1970
+IV-63-IV, motociclo, Seat, T680, Carla Nunes, 2002
+FS-20-FS, pesado, Harley-Davidson, Ibiza, Maria Silva, 2016
+IG-31-IG, pesado, Toyota, Model 3, Carla Nunes, 2012
+RX-88-RX, ligeiro, Toyota, Panigale, José Ribeiro, 1986
+VI-66-VI, ligeiro, Toyota, i20, Ana Costa, 1986
+XV-77-XV, pesado, Tesla, Super, Sofia Almeida, 1991
+GN-12-GN, motociclo, Honda, YZF, José Ribeiro, 1995
+FS-57-FS, ligeiro, Honda, YZF, Ana Costa, 2016
+PU-49-PU, ligeiro, Ducati, Boss, Carla Nunes, 2005
+WH-86-WH, motociclo, MAN, TGX, Sofia Almeida, 1997
+GR-65-GR, ligeiro, Yamaha, i20, Sofia Almeida, 1992
+YU-50-YU, pesado, Toyota, Model 3, José Ribeiro, 1978
+EP-98-EP, ligeiro, MAN, Model 3, Ana Costa, 1985
+OE-12-OE, pesado, Scania, Corolla, José Ribeiro, 1982
+RN-90-RN, pesado, Yamaha, Model 3, João Pereira, 2020
+GM-27-GM, ligeiro, Toyota, Model 3, Carla Nunes, 1981
+PZ-69-PZ, motociclo, Honda, Model 3, Carla Nunes, 1988
+VN-06-VN, ligeiro, Toyota, Boss, João Pereira, 1982
+DJ-52-DJ, pesado, Kenworth, Ibiza, José Ribeiro, 2010
+UC-54-UC, ligeiro, Honda, T680, José Ribeiro, 1998
+WH-24-WH, pesado, Harley-Davidson, TGX, Hugo Fernandes, 1985
+LQ-56-LQ, ligeiro, Tesla, Super, José Ribeiro, 1970
+TT-79-TT, ligeiro, Yamaha, TGX, Maria Silva, 1984
+MD-42-MD, ligeiro, MAN, i20, João Pereira, 1970
+NY-28-NY, motociclo, MAN, Panigale, João Pereira, 2024
+DQ-57-DQ, motociclo, Ducati, Boss, Maria Silva, 1998
+PO-78-PO, ligeiro, Kenworth, Boss, Carla Nunes, 1974
+AV-51-AV, motociclo, Harley-Davidson, Boss, José Ribeiro, 2021
+VJ-26-VJ, ligeiro, Tesla, i20, Maria Silva, 2004
+SI-67-SI, pesado, Tesla, Corolla, Maria Silva, 2009
+CB-54-CB, ligeiro, MAN, TGX, José Ribeiro, 2024
+VG-20-VG, ligeiro, Scania, i20, João Pereira, 2007
+GB-70-GB, motociclo, Harley-Davidson, Ibiza, Sofia Almeida, 1984
+AU-40-AU, pesado, Seat, TGX, José Ribeiro, 2003
+JB-18-JB, motociclo, Seat, YZF, José Ribeiro, 2024
+SJ-95-SJ, motociclo, Harley-Davidson, TGX, Sofia Almeida, 2024
+HR-92-HR, ligeiro, Yamaha, Boss, Sofia Almeida, 1983
+KY-12-KY, motociclo, Seat, Corolla, Maria Silva, 1993
+EU-22-EU, ligeiro, MAN, TGX, Hugo Fernandes, 1971
+YN-46-YN, pesado, Ducati, Boss, Ana Costa, 2017
+YF-78-YF, motociclo, Ducati, Super, Hugo Fernandes, 2014
+DD-31-DD, motociclo, Scania, T680, Sofia Almeida, 2005
+BC-55-BC, ligeiro, Scania, Corolla, Carla Nunes, 2012
+FS-05-FS, ligeiro, Harley-Davidson, Super, José Ribeiro, 1975
+SO-59-SO, motociclo, MAN, Ibiza, Hugo Fernandes, 1997
+JQ-67-JQ, ligeiro, Tesla, Ibiza, Carla Nunes, 1993
+FG-91-FG, ligeiro, Ducati, Ibiza, João Pereira, 2010
+KI-99-KI, ligeiro, Toyota, Panigale, João Pereira, 2007
+LP-74-LP, ligeiro, Honda, Ibiza, Ana Costa, 2009
+KI-46-KI, ligeiro, Tesla, i20, Maria Silva, 2007
+GC-03-GC, motociclo, MAN, Model 3, João Pereira, 2014
+QW-36-QW, pesado, Toyota, Corolla, Carla Nunes, 2000
+QH-78-QH, motociclo, Harley-Davidson, Super, Ana Costa, 2007
+XQ-59-XQ, pesado, Ducati, Corolla, José Ribeiro, 2015
+LX-43-LX, pesado, MAN, Boss, Sofia Almeida, 2002
+VT-64-VT, pesado, Kenworth, Corolla, Hugo Fernandes, 2020
+BT-13-BT, pesado, Scania, i20, José Ribeiro, 2018
+AS-16-AS, ligeiro, Ducati, Ibiza, Maria Silva, 1999
+TF-73-TF, pesado, Kenworth, YZF, Hugo Fernandes, 1989
+GD-23-GD, ligeiro, Honda, i20, José Ribeiro, 1992
+SX-96-SX, pesado, Honda, TGX, Hugo Fernandes, 1994
+MB-43-MB, pesado, Honda, Super, Carla Nunes, 1972
+ND-87-ND, motociclo, Yamaha, Ibiza, Carla Nunes, 2022
+EP-60-EP, ligeiro, Toyota, T680, Carla Nunes, 1980
+HG-94-HG, pesado, Harley-Davidson, Boss, Hugo Fernandes, 1991
+BW-31-BW, pesado, Yamaha, Panigale, Maria Silva, 1978
+SE-63-SE, ligeiro, Kenworth, Super, Maria Silva, 1993
+VB-19-VB, ligeiro, Harley-Davidson, Boss, Sofia Almeida, 2003
+YM-51-YM, motociclo, Ducati, Boss, Ana Costa, 1979
+LY-51-LY, pesado, Seat, Panigale, José Ribeiro, 2004
+SP-80-SP, motociclo, Yamaha, i20, João Pereira, 2019
+IR-95-IR, motociclo, Harley-Davidson, Model 3, Ana Costa, 1970
+XC-16-XC, motociclo, Scania, Corolla, Hugo Fernandes, 1979
+WT-72-WT, motociclo, Harley-Davidson, YZF, Maria Silva, 1986
+EK-24-EK, pesado, Seat, Model 3, Ana Costa, 2003
+AT-18-AT, motociclo, Kenworth, TGX, Ana Costa, 1972
+SZ-10-SZ, motociclo, Ducati, Model 3, Hugo Fernandes, 2009
+VQ-68-VQ, ligeiro, Scania, Corolla, Carla Nunes, 1995
+LC-53-LC, ligeiro, Kenworth, YZF, Hugo Fernandes, 2006
+PZ-09-PZ, ligeiro, Toyota, TGX, João Pereira, 1976
+CI-52-CI, motociclo, Toyota, Boss, João Pereira, 1987
+LO-65-LO, ligeiro, MAN, i20, José Ribeiro, 1973
+QF-34-QF, ligeiro, Seat, TGX, Maria Silva, 1996
+LC-39-LC, ligeiro, Scania, T680, Carla Nunes, 1980
+YJ-13-YJ, pesado, Yamaha, Super, João Pereira, 2018
+QJ-43-QJ, motociclo, MAN, YZF, José Ribeiro, 2004
+WO-38-WO, motociclo, Honda, T680, Hugo Fernandes, 1992
+HK-97-HK, motociclo, Kenworth, Model 3, José Ribeiro, 1976
+OI-40-OI, pesado, Kenworth, Boss, Carla Nunes, 2012
+VV-34-VV, motociclo, Honda, Model 3, Sofia Almeida, 2001
+SW-30-SW, pesado, Scania, TGX, Maria Silva, 1970
+IR-31-IR, ligeiro, Ducati, Corolla, Sofia Almeida, 1992
+JL-83-JL, ligeiro, Toyota, Super, Carla Nunes, 1979
+PI-47-PI, motociclo, Honda, T680, João Pereira, 1990
+IK-86-IK, ligeiro, MAN, Corolla, João Pereira, 2013
+QS-21-QS, pesado, Ducati, Ibiza, José Ribeiro, 2012
+DZ-08-DZ, pesado, Scania, Panigale, Carla Nunes, 1992
+UQ-29-UQ, motociclo, Ducati, YZF, João Pereira, 2008
+BP-30-BP, pesado, Honda, Boss, Sofia Almeida, 2024
+QZ-77-QZ, ligeiro, MAN, Ibiza, José Ribeiro, 1974
+WE-39-WE, pesado, MAN, T680, Sofia Almeida, 1982
+II-41-II, motociclo, Kenworth, i20, João Pereira, 2015
+JD-89-JD, pesado, Ducati, Super, Carla Nunes, 2017
+GQ-61-GQ, ligeiro, Tesla, YZF, Hugo Fernandes, 2021
+NV-22-NV, pesado, Honda, i20, Hugo Fernandes, 2002
+MH-44-MH, pesado, MAN, i20, Ana Costa, 1987
+YR-46-YR, motociclo, Toyota, Super, José Ribeiro, 2006
+ZR-86-ZR, pesado, Scania, i20, Hugo Fernandes, 1978
+TZ-32-TZ, ligeiro, MAN, Panigale, Ana Costa, 2024
+ZD-79-ZD, pesado, Ducati, YZF, João Pereira, 1998
+IU-26-IU, ligeiro, Kenworth, Super, Maria Silva, 2001
+DA-58-DA, motociclo, Yamaha, Corolla, Ana Costa, 2014
+CI-16-CI, pesado, Honda, Panigale, Maria Silva, 1989
+LB-42-LB, motociclo, Toyota, YZF, Maria Silva, 2004
+KR-99-KR, ligeiro, MAN, T680, João Pereira, 2013
+HW-31-HW, ligeiro, Yamaha, Boss, José Ribeiro, 2022
+EF-94-EF, ligeiro, Seat, i20, José Ribeiro, 1998
+CX-16-CX, ligeiro, Toyota, Ibiza, Carla Nunes, 2023
+AO-34-AO, ligeiro, Ducati, T680, Carla Nunes, 2016
+FZ-45-FZ, ligeiro, Seat, i20, Hugo Fernandes, 2007
+HC-24-HC, ligeiro, Seat, YZF, José Ribeiro, 1992
+SU-65-SU, pesado, MAN, Super, José Ribeiro, 2012
+JC-23-JC, ligeiro, Seat, TGX, Hugo Fernandes, 1987
+XP-20-XP, motociclo, Yamaha, TGX, João Pereira, 1979
+HT-37-HT, ligeiro, Tesla, Boss, Hugo Fernandes, 1970
+NP-13-NP, ligeiro, MAN, Corolla, Sofia Almeida, 2024
+KV-76-KV, motociclo, Ducati, Corolla, Hugo Fernandes, 2022
+DA-70-DA, motociclo, Harley-Davidson, Boss, Maria Silva, 2014
+QH-46-QH, motociclo, Yamaha, Ibiza, Carla Nunes, 1972
+ZI-63-ZI, motociclo, Tesla, TGX, José Ribeiro, 2013
+GS-21-GS, pesado, Kenworth, i20, José Ribeiro, 1998
+EK-34-EK, ligeiro, Harley-Davidson, TGX, João Pereira, 2022
+GM-91-GM, ligeiro, Harley-Davidson, i20, José Ribeiro, 1983
+SW-63-SW, pesado, Honda, i20, Sofia Almeida, 2012
+JG-05-JG, ligeiro, Toyota, T680, Sofia Almeida, 1981
+DM-16-DM, ligeiro, Kenworth, TGX, Maria Silva, 1982
+HX-98-HX, motociclo, Tesla, Super, Sofia Almeida, 2021
+WR-62-WR, ligeiro, Honda, Ibiza, José Ribeiro, 2000
+IK-79-IK, ligeiro, Seat, Panigale, João Pereira, 2000
+WJ-89-WJ, pesado, Toyota, Corolla, Ana Costa, 2019
+DE-99-DE, motociclo, Yamaha, Boss, Sofia Almeida, 2007
+IK-35-IK, ligeiro, Yamaha, T680, Maria Silva, 2006
+KN-43-KN, motociclo, Honda, T680, João Pereira, 1976
+HJ-32-HJ, ligeiro, Seat, T680, Ana Costa, 1995
+UR-24-UR, pesado, Harley-Davidson, T680, Sofia Almeida, 2007
+UK-40-UK, ligeiro, Scania, Boss, João Pereira, 1978
+NW-64-NW, pesado, Honda, Super, Ana Costa, 1983
+PW-29-PW, ligeiro, Tesla, Corolla, Ana Costa, 2006
+BM-99-BM, ligeiro, MAN, Ibiza, João Pereira, 2016
+XH-74-XH, pesado, Seat, Super, Maria Silva, 1989
+NT-64-NT, ligeiro, Ducati, i20, Sofia Almeida, 1976
+RL-41-RL, pesado, Seat, YZF, Ana Costa, 2022
+KI-93-KI, pesado, Seat, Corolla, João Pereira, 2023
+KX-18-KX, ligeiro, Seat, Panigale, José Ribeiro, 1973
+RE-64-RE, pesado, Tesla, Ibiza, José Ribeiro, 1984
+FH-23-FH, pesado, Honda, TGX, João Pereira, 2016
+WO-50-WO, pesado, Ducati, Panigale, Ana Costa, 1981
+BG-05-BG, pesado, Tesla, T680, João Pereira, 2024
+TQ-42-TQ, pesado, Toyota, YZF, José Ribeiro, 2006
+GG-05-GG, pesado, Tesla, Boss, Carla Nunes, 1996
+ZB-59-ZB, ligeiro, Seat, Ibiza, Maria Silva, 1974
+TW-81-TW, ligeiro, Seat, Corolla, Hugo Fernandes, 2013
+NR-56-NR, motociclo, Scania, Model 3, Sofia Almeida, 1997
+YD-01-YD, pesado, Ducati, Model 3, José Ribeiro, 1973
+LE-15-LE, ligeiro, Tesla, Corolla, Carla Nunes, 2008
+HP-74-HP, ligeiro, Harley-Davidson, YZF, Sofia Almeida, 1993
+WI-35-WI, motociclo, Tesla, Model 3, José Ribeiro, 1976
+TV-58-TV, motociclo, Yamaha, Panigale, Carla Nunes, 1990
+JF-66-JF, ligeiro, MAN, YZF, Maria Silva, 1973
+BR-26-BR, ligeiro, Ducati, Super, Maria Silva, 1988
+PC-81-PC, motociclo, Ducati, T680, Hugo Fernandes, 2003
+NY-83-NY, pesado, Kenworth, Boss, Ana Costa, 1987
+IQ-80-IQ, motociclo, Ducati, Panigale, João Pereira, 2019
+SC-62-SC, motociclo, Yamaha, Boss, Ana Costa, 2019
+GW-86-GW, ligeiro, MAN, Super, Hugo Fernandes, 2013
+RP-21-RP, pesado, MAN, Ibiza, Maria Silva, 1991
+ZO-59-ZO, motociclo, Toyota, Ibiza, José Ribeiro, 1974
+ZD-82-ZD, ligeiro, Kenworth, i20, João Pereira, 2012
+EL-11-EL, ligeiro, Scania, TGX, João Pereira, 1974
+BU-26-BU, ligeiro, Tesla, Ibiza, Carla Nunes, 2006
+ZG-21-ZG, ligeiro, MAN, Model 3, Maria Silva, 2012
+DH-90-DH, ligeiro, Seat, YZF, Sofia Almeida, 1994
+VD-94-VD, motociclo, Kenworth, TGX, João Pereira, 1970
+OC-71-OC, motociclo, Honda, Panigale, Sofia Almeida, 2006
+BL-99-BL, ligeiro, Honda, i20, José Ribeiro, 1983
+YW-11-YW, pesado, Toyota, Super, José Ribeiro, 1989
+OB-26-OB, motociclo, Seat, TGX, Sofia Almeida, 1984
+IV-67-IV, motociclo, Kenworth, TGX, Ana Costa, 1989
+AE-94-AE, pesado, Seat, Model 3, Maria Silva, 2006
+SP-54-SP, pesado, MAN, YZF, Maria Silva, 2001
+GU-57-GU, motociclo, Ducati, T680, Ana Costa, 1986
+HK-60-HK, ligeiro, Ducati, Boss, Hugo Fernandes, 2016
+OK-27-OK, pesado, Toyota, Corolla, Carla Nunes, 1997
+AO-83-AO, motociclo, Tesla, Corolla, José Ribeiro, 2005
+UU-82-UU, motociclo, Toyota, Model 3, Hugo Fernandes, 1972
+LB-43-LB, ligeiro, Kenworth, Ibiza, Carla Nunes, 1990
+FQ-59-FQ, pesado, Yamaha, TGX, Ana Costa, 1973
+QX-10-QX, motociclo, Kenworth, Panigale, Carla Nunes, 2015
+IQ-02-IQ, motociclo, Ducati, TGX, Ana Costa, 1993
+TO-67-TO, pesado, Toyota, Super, João Pereira, 1992
+LX-14-LX, ligeiro, MAN, Corolla, Maria Silva, 1985
+CR-62-CR, pesado, Honda, Panigale, Carla Nunes, 1983
+CN-72-CN, motociclo, Ducati, Ibiza, Sofia Almeida, 2011
+MN-48-MN, pesado, Tesla, YZF, Hugo Fernandes, 2014
+US-04-US, motociclo, Ducati, Panigale, Ana Costa, 2024
+QR-68-QR, pesado, Yamaha, TGX, Ana Costa, 2010
+UQ-93-UQ, ligeiro, Seat, Corolla, Hugo Fernandes, 1977
+FE-86-FE, motociclo, Yamaha, Panigale, Ana Costa, 1990
+RE-67-RE, pesado, Seat, i20, Ana Costa, 2024
+MP-84-MP, motociclo, MAN, Corolla, Ana Costa, 2014
+GE-02-GE, motociclo, Ducati, TGX, Sofia Almeida, 2009
+FF-43-FF, ligeiro, Seat, TGX, Carla Nunes, 2015
+UL-67-UL, pesado, MAN, Corolla, Carla Nunes, 2003
+BY-56-BY, pesado, MAN, i20, Hugo Fernandes, 2014
+PE-31-PE, motociclo, Toyota, Panigale, Carla Nunes, 1975
+MJ-45-MJ, ligeiro, Kenworth, Model 3, Hugo Fernandes, 2019
+NH-33-NH, ligeiro, MAN, i20, João Pereira, 1998
+ZB-78-ZB, ligeiro, Yamaha, Super, Carla Nunes, 1976
+WU-29-WU, ligeiro, Scania, T680, Ana Costa, 1974
+WN-04-WN, pesado, Honda, i20, Maria Silva, 1986
+JO-12-JO, motociclo, Scania, Boss, José Ribeiro, 1988
+OK-83-OK, ligeiro, Kenworth, Corolla, José Ribeiro, 1974
+WY-72-WY, pesado, Harley-Davidson, Super, Carla Nunes, 2017
+TT-36-TT, ligeiro, Yamaha, Corolla, Ana Costa, 1972
+CQ-58-CQ, motociclo, Harley-Davidson, Boss, Carla Nunes, 1985
+NJ-65-NJ, pesado, Yamaha, Corolla, Maria Silva, 2020
+BD-83-BD, motociclo, Scania, YZF, Sofia Almeida, 1984
+UN-77-UN, motociclo, Kenworth, Boss, José Ribeiro, 2011
+LQ-07-LQ, pesado, Harley-Davidson, Panigale, Hugo Fernandes, 1980
+SO-83-SO, motociclo, Yamaha, YZF, Hugo Fernandes, 2020
+KC-42-KC, motociclo, Seat, TGX, Ana Costa, 1974
+XR-38-XR, ligeiro, Harley-Davidson, Ibiza, João Pereira, 1988
+WQ-51-WQ, ligeiro, Harley-Davidson, T680, João Pereira, 1971
+RR-23-RR, motociclo, Toyota, Corolla, Ana Costa, 2020
+LI-17-LI, ligeiro, Tesla, YZF, Ana Costa, 1990
+LD-57-LD, ligeiro, Kenworth, T680, Sofia Almeida, 1976
+BG-55-BG, pesado, Ducati, Super, José Ribeiro, 1974
+ZV-73-ZV, ligeiro, Ducati, TGX, Maria Silva, 2011
+HS-84-HS, ligeiro, Honda, Model 3, Sofia Almeida, 2018
+GL-25-GL, ligeiro, Yamaha, Panigale, Maria Silva, 2003
+DG-87-DG, ligeiro, Harley-Davidson, TGX, José Ribeiro, 1991
+MD-51-MD, pesado, MAN, Boss, Maria Silva, 1983
+QX-10-QX, pesado, Tesla, Super, Sofia Almeida, 2017
+FK-47-FK, motociclo, Scania, Model 3, Hugo Fernandes, 1980
+NF-49-NF, ligeiro, Tesla, TGX, Ana Costa, 2012
+JO-53-JO, motociclo, Kenworth, Super, José Ribeiro, 2003
+GM-89-GM, pesado, Tesla, Panigale, Maria Silva, 1977
+HJ-98-HJ, ligeiro, Yamaha, Corolla, Ana Costa, 2021
+YC-66-YC, ligeiro, Tesla, TGX, José Ribeiro, 2020
+BM-84-BM, pesado, MAN, i20, Carla Nunes, 2018
+MN-36-MN, pesado, Toyota, Super, Maria Silva, 2009
+LJ-22-LJ, ligeiro, Harley-Davidson, TGX, Ana Costa, 1998
+VI-46-VI, pesado, Seat, Super, Carla Nunes, 1998
+SK-75-SK, motociclo, MAN, TGX, José Ribeiro, 1992
+YI-68-YI, ligeiro, Toyota, T680, Sofia Almeida, 1985
+RE-08-RE, motociclo, Harley-Davidson, YZF, Carla Nunes, 2013
+QL-62-QL, motociclo, Harley-Davidson, TGX, Maria Silva, 2003
+TT-30-TT, pesado, Ducati, Ibiza, Carla Nunes, 1995
+PO-39-PO, motociclo, Yamaha, Boss, Hugo Fernandes, 1989
+QD-26-QD, pesado, Seat, i20, Maria Silva, 2000
+UB-87-UB, ligeiro, Scania, Corolla, Sofia Almeida, 2014
+OS-75-OS, ligeiro, Scania, YZF, João Pereira, 2001
+NZ-03-NZ, motociclo, Tesla, Boss, Ana Costa, 2001
+JZ-76-JZ, ligeiro, Ducati, T680, João Pereira, 2021
+CR-99-CR, pesado, Yamaha, i20, Ana Costa, 1975
+SV-82-SV, pesado, Honda, Corolla, Maria Silva, 2024
+ZH-36-ZH, motociclo, Toyota, Model 3, Maria Silva, 1998
+SN-20-SN, ligeiro, Toyota, YZF, Sofia Almeida, 2009
+ZS-58-ZS, motociclo, MAN, Corolla, Maria Silva, 1978
+VF-36-VF, pesado, Yamaha, T680, Carla Nunes, 1975
+ZO-26-ZO, motociclo, Seat, YZF, Ana Costa, 2022
+SQ-54-SQ, ligeiro, Honda, T680, Sofia Almeida, 1970
+QH-31-QH, ligeiro, Honda, Boss, Carla Nunes, 1970
+VG-48-VG, ligeiro, Tesla, Boss, Hugo Fernandes, 1995
+JF-19-JF, pesado, Honda, Super, Sofia Almeida, 1973
+AU-90-AU, motociclo, Honda, YZF, Hugo Fernandes, 2005
+HP-16-HP, pesado, Yamaha, Corolla, José Ribeiro, 1996
+BG-34-BG, motociclo, Toyota, i20, Sofia Almeida, 2014
+UE-82-UE, ligeiro, Harley-Davidson, Corolla, Hugo Fernandes, 1989
+KF-77-KF, motociclo, Tesla, T680, José Ribeiro, 2002
+CT-94-CT, motociclo, Ducati, Ibiza, Maria Silva, 2005
+JE-74-JE, pesado, MAN, i20, Sofia Almeida, 2013
+UH-66-UH, ligeiro, Tesla, Corolla, Maria Silva, 1975
+IS-13-IS, motociclo, Scania, YZF, João Pereira, 1993
+RE-11-RE, motociclo, Seat, Boss, Sofia Almeida, 1980
+DF-92-DF, ligeiro, Harley-Davidson, Ibiza, Sofia Almeida, 1975
+JS-07-JS, ligeiro, Tesla, Corolla, Ana Costa, 1973
+MG-97-MG, ligeiro, Seat, Boss, José Ribeiro, 1989
+IT-46-IT, ligeiro, Ducati, T680, João Pereira, 1990
+HC-19-HC, motociclo, Scania, Panigale, Ana Costa, 2006
+MW-17-MW, ligeiro, Scania, T680, Sofia Almeida, 1971
+CQ-57-CQ, ligeiro, Honda, Boss, José Ribeiro, 2019
+YJ-09-YJ, motociclo, Honda, Model 3, João Pereira, 1976
+FW-31-FW, motociclo, Yamaha, i20, Sofia Almeida, 1994
+RQ-58-RQ, ligeiro, MAN, TGX, Hugo Fernandes, 1978
+BD-47-BD, ligeiro, Toyota, YZF, Maria Silva, 2022
+PC-13-PC, motociclo, Harley-Davidson, i20, José Ribeiro, 1981
+TY-62-TY, motociclo, Scania, Super, Maria Silva, 1972
+YE-95-YE, motociclo, Scania, TGX, Carla Nunes, 1971
+CD-18-CD, motociclo, Honda, T680, João Pereira, 1999
+OH-93-OH, pesado, Kenworth, Ibiza, Ana Costa, 1985
+FE-41-FE, pesado, Ducati, Super, Ana Costa, 1996
+ZZ-02-ZZ, motociclo, Honda, Panigale, Sofia Almeida, 2008
+HO-21-HO, motociclo, MAN, T680, Carla Nunes, 1985
+RH-84-RH, ligeiro, MAN, TGX, Ana Costa, 1984
+RU-40-RU, motociclo, Scania, T680, Hugo Fernandes, 1975
+DT-76-DT, pesado, Scania, T680, Ana Costa, 2016
+GN-43-GN, pesado, Scania, TGX, João Pereira, 1982
+UF-03-UF, pesado, Ducati, Boss, Carla Nunes, 1988
+FI-30-FI, ligeiro, Kenworth, Panigale, João Pereira, 1993
+JT-44-JT, pesado, Honda, Model 3, Maria Silva, 1992
+KN-88-KN, ligeiro, Honda, i20, Carla Nunes, 1978
+EU-37-EU, pesado, Honda, YZF, Carla Nunes, 1999
+SO-91-SO, pesado, Kenworth, i20, José Ribeiro, 1970
+VP-85-VP, pesado, MAN, Model 3, João Pereira, 1981
+DW-60-DW, ligeiro, Kenworth, Corolla, Sofia Almeida, 1988
+JV-22-JV, pesado, Seat, Corolla, Ana Costa, 1983
+XD-66-XD, pesado, Seat, TGX, José Ribeiro, 2011
+UB-70-UB, motociclo, Toyota, Corolla, Carla Nunes, 2012
+LY-83-LY, ligeiro, Scania, Boss, Sofia Almeida, 1994
+UL-41-UL, motociclo, Kenworth, Panigale, Ana Costa, 1974
+EV-26-EV, pesado, Tesla, Panigale, Maria Silva, 2024
+QZ-39-QZ, motociclo, Tesla, YZF, Maria Silva, 1987
+PN-80-PN, ligeiro, Toyota, Super, Carla Nunes, 1986
+ZR-42-ZR, motociclo, MAN, YZF, Ana Costa, 1982
+YG-35-YG, motociclo, Kenworth, Ibiza, José Ribeiro, 1985
+FL-31-FL, motociclo, Harley-Davidson, T680, Sofia Almeida, 2011
+RI-56-RI, motociclo, Scania, Super, Maria Silva, 1975
+LB-14-LB, ligeiro, Yamaha, Corolla, Hugo Fernandes, 2021
+IZ-79-IZ, pesado, MAN, Panigale, Ana Costa, 1977
+XK-32-XK, ligeiro, Ducati, T680, Maria Silva, 1984
+YI-36-YI, pesado, Yamaha, i20, José Ribeiro, 1999
+CR-69-CR, ligeiro, Tesla, Ibiza, José Ribeiro, 2009
+GQ-12-GQ, ligeiro, Scania, TGX, Hugo Fernandes, 2005
+PJ-37-PJ, ligeiro, Kenworth, T680, Carla Nunes, 1990
+TK-02-TK, pesado, Ducati, i20, João Pereira, 2012
+JD-14-JD, pesado, Honda, Panigale, Sofia Almeida, 1977
+EK-32-EK, ligeiro, Harley-Davidson, i20, Hugo Fernandes, 1972
+MT-08-MT, pesado, Seat, i20, Maria Silva, 2010
+NS-35-NS, ligeiro, Seat, T680, João Pereira, 1990
+AJ-67-AJ, pesado, Honda, YZF, José Ribeiro, 2000
+HR-68-HR, pesado, Seat, TGX, Sofia Almeida, 2014
+BT-54-BT, motociclo, Tesla, Panigale, Sofia Almeida, 1991
+RZ-35-RZ, pesado, Ducati, YZF, Sofia Almeida, 2002
+UL-17-UL, motociclo, Tesla, TGX, Hugo Fernandes, 1973
+IX-79-IX, pesado, Seat, Ibiza, Maria Silva, 2006
+ZT-70-ZT, pesado, Scania, Super, Maria Silva, 2023
+SX-07-SX, ligeiro, Harley-Davidson, Panigale, João Pereira, 1972
+SV-00-SV, ligeiro, Honda, Model 3, Hugo Fernandes, 2001
+QW-75-QW, ligeiro, MAN, i20, Hugo Fernandes, 2022
+GP-01-GP, ligeiro, Toyota, Ibiza, José Ribeiro, 2024
+RA-02-RA, pesado, MAN, Model 3, Hugo Fernandes, 1973
+GN-25-GN, pesado, Honda, Ibiza, Sofia Almeida, 1993
+UT-65-UT, pesado, Ducati, T680, Ana Costa, 2000
+IK-38-IK, motociclo, Kenworth, Super, Ana Costa, 2013
+WC-61-WC, pesado, Kenworth, Boss, Sofia Almeida, 1973
+YM-05-YM, motociclo, Toyota, Model 3, João Pereira, 1980
+OY-37-OY, ligeiro, Kenworth, TGX, José Ribeiro, 2020
+BR-72-BR, pesado, Scania, i20, Carla Nunes, 1974
+XW-19-XW, ligeiro, Yamaha, Corolla, José Ribeiro, 2000
+HK-54-HK, ligeiro, Seat, Model 3, Hugo Fernandes, 2008
+ZJ-98-ZJ, pesado, Honda, Super, Sofia Almeida, 1987
+KZ-16-KZ, ligeiro, Toyota, Model 3, Sofia Almeida, 1993
+PG-62-PG, ligeiro, Seat, Ibiza, Ana Costa, 1979
+VS-43-VS, ligeiro, MAN, i20, Sofia Almeida, 1986
+LQ-96-LQ, pesado, Harley-Davidson, T680, Ana Costa, 1976
+SS-37-SS, motociclo, Kenworth, Ibiza, Ana Costa, 1985
+EK-41-EK, motociclo, Honda, Super, João Pereira, 2010
+CM-22-CM, ligeiro, Kenworth, TGX, Ana Costa, 2016
+JM-91-JM, pesado, Yamaha, i20, Sofia Almeida, 1988
+MU-38-MU, motociclo, Seat, YZF, João Pereira, 1977
+KY-55-KY, pesado, Honda, TGX, Ana Costa, 1970
+CX-05-CX, motociclo, Ducati, Panigale, José Ribeiro, 1977
+HA-55-HA, motociclo, Honda, YZF, João Pereira, 1978
+JM-32-JM, motociclo, Scania, YZF, Hugo Fernandes, 1989
+SB-53-SB, motociclo, Tesla, TGX, Maria Silva, 1987
+VT-09-VT, pesado, Kenworth, Ibiza, Carla Nunes, 2023
+RB-66-RB, pesado, Honda, TGX, Sofia Almeida, 1983
+RY-39-RY, ligeiro, Harley-Davidson, Corolla, Carla Nunes, 1976
+EI-33-EI, motociclo, Toyota, Ibiza, Sofia Almeida, 1995
+HB-98-HB, motociclo, Toyota, i20, José Ribeiro, 2006
+IR-58-IR, ligeiro, Seat, Model 3, João Pereira, 2015
+FB-83-FB, ligeiro, Tesla, T680, Sofia Almeida, 2002
+RD-85-RD, pesado, Scania, Ibiza, Ana Costa, 1972
+ZA-30-ZA, ligeiro, MAN, Panigale, Sofia Almeida, 2003
+CJ-03-CJ, ligeiro, MAN, i20, Maria Silva, 2022
+KB-12-KB, pesado, Ducati, Boss, Hugo Fernandes, 2018
+VO-16-VO, motociclo, Kenworth, Boss, Sofia Almeida, 1973
+UG-02-UG, pesado, Ducati, i20, Maria Silva, 1998
+EW-01-EW, motociclo, Ducati, YZF, Maria Silva, 2014
+VI-83-VI, pesado, Harley-Davidson, Corolla, Hugo Fernandes, 1987
+TN-08-TN, ligeiro, Scania, TGX, Sofia Almeida, 2007
+BU-39-BU, pesado, Scania, Model 3, João Pereira, 2006
+MB-11-MB, pesado, Yamaha, Boss, Hugo Fernandes, 1993
+VI-99-VI, motociclo, Kenworth, YZF, Carla Nunes, 1995
+TG-16-TG, motociclo, Honda, Ibiza, Hugo Fernandes, 1972
+MZ-06-MZ, pesado, Yamaha, Super, João Pereira, 1988
+NK-87-NK, pesado, Tesla, Model 3, João Pereira, 2001
+RP-60-RP, motociclo, MAN, TGX, João Pereira, 2024
+HB-12-HB, ligeiro, Yamaha, Boss, Carla Nunes, 2002
+ZG-11-ZG, pesado, Yamaha, T680, Ana Costa, 1980
+NN-49-NN, ligeiro, Seat, Ibiza, Sofia Almeida, 2005
+XD-46-XD, ligeiro, Seat, YZF, Maria Silva, 1980
+NX-56-NX, motociclo, MAN, TGX, Hugo Fernandes, 1998
+ZI-85-ZI, ligeiro, MAN, Model 3, Maria Silva, 1989
+WU-27-WU, ligeiro, Tesla, Super, Hugo Fernandes, 1991
+BC-70-BC, motociclo, Honda, Ibiza, Ana Costa, 2016
+WD-33-WD, motociclo, Seat, Corolla, Ana Costa, 1991
+ZT-03-ZT, ligeiro, Ducati, i20, Hugo Fernandes, 2012
+ER-92-ER, ligeiro, Toyota, Corolla, João Pereira, 1999
+LV-50-LV, motociclo, Yamaha, YZF, Ana Costa, 1999
+DI-77-DI, pesado, Honda, Ibiza, Maria Silva, 2000
+CY-48-CY, ligeiro, Kenworth, YZF, Maria Silva, 2021
+WV-08-WV, pesado, Toyota, TGX, Hugo Fernandes, 1999
+BD-71-BD, motociclo, Toyota, i20, João Pereira, 1987
+EZ-53-EZ, pesado, MAN, Super, Hugo Fernandes, 1977
+OR-20-OR, pesado, Kenworth, Boss, Hugo Fernandes, 2023
+IQ-46-IQ, motociclo, Kenworth, Super, Hugo Fernandes, 2002
+BL-91-BL, motociclo, Toyota, Panigale, Carla Nunes, 1994
+XC-64-XC, pesado, Tesla, Boss, Sofia Almeida, 2004
+MP-18-MP, pesado, Yamaha, TGX, Carla Nunes, 2001
+XG-45-XG, pesado, Ducati, Corolla, Ana Costa, 1989
+TM-22-TM, pesado, Honda, Ibiza, José Ribeiro, 1977
+JU-34-JU, pesado, Scania, YZF, Sofia Almeida, 1999
+HI-42-HI, motociclo, Tesla, TGX, José Ribeiro, 2011
+PN-57-PN, ligeiro, Honda, TGX, Sofia Almeida, 2024
+BB-00-BB, pesado, Honda, Model 3, Sofia Almeida, 2022
+AF-58-AF, motociclo, Toyota, i20, Ana Costa, 1971
+HQ-79-HQ, pesado, MAN, TGX, João Pereira, 2013
+AD-64-AD, motociclo, Tesla, Model 3, José Ribeiro, 1988
+ZJ-96-ZJ, ligeiro, Yamaha, YZF, João Pereira, 2001
+JN-86-JN, motociclo, Kenworth, Boss, Hugo Fernandes, 1975
+IF-33-IF, motociclo, Honda, Boss, João Pereira, 2020
+VG-61-VG, motociclo, Tesla, Panigale, José Ribeiro, 2004
+MK-81-MK, pesado, Seat, Corolla, Ana Costa, 1978
+UX-82-UX, motociclo, Seat, T680, Ana Costa, 1989
+PX-24-PX, pesado, Harley-Davidson, Model 3, José Ribeiro, 1987
+MR-44-MR, motociclo, Toyota, Ibiza, Maria Silva, 2009
+TJ-93-TJ, motociclo, Harley-Davidson, Model 3, Hugo Fernandes, 1982
+TV-14-TV, pesado, MAN, Ibiza, Carla Nunes, 1991
+DO-38-DO, pesado, Toyota, TGX, Sofia Almeida, 1981
+ZY-08-ZY, ligeiro, Scania, i20, Maria Silva, 2007
+HG-46-HG, motociclo, MAN, YZF, Sofia Almeida, 1994
+QD-58-QD, ligeiro, Honda, Model 3, Ana Costa, 2005
+LI-03-LI, motociclo, Seat, i20, Ana Costa, 1981
+FE-74-FE, motociclo, Honda, TGX, Sofia Almeida, 2009
+UP-17-UP, pesado, Toyota, Boss, João Pereira, 1991
+NN-18-NN, motociclo, Kenworth, Boss, José Ribeiro, 2002
+ZQ-68-ZQ, motociclo, Scania, TGX, João Pereira, 1975
+FA-78-FA, motociclo, Kenworth, Ibiza, João Pereira, 2011
+BO-93-BO, motociclo, Seat, Panigale, Ana Costa, 1989
+OL-66-OL, pesado, Ducati, Corolla, João Pereira, 2000
+WE-51-WE, ligeiro, Harley-Davidson, i20, Sofia Almeida, 2018
+HT-41-HT, ligeiro, Scania, Boss, Carla Nunes, 1973
+HM-24-HM, motociclo, Yamaha, Corolla, Carla Nunes, 1973
+ID-33-ID, pesado, MAN, Model 3, Ana Costa, 1992
+FB-17-FB, pesado, MAN, TGX, José Ribeiro, 1991
+PR-37-PR, ligeiro, Yamaha, Panigale, Maria Silva, 1985
+OX-73-OX, motociclo, Ducati, T680, Ana Costa, 2005
+WT-17-WT, ligeiro, Toyota, Panigale, Ana Costa, 1994
+EY-48-EY, ligeiro, Kenworth, T680, Sofia Almeida, 1980
+AU-33-AU, pesado, Yamaha, T680, José Ribeiro, 2013
+IV-45-IV, ligeiro, Seat, T680, Maria Silva, 1983
+JU-50-JU, pesado, Ducati, Panigale, Carla Nunes, 1978
+OD-10-OD, pesado, Ducati, Ibiza, Hugo Fernandes, 1971
+JG-24-JG, pesado, MAN, T680, Carla Nunes, 2016
+UJ-22-UJ, ligeiro, Ducati, i20, Maria Silva, 2007
+OX-99-OX, pesado, Harley-Davidson, Boss, Carla Nunes, 1970
+QW-99-QW, ligeiro, Honda, Super, Maria Silva, 1992
+CI-85-CI, pesado, Tesla, Ibiza, Carla Nunes, 2017
+RE-69-RE, pesado, Yamaha, Super, Hugo Fernandes, 1993
+SD-58-SD, motociclo, Kenworth, Boss, Hugo Fernandes, 1988
+IG-85-IG, motociclo, Kenworth, T680, Carla Nunes, 2017
+IG-33-IG, motociclo, Yamaha, Super, João Pereira, 2002
+SQ-89-SQ, ligeiro, Honda, Boss, João Pereira, 1980
+TC-69-TC, motociclo, Honda, Panigale, Maria Silva, 1973
+AT-28-AT, motociclo, Toyota, T680, Hugo Fernandes, 1983
+RG-38-RG, motociclo, Kenworth, i20, Ana Costa, 1973
+VK-97-VK, motociclo, Tesla, TGX, Ana Costa, 1986
+PI-76-PI, pesado, MAN, TGX, João Pereira, 1974
+NY-69-NY, pesado, Yamaha, Super, Hugo Fernandes, 1998
+ZY-47-ZY, pesado, Tesla, Panigale, Maria Silva, 2009
+FK-22-FK, motociclo, Yamaha, Model 3, Maria Silva, 2005
+LK-86-LK, ligeiro, MAN, Panigale, Hugo Fernandes, 2017
+IN-65-IN, ligeiro, Harley-Davidson, Super, Ana Costa, 1989
+FH-95-FH, motociclo, Scania, TGX, Hugo Fernandes, 1979
+TW-09-TW, ligeiro, Ducati, Super, João Pereira, 1979
+IT-33-IT, ligeiro, Toyota, T680, João Pereira, 2020
+XO-72-XO, ligeiro, Yamaha, Corolla, Carla Nunes, 1976
+YA-95-YA, pesado, Tesla, Boss, Sofia Almeida, 2009
+HV-49-HV, motociclo, Harley-Davidson, YZF, José Ribeiro, 1987
+OM-54-OM, motociclo, Scania, Ibiza, Maria Silva, 1976
+KT-50-KT, pesado, Ducati, Super, Ana Costa, 2023
+ZM-86-ZM, motociclo, Honda, Ibiza, João Pereira, 1975
+TG-34-TG, ligeiro, Honda, Model 3, José Ribeiro, 2003
+CH-99-CH, motociclo, MAN, Ibiza, José Ribeiro, 1993
+AS-53-AS, pesado, Harley-Davidson, Panigale, Ana Costa, 1977
+ZQ-06-ZQ, motociclo, Scania, YZF, Hugo Fernandes, 2024
+HV-04-HV, motociclo, Ducati, Ibiza, José Ribeiro, 2005
+UW-12-UW, motociclo, Harley-Davidson, i20, João Pereira, 1972
+IZ-13-IZ, ligeiro, MAN, TGX, Maria Silva, 1978
+PU-19-PU, pesado, Ducati, Model 3, Hugo Fernandes, 2011
+TG-47-TG, motociclo, Toyota, TGX, Sofia Almeida, 1974
+EG-95-EG, ligeiro, Seat, Model 3, Maria Silva, 2008
+GB-30-GB, pesado, Harley-Davidson, Ibiza, Hugo Fernandes, 2008
+HF-02-HF, motociclo, Yamaha, i20, Sofia Almeida, 1999
+HK-94-HK, pesado, Scania, i20, Maria Silva, 1975
+SA-35-SA, pesado, Scania, Super, João Pereira, 2015
+GA-48-GA, ligeiro, Honda, Boss, José Ribeiro, 1984
+NK-94-NK, pesado, Kenworth, Boss, Ana Costa, 1984
+OF-79-OF, ligeiro, Kenworth, i20, Hugo Fernandes, 2011
+FW-69-FW, pesado, Honda, i20, Hugo Fernandes, 1982
+IE-79-IE, motociclo, Toyota, Model 3, João Pereira, 1994
+HX-78-HX, ligeiro, Tesla, TGX, Sofia Almeida, 1998
+XA-39-XA, motociclo, Scania, Model 3, José Ribeiro, 2020
+ME-43-ME, ligeiro, Tesla, Panigale, Ana Costa, 2009
+KK-26-KK, motociclo, Kenworth, Model 3, Ana Costa, 2022
+YP-81-YP, pesado, Seat, i20, Ana Costa, 2016
+AS-55-AS, pesado, Tesla, TGX, Carla Nunes, 1989
+AK-19-AK, motociclo, Toyota, Corolla, Maria Silva, 2009
+QJ-31-QJ, ligeiro, Honda, Boss, Ana Costa, 2003
+IE-93-IE, ligeiro, Yamaha, i20, Carla Nunes, 1988
+DT-41-DT, ligeiro, Kenworth, Panigale, Ana Costa, 1970
+OK-80-OK, motociclo, Yamaha, Boss, José Ribeiro, 2018
+LQ-01-LQ, pesado, Ducati, Corolla, João Pereira, 1974
+VB-29-VB, pesado, Toyota, Panigale, João Pereira, 2011
+ET-12-ET, ligeiro, Ducati, Corolla, João Pereira, 1995
+NL-16-NL, ligeiro, Harley-Davidson, YZF, Sofia Almeida, 2019
+XB-35-XB, pesado, Ducati, Corolla, Sofia Almeida, 1990
+HT-26-HT, ligeiro, Tesla, TGX, José Ribeiro, 1987
+DK-30-DK, pesado, Seat, TGX, Hugo Fernandes, 1989
+FZ-81-FZ, ligeiro, Yamaha, Ibiza, José Ribeiro, 2017
+OQ-81-OQ, ligeiro, MAN, Boss, Hugo Fernandes, 2023
+ST-57-ST, ligeiro, MAN, T680, Hugo Fernandes, 1976
+ZS-49-ZS, ligeiro, Seat, YZF, Carla Nunes, 2005
+QH-22-QH, ligeiro, Kenworth, T680, Sofia Almeida, 2018
+SH-50-SH, motociclo, Toyota, Ibiza, João Pereira, 1994
+KX-23-KX, motociclo, Harley-Davidson, Corolla, Maria Silva, 1986
+UZ-71-UZ, motociclo, Toyota, Model 3, João Pereira, 2023
+DV-44-DV, ligeiro, Honda, T680, Ana Costa, 1991
+PB-99-PB, pesado, Honda, Panigale, Carla Nunes, 1973
+YU-13-YU, ligeiro, Tesla, T680, João Pereira, 1974
+OY-81-OY, ligeiro, Harley-Davidson, TGX, Hugo Fernandes, 1979
+CP-93-CP, pesado, Seat, Model 3, Carla Nunes, 2007
+GX-31-GX, ligeiro, Yamaha, YZF, João Pereira, 1984
+DY-61-DY, ligeiro, Scania, Boss, João Pereira, 1979
+CE-67-CE, ligeiro, Seat, Model 3, Ana Costa, 1983
+DG-38-DG, motociclo, Tesla, Panigale, Maria Silva, 1976
+YS-99-YS, pesado, MAN, Boss, Hugo Fernandes, 1985
+SA-48-SA, pesado, Yamaha, TGX, Hugo Fernandes, 1987
+KA-72-KA, ligeiro, Scania, Super, João Pereira, 2007
+YE-62-YE, ligeiro, Yamaha, TGX, João Pereira, 1982
+CP-95-CP, motociclo, Honda, Corolla, Carla Nunes, 2011
+TM-79-TM, ligeiro, Kenworth, TGX, José Ribeiro, 2021
+VM-78-VM, pesado, Kenworth, Ibiza, Ana Costa, 1999
+QO-35-QO, motociclo, Honda, Super, João Pereira, 1997
+JQ-07-JQ, ligeiro, Harley-Davidson, TGX, Carla Nunes, 1971
+WK-44-WK, ligeiro, Tesla, Model 3, Sofia Almeida, 1983
+IN-23-IN, ligeiro, MAN, Panigale, Maria Silva, 1979
+HV-76-HV, motociclo, Yamaha, Model 3, Maria Silva, 1986
+PU-48-PU, motociclo, Scania, Ibiza, Hugo Fernandes, 1992
+OG-18-OG, ligeiro, Scania, Boss, Carla Nunes, 2015
+WF-83-WF, pesado, Honda, Corolla, Sofia Almeida, 1977
+CE-76-CE, ligeiro, Yamaha, Model 3, José Ribeiro, 2007
+AW-49-AW, pesado, Tesla, Model 3, José Ribeiro, 2020
+QI-82-QI, motociclo, Seat, Super, João Pereira, 2017
+PO-95-PO, pesado, Yamaha, TGX, Sofia Almeida, 2010
+GL-03-GL, ligeiro, Tesla, T680, João Pereira, 2023
+VC-01-VC, ligeiro, Yamaha, Corolla, Ana Costa, 1994
+KV-12-KV, motociclo, Honda, Boss, João Pereira, 2002
+VV-14-VV, ligeiro, Yamaha, YZF, José Ribeiro, 1975
+UY-97-UY, pesado, MAN, YZF, Hugo Fernandes, 1974
+CV-20-CV, ligeiro, MAN, Ibiza, João Pereira, 1976
+TH-29-TH, ligeiro, Kenworth, TGX, José Ribeiro, 1999
+UP-24-UP, motociclo, Tesla, TGX, Carla Nunes, 2023
+ZN-86-ZN, ligeiro, Tesla, Corolla, Ana Costa, 1976
+GK-44-GK, pesado, Tesla, Ibiza, Carla Nunes, 2018
+XV-53-XV, motociclo, Kenworth, Super, João Pereira, 1994
+DD-14-DD, ligeiro, Tesla, YZF, José Ribeiro, 2001
+CN-07-CN, ligeiro, Tesla, i20, Sofia Almeida, 2022
+XF-49-XF, ligeiro, Ducati, i20, Carla Nunes, 2002
+HW-18-HW, ligeiro, Seat, Boss, José Ribeiro, 2013
+VO-85-VO, pesado, MAN, T680, Hugo Fernandes, 2013
+TX-41-TX, pesado, Kenworth, Super, Ana Costa, 1975
+OK-51-OK, motociclo, Kenworth, Boss, João Pereira, 2017
+ZW-90-ZW, motociclo, Yamaha, Boss, Carla Nunes, 1994
+YD-26-YD, pesado, Tesla, Boss, Hugo Fernandes, 2011
+HS-32-HS, pesado, Ducati, Super, Hugo Fernandes, 2018
+LA-50-LA, motociclo, Honda, TGX, José Ribeiro, 2004
+JG-82-JG, ligeiro, Seat, Panigale, Carla Nunes, 1986
+MP-73-MP, motociclo, Ducati, Super, Hugo Fernandes, 1970
+LW-58-LW, pesado, Harley-Davidson, Super, João Pereira, 2023
+SV-05-SV, motociclo, Yamaha, TGX, João Pereira, 1997
+WD-65-WD, pesado, Tesla, i20, Maria Silva, 1972
+WO-96-WO, motociclo, Tesla, Panigale, Ana Costa, 1972
+ZB-30-ZB, pesado, Harley-Davidson, TGX, Maria Silva, 1994
+UN-48-UN, ligeiro, Yamaha, Panigale, Carla Nunes, 1996
+QX-07-QX, motociclo, MAN, T680, João Pereira, 1987
+HF-97-HF, ligeiro, Kenworth, Boss, Sofia Almeida, 1990
+ZJ-05-ZJ, ligeiro, Scania, Boss, João Pereira, 1983
+XP-61-XP, pesado, Tesla, Panigale, Ana Costa, 2006
+ZQ-92-ZQ, pesado, Scania, YZF, João Pereira, 1972
+HX-70-HX, pesado, Toyota, Corolla, Ana Costa, 2023
+JV-12-JV, ligeiro, Honda, Model 3, Maria Silva, 1971
+WK-45-WK, ligeiro, Tesla, Panigale, Hugo Fernandes, 1998
+JL-94-JL, ligeiro, Honda, Corolla, João Pereira, 1977
+RW-38-RW, motociclo, Scania, Panigale, Sofia Almeida, 1971
+FB-83-FB, motociclo, Honda, Boss, Hugo Fernandes, 2004
+BD-89-BD, ligeiro, Harley-Davidson, Panigale, Hugo Fernandes, 2000
+QT-41-QT, ligeiro, Scania, Model 3, Hugo Fernandes, 1988
+OT-43-OT, pesado, Honda, YZF, Sofia Almeida, 1989
+GN-92-GN, pesado, Toyota, Panigale, Ana Costa, 2016
+UZ-97-UZ, motociclo, Ducati, Super, José Ribeiro, 1998
+FL-34-FL, motociclo, Honda, Boss, Sofia Almeida, 1991
+WJ-69-WJ, motociclo, Yamaha, Model 3, Hugo Fernandes, 1996
+RQ-77-RQ, motociclo, MAN, Boss, Sofia Almeida, 1975
+YS-82-YS, motociclo, Kenworth, Boss, Hugo Fernandes, 1987
+HX-60-HX, motociclo, Honda, i20, Hugo Fernandes, 1986
+JI-55-JI, ligeiro, Scania, i20, João Pereira, 1988
+RK-14-RK, pesado, Honda, Boss, Carla Nunes, 1996
+ZI-06-ZI, ligeiro, Tesla, Panigale, Maria Silva, 1983
+ES-22-ES, pesado, Yamaha, i20, José Ribeiro, 2001
+KO-35-KO, pesado, Tesla, i20, Ana Costa, 1970
+RH-49-RH, motociclo, Seat, Model 3, Ana Costa, 2004
+GU-28-GU, motociclo, MAN, Boss, Maria Silva, 2012
+RZ-47-RZ, motociclo, MAN, YZF, Carla Nunes, 2020
+AQ-36-AQ, motociclo, MAN, Corolla, Hugo Fernandes, 2015
+XB-10-XB, pesado, Ducati, T680, Maria Silva, 2007
+CR-84-CR, motociclo, Tesla, Super, Hugo Fernandes, 1978
+UG-81-UG, motociclo, Tesla, Boss, Carla Nunes, 2017
+RO-14-RO, pesado, Ducati, Ibiza, Maria Silva, 1991
+RE-46-RE, motociclo, Harley-Davidson, Panigale, José Ribeiro, 2011
+CQ-14-CQ, pesado, Yamaha, Boss, Hugo Fernandes, 2007
+EJ-24-EJ, motociclo, Seat, Ibiza, Sofia Almeida, 1972
+UC-92-UC, pesado, MAN, Super, Hugo Fernandes, 1991
+MO-55-MO, motociclo, Harley-Davidson, YZF, Ana Costa, 2021
+TA-01-TA, ligeiro, Harley-Davidson, Panigale, Carla Nunes, 2004
+SR-89-SR, motociclo, Harley-Davidson, T680, Sofia Almeida, 1976
+CF-30-CF, pesado, Kenworth, i20, José Ribeiro, 2000
+NL-46-NL, motociclo, MAN, Boss, Sofia Almeida, 1972
+RC-38-RC, ligeiro, Scania, Panigale, Ana Costa, 2017
+VQ-77-VQ, pesado, Kenworth, Super, Hugo Fernandes, 2008
+AX-38-AX, ligeiro, Yamaha, TGX, Hugo Fernandes, 2021
+AX-04-AX, motociclo, Seat, T680, José Ribeiro, 2004
+VZ-52-VZ, ligeiro, Honda, Model 3, Carla Nunes, 1982
+WA-17-WA, ligeiro, Kenworth, i20, Carla Nunes, 1984
+VB-27-VB, pesado, Yamaha, i20, José Ribeiro, 2022
+QL-71-QL, ligeiro, Kenworth, Corolla, João Pereira, 1973
+GV-25-GV, pesado, Kenworth, Panigale, Carla Nunes, 1976
+CC-28-CC, pesado, Honda, Corolla, Ana Costa, 2014
+OX-58-OX, motociclo, Seat, Super, Sofia Almeida, 2000
+IO-54-IO, pesado, Scania, i20, Carla Nunes, 1970
+DH-80-DH, pesado, Toyota, YZF, Sofia Almeida, 2012
+RC-17-RC, ligeiro, Seat, Panigale, João Pereira, 1988
+PQ-01-PQ, ligeiro, Ducati, Super, Ana Costa, 2024
+MG-22-MG, pesado, Ducati, TGX, José Ribeiro, 2020
+BK-34-BK, ligeiro, Kenworth, Super, Ana Costa, 1998
+KU-70-KU, motociclo, Scania, T680, Ana Costa, 2021
+QJ-24-QJ, pesado, Honda, Corolla, João Pereira, 2023
+PB-32-PB, motociclo, Scania, Ibiza, Carla Nunes, 1987
+YB-19-YB, motociclo, Harley-Davidson, i20, José Ribeiro, 2022
+GA-72-GA, motociclo, Honda, Corolla, Sofia Almeida, 2014
+AF-85-AF, motociclo, Scania, i20, Ana Costa, 2016
+BD-18-BD, pesado, Yamaha, TGX, Carla Nunes, 1975
+TY-27-TY, motociclo, Kenworth, Super, Sofia Almeida, 2001
+DF-58-DF, pesado, Yamaha, TGX, João Pereira, 2015
+GS-94-GS, motociclo, Scania, Corolla, Hugo Fernandes, 1997
+QM-63-QM, pesado, Kenworth, Boss, Maria Silva, 1988
+TM-62-TM, ligeiro, MAN, T680, Maria Silva, 2005
+WS-25-WS, ligeiro, Harley-Davidson, Super, José Ribeiro, 1977
+ZX-06-ZX, ligeiro, Scania, T680, Hugo Fernandes, 1976
+UT-47-UT, ligeiro, Harley-Davidson, Super, Carla Nunes, 2016
+SC-34-SC, motociclo, Ducati, i20, Maria Silva, 2012
+ML-84-ML, pesado, Seat, Ibiza, Hugo Fernandes, 1986
+WZ-01-WZ, ligeiro, Scania, Boss, Sofia Almeida, 2024
+AF-86-AF, pesado, Kenworth, YZF, Ana Costa, 2009
+WO-18-WO, pesado, MAN, i20, Maria Silva, 2000
+YI-96-YI, ligeiro, Kenworth, TGX, José Ribeiro, 1972
+ZR-61-ZR, pesado, Seat, Corolla, João Pereira, 1989
+WX-24-WX, pesado, Kenworth, Corolla, Carla Nunes, 1989
+TK-40-TK, ligeiro, Yamaha, YZF, João Pereira, 2000
+CE-17-CE, motociclo, Kenworth, T680, Maria Silva, 1974
+TB-45-TB, ligeiro, Seat, Model 3, Maria Silva, 2018
+VV-11-VV, ligeiro, Harley-Davidson, Ibiza, Carla Nunes, 1997
+UJ-70-UJ, pesado, Toyota, Super, Maria Silva, 1991
+UY-93-UY, pesado, Yamaha, Boss, Sofia Almeida, 2022
+QX-85-QX, ligeiro, Ducati, Panigale, Ana Costa, 1973
+SY-34-SY, ligeiro, Scania, Corolla, Carla Nunes, 1976
+QX-60-QX, pesado, Kenworth, TGX, João Pereira, 1990
+TG-26-TG, pesado, Honda, i20, José Ribeiro, 1980
+JZ-14-JZ, pesado, Ducati, Model 3, João Pereira, 1978
+SK-20-SK, ligeiro, Kenworth, Super, Sofia Almeida, 1999
+JC-02-JC, pesado, MAN, T680, Hugo Fernandes, 2018
+SP-88-SP, motociclo, Ducati, TGX, José Ribeiro, 2009
+YH-47-YH, ligeiro, Ducati, Corolla, Carla Nunes, 2021
+OP-21-OP, pesado, Ducati, Boss, Hugo Fernandes, 2021
+BX-00-BX, pesado, Scania, Model 3, Ana Costa, 1980
+CH-47-CH, pesado, Harley-Davidson, Super, Carla Nunes, 1993
+YD-05-YD, ligeiro, Scania, Panigale, João Pereira, 1976
+AH-58-AH, ligeiro, MAN, T680, Carla Nunes, 1972
+NP-44-NP, pesado, Yamaha, T680, Sofia Almeida, 1985
+NK-78-NK, motociclo, Kenworth, T680, Carla Nunes, 1984
+YQ-30-YQ, motociclo, Toyota, Boss, Hugo Fernandes, 2013
+KM-39-KM, motociclo, Scania, Boss, Maria Silva, 1999
+CA-80-CA, motociclo, Toyota, Boss, Maria Silva, 1984
+YB-52-YB, pesado, Ducati, Super, Sofia Almeida, 1992
+XU-31-XU, ligeiro, Toyota, Corolla, Carla Nunes, 2020
+YF-07-YF, ligeiro, Seat, Corolla, João Pereira, 2006
+VS-99-VS, motociclo, Scania, TGX, Ana Costa, 1980
+CY-62-CY, ligeiro, Toyota, YZF, Carla Nunes, 2023
+GC-92-GC, ligeiro, Ducati, Ibiza, Hugo Fernandes, 2024
+TS-28-TS, motociclo, Honda, Super, Sofia Almeida, 2009
+WH-02-WH, motociclo, Harley-Davidson, Panigale, Carla Nunes, 1980
+SY-71-SY, motociclo, Honda, YZF, Carla Nunes, 2004
+QE-74-QE, motociclo, Seat, Corolla, José Ribeiro, 2024
+KN-24-KN, pesado, Harley-Davidson, Corolla, Sofia Almeida, 2017
+QJ-93-QJ, ligeiro, Kenworth, Ibiza, Maria Silva, 1991
+GN-44-GN, ligeiro, Kenworth, YZF, Hugo Fernandes, 1993
+SI-33-SI, pesado, Harley-Davidson, Model 3, Hugo Fernandes, 1983
+ZM-35-ZM, pesado, Scania, Corolla, Maria Silva, 1994
+HC-29-HC, pesado, Toyota, Model 3, Sofia Almeida, 1992
+VA-99-VA, pesado, Yamaha, i20, Sofia Almeida, 1996
+DZ-93-DZ, ligeiro, Seat, Model 3, José Ribeiro, 2009
+TF-85-TF, motociclo, MAN, YZF, Sofia Almeida, 1980
+RX-45-RX, pesado, Yamaha, Model 3, Sofia Almeida, 2000
+DQ-87-DQ, pesado, Seat, Super, Hugo Fernandes, 1983
+MU-64-MU, ligeiro, MAN, Boss, Ana Costa, 2011
+GC-10-GC, pesado, Tesla, YZF, Carla Nunes, 2018
+IF-44-IF, motociclo, Honda, T680, Ana Costa, 2018
+NR-91-NR, motociclo, Harley-Davidson, i20, Sofia Almeida, 1975
+JQ-79-JQ, ligeiro, Toyota, YZF, Sofia Almeida, 2001
+FR-22-FR, motociclo, Scania, Super, Hugo Fernandes, 1970
+DQ-86-DQ, motociclo, Tesla, Panigale, João Pereira, 2018
+BJ-10-BJ, pesado, Ducati, T680, João Pereira, 1971
+NV-45-NV, motociclo, Harley-Davidson, Boss, Maria Silva, 1978
+WG-51-WG, pesado, Scania, T680, Sofia Almeida, 2001
+JJ-16-JJ, ligeiro, Ducati, Panigale, José Ribeiro, 1995
+CO-90-CO, motociclo, Scania, T680, Carla Nunes, 1984
+UI-21-UI, motociclo, Tesla, TGX, Ana Costa, 1991
+GT-21-GT, ligeiro, Ducati, Model 3, José Ribeiro, 1976
+FY-35-FY, ligeiro, Kenworth, Super, José Ribeiro, 1985
+QP-48-QP, pesado, Kenworth, Panigale, Sofia Almeida, 2010
+SE-54-SE, ligeiro, Scania, Super, Maria Silva, 1995
+KP-83-KP, ligeiro, Seat, Ibiza, José Ribeiro, 2009
+BT-70-BT, ligeiro, MAN, Model 3, Hugo Fernandes, 2019
+PB-79-PB, motociclo, Harley-Davidson, TGX, Maria Silva, 2023
+HV-28-HV, ligeiro, Harley-Davidson, Corolla, João Pereira, 2013
+ZA-61-ZA, pesado, Harley-Davidson, Panigale, Ana Costa, 2011
+YX-01-YX, pesado, MAN, Panigale, Maria Silva, 1985
+TU-60-TU, pesado, Tesla, Corolla, Ana Costa, 2003
+MX-83-MX, ligeiro, Yamaha, Super, Sofia Almeida, 1997
+AS-76-AS, motociclo, Honda, Model 3, Carla Nunes, 2024
+AX-78-AX, pesado, MAN, Ibiza, Hugo Fernandes, 1995
+XN-98-XN, motociclo, Kenworth, i20, Ana Costa, 1996
+EF-26-EF, ligeiro, Toyota, Boss, José Ribeiro, 1982
+OD-40-OD, ligeiro, Kenworth, YZF, João Pereira, 1986
+PX-82-PX, motociclo, Ducati, Super, Hugo Fernandes, 1974
+MX-00-MX, ligeiro, Scania, Boss, Maria Silva, 1985
+GA-67-GA, motociclo, Harley-Davidson, Super, Sofia Almeida, 1991
+GT-83-GT, pesado, Tesla, i20, Ana Costa, 1984
+KF-37-KF, pesado, Yamaha, i20, José Ribeiro, 2017
+BE-27-BE, pesado, Yamaha, TGX, Carla Nunes, 2015
+GS-41-GS, pesado, Kenworth, i20, João Pereira, 1994
+OL-17-OL, pesado, Seat, Corolla, José Ribeiro, 1980
+NA-80-NA, ligeiro, Harley-Davidson, YZF, Sofia Almeida, 1997
+LQ-47-LQ, ligeiro, Scania, i20, Carla Nunes, 1997
+OL-91-OL, motociclo, MAN, Panigale, Maria Silva, 2011
+RJ-82-RJ, motociclo, Seat, T680, Ana Costa, 2009
+XG-51-XG, ligeiro, Seat, T680, Carla Nunes, 1987
+WJ-72-WJ, motociclo, Yamaha, i20, João Pereira, 1998
+YE-99-YE, motociclo, Ducati, Corolla, João Pereira, 1993
+MR-63-MR, pesado, MAN, Corolla, Sofia Almeida, 1978
+RP-70-RP, ligeiro, Seat, Panigale, Hugo Fernandes, 1971
+UJ-99-UJ, motociclo, Harley-Davidson, Super, José Ribeiro, 1981
+OJ-43-OJ, motociclo, Honda, Boss, Maria Silva, 2007
+BD-64-BD, pesado, MAN, YZF, Hugo Fernandes, 2020
+HS-31-HS, ligeiro, Seat, Panigale, José Ribeiro, 2005
+SX-68-SX, ligeiro, Ducati, i20, Maria Silva, 2008
+QO-16-QO, ligeiro, Tesla, Boss, Carla Nunes, 1997
+FU-03-FU, ligeiro, Tesla, Model 3, Carla Nunes, 1994
+IG-61-IG, motociclo, Honda, i20, Carla Nunes, 2006
+MD-21-MD, pesado, Seat, Corolla, Carla Nunes, 1991
+BF-14-BF, pesado, Ducati, Panigale, Ana Costa, 1983
+QP-90-QP, ligeiro, Scania, Corolla, Hugo Fernandes, 1970
+BK-66-BK, ligeiro, Kenworth, TGX, Hugo Fernandes, 2006
+SO-14-SO, pesado, Toyota, Boss, Sofia Almeida, 2001
+MX-03-MX, motociclo, Kenworth, Panigale, Hugo Fernandes, 2001
+XH-30-XH, motociclo, Kenworth, Boss, Ana Costa, 2022
+IF-61-IF, ligeiro, Kenworth, Boss, João Pereira, 2019
+BZ-43-BZ, ligeiro, Ducati, Ibiza, Sofia Almeida, 1973
+GC-71-GC, motociclo, Yamaha, Super, Carla Nunes, 2016
+GN-50-GN, motociclo, Tesla, YZF, Hugo Fernandes, 1994
+HU-79-HU, motociclo, Seat, T680, José Ribeiro, 2006
+JX-45-JX, motociclo, Yamaha, Panigale, Ana Costa, 2015
+YB-33-YB, pesado, Honda, TGX, Sofia Almeida, 1971
+ZF-53-ZF, motociclo, MAN, Super, Hugo Fernandes, 2004
+LY-86-LY, motociclo, Harley-Davidson, T680, José Ribeiro, 2023
+ZZ-19-ZZ, ligeiro, MAN, YZF, Ana Costa, 1996
+NQ-70-NQ, motociclo, Ducati, Corolla, Sofia Almeida, 2015
+ML-48-ML, motociclo, Kenworth, T680, Maria Silva, 2009
+SP-47-SP, motociclo, Harley-Davidson, Ibiza, Carla Nunes, 1976
+FV-17-FV, ligeiro, Honda, T680, Hugo Fernandes, 1971
+ZO-09-ZO, ligeiro, Seat, i20, Hugo Fernandes, 1986
+UO-68-UO, motociclo, MAN, Panigale, Maria Silva, 1972
+UC-31-UC, motociclo, Honda, Model 3, Hugo Fernandes, 1976
+ES-58-ES, ligeiro, Toyota, Ibiza, Hugo Fernandes, 1987
+ZU-86-ZU, ligeiro, Harley-Davidson, Super, Ana Costa, 1974
+RJ-93-RJ, ligeiro, Harley-Davidson, Model 3, Sofia Almeida, 2018
+NT-18-NT, motociclo, Harley-Davidson, Boss, Carla Nunes, 2014
+CI-48-CI, pesado, Ducati, YZF, Ana Costa, 2014
+NJ-00-NJ, motociclo, Kenworth, i20, Carla Nunes, 2001
+RY-90-RY, motociclo, Harley-Davidson, Panigale, Maria Silva, 1996
+MO-44-MO, pesado, Scania, TGX, João Pereira, 2020
+KG-10-KG, ligeiro, Seat, YZF, João Pereira, 1978
+NB-02-NB, pesado, Harley-Davidson, YZF, Hugo Fernandes, 1995
+YH-59-YH, pesado, Honda, Panigale, João Pereira, 2010
+JI-91-JI, ligeiro, Seat, i20, Maria Silva, 1976
+YL-70-YL, pesado, Honda, i20, Maria Silva, 1989
+YM-39-YM, motociclo, Scania, i20, Hugo Fernandes, 1970
+JQ-18-JQ, motociclo, Yamaha, i20, Carla Nunes, 1994
+WP-22-WP, ligeiro, Scania, Model 3, Hugo Fernandes, 2000
+QV-45-QV, ligeiro, Scania, Panigale, Maria Silva, 1974
+AB-95-AB, ligeiro, Tesla, TGX, Carla Nunes, 1997
+HI-18-HI, motociclo, Harley-Davidson, Ibiza, Carla Nunes, 1995
+SW-96-SW, pesado, Harley-Davidson, Boss, Ana Costa, 1983
+HS-55-HS, ligeiro, Harley-Davidson, i20, Ana Costa, 1986
+QU-20-QU, ligeiro, Toyota, i20, Sofia Almeida, 2000
+VE-37-VE, motociclo, Kenworth, T680, João Pereira, 2001
+IO-20-IO, pesado, Seat, YZF, Ana Costa, 1978
+LQ-02-LQ, pesado, MAN, T680, Carla Nunes, 1972
+NY-65-NY, motociclo, Honda, Ibiza, Carla Nunes, 1986
+ZK-31-ZK, motociclo, Harley-Davidson, Corolla, Maria Silva, 1975
+ZK-38-ZK, ligeiro, Scania, Boss, Carla Nunes, 1982
+CO-98-CO, motociclo, Yamaha, TGX, Maria Silva, 1989
+UD-77-UD, ligeiro, Honda, T680, Carla Nunes, 2004
+MW-17-MW, pesado, Yamaha, Model 3, João Pereira, 1995
+BO-41-BO, motociclo, Kenworth, Super, Maria Silva, 2008
+TA-46-TA, pesado, Scania, i20, Sofia Almeida, 2022
+VQ-61-VQ, pesado, Yamaha, Model 3, José Ribeiro, 1977
+KN-69-KN, motociclo, Seat, Boss, João Pereira, 1999
+VL-48-VL, pesado, Toyota, Panigale, Ana Costa, 1980
+UT-25-UT, ligeiro, Toyota, Panigale, Sofia Almeida, 1990
+ZO-04-ZO, pesado, Yamaha, Panigale, Carla Nunes, 1978
+GP-75-GP, ligeiro, Tesla, T680, Maria Silva, 1980
+LB-85-LB, motociclo, MAN, i20, João Pereira, 2004
+XT-75-XT, ligeiro, Yamaha, T680, Ana Costa, 2009
+NI-57-NI, motociclo, Yamaha, Boss, Ana Costa, 1984
+VG-67-VG, motociclo, Harley-Davidson, T680, José Ribeiro, 2021
+FW-28-FW, pesado, MAN, Ibiza, Maria Silva, 1991
+ZT-20-ZT, motociclo, MAN, TGX, Sofia Almeida, 1985
+AY-72-AY, ligeiro, MAN, Ibiza, Carla Nunes, 1982
+VX-89-VX, motociclo, Harley-Davidson, Corolla, José Ribeiro, 2004
+NR-94-NR, ligeiro, Toyota, Panigale, Hugo Fernandes, 1982
+BX-36-BX, ligeiro, Harley-Davidson, Boss, Maria Silva, 2000
+JY-90-JY, motociclo, MAN, YZF, Sofia Almeida, 1976
+FA-27-FA, ligeiro, Harley-Davidson, Boss, Ana Costa, 1982
+CG-31-CG, pesado, Tesla, T680, João Pereira, 2023
+UL-61-UL, ligeiro, MAN, Corolla, Hugo Fernandes, 2022
+CC-19-CC, ligeiro, Harley-Davidson, i20, Carla Nunes, 1991
+LQ-38-LQ, ligeiro, Tesla, Panigale, João Pereira, 1986
+IU-27-IU, motociclo, Ducati, Model 3, Sofia Almeida, 2017
+XJ-62-XJ, pesado, Toyota, YZF, Ana Costa, 2021
+YM-68-YM, motociclo, MAN, Panigale, João Pereira, 2015
+NI-50-NI, ligeiro, Yamaha, Ibiza, Carla Nunes, 1992
+KF-64-KF, ligeiro, Tesla, Corolla, João Pereira, 1986
+XO-92-XO, pesado, Tesla, Super, Ana Costa, 1998
+NS-94-NS, motociclo, Yamaha, Boss, João Pereira, 1975
+EQ-33-EQ, ligeiro, Yamaha, T680, José Ribeiro, 2017
+IZ-99-IZ, ligeiro, Tesla, Boss, Hugo Fernandes, 1970
+QX-77-QX, motociclo, Toyota, Corolla, Carla Nunes, 2004
+NE-25-NE, pesado, Toyota, Panigale, João Pereira, 1987
+CF-66-CF, pesado, Scania, i20, José Ribeiro, 1992
+VJ-58-VJ, pesado, Yamaha, TGX, Sofia Almeida, 2012
+BK-94-BK, ligeiro, Yamaha, i20, Maria Silva, 2024
+UX-74-UX, motociclo, Seat, Super, Hugo Fernandes, 2007
+SN-03-SN, pesado, Scania, Model 3, Maria Silva, 2015
+TF-34-TF, pesado, Seat, Boss, João Pereira, 1979
+TQ-31-TQ, ligeiro, Tesla, Corolla, José Ribeiro, 1980
+GH-21-GH, pesado, Honda, Boss, Maria Silva, 2003
+XY-99-XY, ligeiro, Yamaha, Super, José Ribeiro, 1996
+ZN-99-ZN, pesado, Yamaha, Ibiza, Sofia Almeida, 2018
+TE-90-TE, ligeiro, Kenworth, Corolla, Ana Costa, 2005
+CL-33-CL, pesado, Kenworth, Model 3, Carla Nunes, 2019
+GD-26-GD, motociclo, Toyota, T680, Maria Silva, 1990
+CH-75-CH, pesado, MAN, Boss, Hugo Fernandes, 1995
+SA-07-SA, ligeiro, Seat, T680, José Ribeiro, 1993
+GM-26-GM, ligeiro, Honda, Boss, Ana Costa, 2007
+RD-95-RD, motociclo, Seat, Panigale, Ana Costa, 1989
+BU-37-BU, ligeiro, Seat, YZF, Carla Nunes, 2008
+RJ-45-RJ, motociclo, Toyota, Model 3, Maria Silva, 1979
+GT-48-GT, pesado, Scania, i20, Ana Costa, 2006
+GA-22-GA, ligeiro, Kenworth, T680, Sofia Almeida, 2003
+SL-74-SL, motociclo, Honda, Super, Sofia Almeida, 1989
+FJ-72-FJ, motociclo, Yamaha, Model 3, Maria Silva, 2018
+ZD-70-ZD, ligeiro, Ducati, Model 3, Hugo Fernandes, 1971
+WU-93-WU, motociclo, Scania, Super, Sofia Almeida, 1984
+EK-26-EK, motociclo, Scania, i20, José Ribeiro, 2010
+FA-39-FA, motociclo, Tesla, Ibiza, Hugo Fernandes, 1970
+AZ-96-AZ, ligeiro, Kenworth, Corolla, José Ribeiro, 1986
+FI-12-FI, motociclo, Ducati, Boss, Sofia Almeida, 2019
+VQ-74-VQ, ligeiro, Toyota, Model 3, Hugo Fernandes, 1980
+PQ-62-PQ, motociclo, Scania, Boss, Sofia Almeida, 1974
+JU-06-JU, motociclo, Ducati, T680, Carla Nunes, 1984
+IV-89-IV, motociclo, Harley-Davidson, Ibiza, Carla Nunes, 1993
+XP-42-XP, pesado, Harley-Davidson, T680, Maria Silva, 2001
+QV-17-QV, motociclo, Harley-Davidson, Super, Sofia Almeida, 2005
+KI-55-KI, ligeiro, Ducati, Panigale, Sofia Almeida, 2009
+FJ-47-FJ, ligeiro, Yamaha, i20, Carla Nunes, 1978
+WB-63-WB, motociclo, Harley-Davidson, Panigale, Carla Nunes, 2013
+WP-32-WP, ligeiro, MAN, i20, Hugo Fernandes, 1977
+SJ-74-SJ, pesado, Honda, Corolla, Ana Costa, 2015
+LA-44-LA, ligeiro, MAN, Panigale, Sofia Almeida, 1983
+TU-20-TU, pesado, Seat, T680, Ana Costa, 1999
+IY-64-IY, ligeiro, Toyota, Boss, Sofia Almeida, 1999
+ZU-67-ZU, motociclo, Scania, Ibiza, Carla Nunes, 1984
+LQ-30-LQ, ligeiro, Harley-Davidson, Corolla, Ana Costa, 1999
+ZG-94-ZG, pesado, MAN, i20, Sofia Almeida, 2013
+MX-68-MX, ligeiro, Yamaha, YZF, Hugo Fernandes, 1987
+LI-31-LI, ligeiro, Kenworth, i20, Sofia Almeida, 2011
+IJ-98-IJ, pesado, Kenworth, Super, Ana Costa, 1972
