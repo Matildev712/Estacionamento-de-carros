@@ -4,7 +4,7 @@
 from Class_veiculo_T1 import Veiculo #T1-Classe Veiculo
 from Class_parque_T3 import Parque #T3-Classe Parque
 from Gestão_de_parque_T5 import menu_gestao_de_parque #T5-Gestão de um parque
-from Estatisticas_e_informações_T6 import menu_estatisticas #T6-Estatísticas e informações
+from Estatisticas_e_informacoes_T6 import menu_estatisticas #T6-Estatísticas e informações
 from rich.console import Console #Biblioteca usada para colocar cores no menú
 from rich.text import Text #Biblioteca usada para colocar cores no menú
 

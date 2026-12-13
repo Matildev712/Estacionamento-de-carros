@@ -1,5 +1,5 @@
-from Gestão_de_parques_T4 import ficheiro_para_dicionario
-from Estatisticas_e_informações_T6 import desenha_circulos
+from Gestão_de_parques_main_T4 import ficheiro_para_dicionario
+from Estatisticas_e_informacoes_T6 import desenha_circulos
 import random #Biblioteca usada para atribuir aleatoriamente carros a parques
 from Class_parque_T3 import Parque
 
